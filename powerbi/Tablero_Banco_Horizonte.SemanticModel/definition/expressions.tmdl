@@ -1,3 +1,0 @@
-expression RutaDatos = "D:\Latina\Big Data y Ciencia de Datos\Fundamentos de Ciencias de Datos\Proyecto Final\trabajo\banco-horizonte\data\processed\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
-	lineageTag: 12b552dd-f83a-473f-ab92-057b2edfd99b
-

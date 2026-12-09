@@ -5,8 +5,8 @@
     "x": 440,
     "y": 85,
     "z": 4000,
-    "height": 300,
     "width": 820,
+    "height": 300,
     "tabOrder": 4000
   },
   "visual": {
@@ -27,26 +27,7 @@
                 }
               },
               "queryRef": "pbi_cartera_corte.banda_cuota_ingreso",
-              "nativeQueryRef": "banda_cuota_ingreso",
-              "active": true
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "pbi_cartera_corte"
-                    }
-                  },
-                  "Property": "producto"
-                }
-              },
-              "queryRef": "pbi_cartera_corte.producto",
-              "nativeQueryRef": "producto"
+              "nativeQueryRef": "banda_cuota_ingreso"
             }
           ]
         },
@@ -65,6 +46,24 @@
               },
               "queryRef": "_Medidas.% Créditos en mora 30",
               "nativeQueryRef": "% Créditos en mora 30"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.producto",
+              "nativeQueryRef": "producto"
             }
           ]
         }

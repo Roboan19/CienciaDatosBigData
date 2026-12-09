@@ -5,8 +5,8 @@
     "x": 1035,
     "y": 8,
     "z": 2000,
-    "height": 64,
     "width": 225,
+    "height": 64,
     "tabOrder": 2000
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "Productos.producto",
-              "nativeQueryRef": "producto",
-              "active": true
+              "nativeQueryRef": "producto"
             }
           ]
         }

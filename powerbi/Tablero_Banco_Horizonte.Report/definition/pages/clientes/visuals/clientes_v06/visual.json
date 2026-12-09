@@ -5,8 +5,8 @@
     "x": 640,
     "y": 85,
     "z": 5000,
-    "height": 110,
     "width": 620,
+    "height": 110,
     "tabOrder": 5000
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "pbi_cartera_corte.politica",
-              "nativeQueryRef": "politica",
-              "active": true
+              "nativeQueryRef": "politica"
             }
           ]
         }

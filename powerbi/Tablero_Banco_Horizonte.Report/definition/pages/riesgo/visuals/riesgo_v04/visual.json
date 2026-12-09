@@ -5,33 +5,14 @@
     "x": 20,
     "y": 85,
     "z": 3000,
-    "height": 300,
     "width": 410,
+    "height": 300,
     "tabOrder": 3000
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Columns": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Productos"
-                    }
-                  },
-                  "Property": "producto"
-                }
-              },
-              "queryRef": "Productos.producto",
-              "nativeQueryRef": "producto",
-              "active": true
-            }
-          ]
-        },
         "Rows": {
           "projections": [
             {
@@ -46,8 +27,25 @@
                 }
               },
               "queryRef": "Sucursales.sucursal",
-              "nativeQueryRef": "sucursal",
-              "active": true
+              "nativeQueryRef": "sucursal"
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Productos"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "Productos.producto",
+              "nativeQueryRef": "producto"
             }
           ]
         },

@@ -5,8 +5,8 @@
     "x": 790,
     "y": 210,
     "z": 9000,
-    "height": 490,
     "width": 470,
+    "height": 490,
     "tabOrder": 9000
   },
   "visual": {
@@ -27,8 +27,7 @@
                 }
               },
               "queryRef": "Sucursales.sucursal",
-              "nativeQueryRef": "sucursal",
-              "active": true
+              "nativeQueryRef": "sucursal"
             }
           ]
         },

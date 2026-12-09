@@ -12,3 +12,5 @@ powerbi/**/.pbi/cache.abf
 
 # Notas de trabajo locales
 CLAUDE.md
+powerbi/*.pbix
+powerbi/*.pdf

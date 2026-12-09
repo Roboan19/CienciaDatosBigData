@@ -76,7 +76,8 @@ def tabla_csv(nombre, columnas, formatos=None):
 
 S, D, F, I = "string", "dateTime", "double", "int64"
 USD = r"\$#,0.00"
-MILL = '\\$#,0.00,," M"'
+# Power BI agrega solo las unidades (mill.) en tarjetas y ejes: el formato no escala
+MILL = "\\$#,0.00"
 PCT = "0.0%"
 
 mora = tabla_csv("pbi_mora_mensual", [
@@ -92,6 +93,24 @@ cartera = tabla_csv("pbi_cartera_corte", [
     ("puntaje_riesgo", F), ("nivel_riesgo", S)],
     {"saldo_actual": USD, "monto_aprobado": USD, "provision_especifica": USD,
      "relacion_cuota_ingreso": PCT, "puntaje_riesgo": "0.0"})
+# Columnas de orden para que las bandas y categorías no salgan en orden alfabético
+# (se calculan en Power Query: una columna DAX no puede ordenar a la columna de la que depende)
+ORDENES = {
+    "banda_cuota_ingreso": ("orden_banda", ["Hasta 30 %", "30–40 %", "Más de 40 %"]),
+    "categoria_sbp": ("orden_sbp", ["Normal", "Mención especial", "Subnormal", "Dudoso", "Irrecuperable"]),
+}
+expr_m = cartera["partitions"][0]["source"]["expression"]
+expr_m[-3] += ","
+paso = "Tipos"
+for col, (orden, valores) in ORDENES.items():
+    lista = ", ".join(f'"{v}"' for v in valores)
+    expr_m.insert(-2, f'    {orden} = Table.AddColumn({paso}, "{orden}", each List.PositionOf({{{lista}}}, [{col}]) + 1, Int64.Type),')
+    paso = orden
+    cartera["columns"].append({"name": orden, "dataType": "int64", "sourceColumn": orden,
+                               "isHidden": True, "summarizeBy": "none"})
+    next(c for c in cartera["columns"] if c["name"] == col)["sortByColumn"] = orden
+expr_m[-3] = expr_m[-3].rstrip(",")  # el último paso antes de "in" no lleva coma
+expr_m[-1] = f"    {paso}"
 # En la tabla de clientes las columnas numéricas se muestran sin resumir
 for c in cartera["columns"]:
     if c["name"] in ("relacion_cuota_ingreso", "puntaje_riesgo", "dias_atraso"):

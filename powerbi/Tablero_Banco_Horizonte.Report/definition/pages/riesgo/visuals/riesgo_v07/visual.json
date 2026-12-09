@@ -5,8 +5,8 @@
     "x": 440,
     "y": 395,
     "z": 6000,
-    "height": 305,
     "width": 820,
+    "height": 305,
     "tabOrder": 6000
   },
   "visual": {
@@ -27,26 +27,7 @@
                 }
               },
               "queryRef": "pbi_proyeccion_mora.mes",
-              "nativeQueryRef": "mes",
-              "active": true
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "pbi_proyeccion_mora"
-                    }
-                  },
-                  "Property": "producto"
-                }
-              },
-              "queryRef": "pbi_proyeccion_mora.producto",
-              "nativeQueryRef": "producto"
+              "nativeQueryRef": "mes"
             }
           ]
         },
@@ -65,6 +46,24 @@
               },
               "queryRef": "_Medidas.% Mora 30 proyectada",
               "nativeQueryRef": "% Mora 30 proyectada"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_proyeccion_mora"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "pbi_proyeccion_mora.producto",
+              "nativeQueryRef": "producto"
             }
           ]
         }
