@@ -1,0 +1,246 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "clientes_v07",
+  "position": {
+    "x": 20,
+    "y": 205,
+    "z": 6000,
+    "width": 1240,
+    "height": 495,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "id_cliente"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.id_cliente",
+              "nativeQueryRef": "Cliente",
+              "displayName": "Cliente"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "id_credito"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.id_credito",
+              "nativeQueryRef": "Crédito",
+              "displayName": "Crédito"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "sucursal"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.sucursal",
+              "nativeQueryRef": "Sucursal",
+              "displayName": "Sucursal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.producto",
+              "nativeQueryRef": "Producto",
+              "displayName": "Producto"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "pbi_cartera_corte"
+                        }
+                      },
+                      "Property": "saldo_actual"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(pbi_cartera_corte.saldo_actual)",
+              "nativeQueryRef": "Saldo",
+              "displayName": "Saldo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "relacion_cuota_ingreso"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.relacion_cuota_ingreso",
+              "nativeQueryRef": "Cuota/ingreso",
+              "displayName": "Cuota/ingreso"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "dias_atraso"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.dias_atraso",
+              "nativeQueryRef": "Días de atraso",
+              "displayName": "Días de atraso"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "puntaje_riesgo"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.puntaje_riesgo",
+              "nativeQueryRef": "Puntaje de riesgo",
+              "displayName": "Puntaje de riesgo"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "pbi_cartera_corte"
+                  }
+                },
+                "Property": "puntaje_riesgo"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": false
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Créditos de riesgo alto, ordenados por puntaje'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "filtro_riesgo_alto",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "pbi_cartera_corte"
+              }
+            },
+            "Property": "nivel_riesgo"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "p",
+              "Entity": "pbi_cartera_corte",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "p"
+                          }
+                        },
+                        "Property": "nivel_riesgo"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'Alto'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

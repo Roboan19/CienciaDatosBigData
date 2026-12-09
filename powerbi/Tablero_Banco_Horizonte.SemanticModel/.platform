@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Tablero_Banco_Horizonte"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7f3d0f9e-478e-469f-87db-99a75e6a18e5"
+  }
+}

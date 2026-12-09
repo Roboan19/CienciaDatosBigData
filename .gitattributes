@@ -1,0 +1,6 @@
+* text=auto eol=crlf
+*.db binary
+*.xlsx binary
+*.png binary
+*.pbix binary
+*.pdf binary

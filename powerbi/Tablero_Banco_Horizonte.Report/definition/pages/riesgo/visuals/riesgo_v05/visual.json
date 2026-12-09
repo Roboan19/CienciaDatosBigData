@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "riesgo_v05",
+  "position": {
+    "x": 440,
+    "y": 85,
+    "z": 4000,
+    "width": 820,
+    "height": 300,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "banda_cuota_ingreso"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.banda_cuota_ingreso",
+              "nativeQueryRef": "banda_cuota_ingreso"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Créditos en mora 30"
+                }
+              },
+              "queryRef": "_Medidas.% Créditos en mora 30",
+              "nativeQueryRef": "% Créditos en mora 30"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_cartera_corte"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "pbi_cartera_corte.producto",
+              "nativeQueryRef": "producto"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Créditos en mora > 30 días según cuota/ingreso (sobreendeudamiento)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

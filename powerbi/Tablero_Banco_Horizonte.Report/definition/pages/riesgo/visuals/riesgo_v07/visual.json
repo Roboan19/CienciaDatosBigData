@@ -1,0 +1,96 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "riesgo_v07",
+  "position": {
+    "x": 440,
+    "y": 395,
+    "z": 6000,
+    "width": 820,
+    "height": 305,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_proyeccion_mora"
+                    }
+                  },
+                  "Property": "mes"
+                }
+              },
+              "queryRef": "pbi_proyeccion_mora.mes",
+              "nativeQueryRef": "mes"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Mora 30 proyectada"
+                }
+              },
+              "queryRef": "_Medidas.% Mora 30 proyectada",
+              "nativeQueryRef": "% Mora 30 proyectada"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "pbi_proyeccion_mora"
+                    }
+                  },
+                  "Property": "producto"
+                }
+              },
+              "queryRef": "pbi_proyeccion_mora.producto",
+              "nativeQueryRef": "producto"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Proyección de mora > 30 días (nov-26 real; dic-26 a feb-27 proyectado)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

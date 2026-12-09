@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Tablero_Banco_Horizonte"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1107b76c-67fc-46d8-8490-af14abeb4658"
+  }
+}

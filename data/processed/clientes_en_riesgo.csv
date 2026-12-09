@@ -1,0 +1,2031 @@
+﻿id_cliente,id_credito,sucursal,producto,saldo_actual,relacion_cuota_ingreso,atrasos_previos_12m,tipo_empleo,antiguedad_cliente_meses,puntaje_riesgo
+CL71316,OP134772,Panamá,Tarjeta de crédito,223.46,0.521,3,Asalariado privado,0,100.0
+CL57682,OP123507,David,Tarjeta de crédito,876.34,0.543,2,Asalariado privado,45,100.0
+CL61742,OP110917,David,Tarjeta de crédito,68.0,0.545,0,Independiente,0,100.0
+CL70906,OP133294,Panamá,Tarjeta de crédito,1364.28,0.481,2,Independiente,0,100.0
+CL71051,OP133449,David,Tarjeta de crédito,1180.77,0.539,2,Asalariado privado,0,100.0
+CL71050,OP133593,David,Tarjeta de crédito,1800.67,0.541,2,Asalariado privado,0,100.0
+CL69630,OP130827,Panamá,Tarjeta de crédito,1159.45,0.55,1,Asalariado privado,0,100.0
+CL68725,OP129246,Panamá,Tarjeta de crédito,1595.02,0.491,3,Asalariado privado,0,100.0
+CL64651,OP133999,Colón,Tarjeta de crédito,252.32,0.539,3,Asalariado privado,18,100.0
+CL69504,OP134729,Panamá,Tarjeta de crédito,3543.61,0.534,2,Sector público,4,100.0
+CL69955,OP131937,Panamá,Tarjeta de crédito,188.41,0.521,2,Asalariado privado,0,100.0
+CL69548,OP130874,Panamá,Tarjeta de crédito,740.21,0.536,0,Independiente,0,99.9
+CL70025,OP131237,Panamá,Tarjeta de crédito,693.4,0.543,1,Asalariado privado,0,99.9
+CL69760,OP130618,David,Tarjeta de crédito,1478.81,0.513,1,Independiente,0,99.9
+CL68177,OP126909,Colón,Tarjeta de crédito,1577.07,0.49,2,Independiente,0,99.9
+CL70290,OP131336,Colón,Tarjeta de crédito,4545.16,0.506,2,Asalariado privado,0,99.9
+CL57911,OP132158,Panamá,Tarjeta de crédito,1022.43,0.52,2,Asalariado privado,53,99.9
+CL67350,OP125135,David,Tarjeta de crédito,1125.51,0.549,0,Asalariado privado,0,99.9
+CL70038,OP131259,Panamá,Tarjeta de crédito,355.97,0.533,0,Independiente,0,99.9
+CL63226,OP132507,Panamá,Tarjeta de crédito,31.89,0.487,2,Independiente,20,99.9
+CL57988,OP100829,Colón,Tarjeta de crédito,1515.75,0.479,2,Asalariado privado,0,99.9
+CL57699,OP100334,David,Tarjeta de crédito,542.38,0.55,0,Asalariado privado,0,99.9
+CL69421,OP129833,Colón,Tarjeta de crédito,731.65,0.509,1,Independiente,0,99.9
+CL68948,OP128609,David,Tarjeta de crédito,2033.14,0.506,2,Sector público,0,99.9
+CL58204,OP126991,Panamá,Tarjeta de crédito,1440.73,0.529,1,Independiente,46,99.9
+CL62838,OP113488,Colón,Tarjeta de crédito,1254.9,0.531,1,Asalariado privado,0,99.9
+CL71565,OP133934,Colón,Tarjeta de crédito,729.69,0.508,1,Independiente,0,99.9
+CL65602,OP129900,Panamá,Tarjeta de crédito,2572.13,0.536,1,Asalariado privado,10,99.9
+CL69215,OP129354,Panamá,Tarjeta de crédito,2115.57,0.544,1,Asalariado privado,0,99.9
+CL71286,OP134682,Panamá,Tarjeta de crédito,2814.91,0.532,1,Independiente,0,99.9
+CL63968,OP127796,David,Tarjeta de crédito,546.22,0.534,1,Asalariado privado,14,99.9
+CL71301,OP134010,Panamá,Tarjeta de crédito,369.51,0.528,1,Asalariado privado,0,99.8
+CL67785,OP134381,Colón,Tarjeta de crédito,305.14,0.519,1,Asalariado privado,9,99.8
+CL69431,OP129943,Colón,Tarjeta de crédito,2512.24,0.528,1,Asalariado privado,0,99.8
+CL69429,OP129862,Colón,Tarjeta de crédito,1410.94,0.547,0,Independiente,0,99.8
+CL62310,OP131566,Colón,Tarjeta de crédito,7029.22,0.525,2,Sector público,25,99.8
+CL69837,OP130642,Colón,Tarjeta de crédito,1908.06,0.522,1,Asalariado privado,0,99.8
+CL54635,OP107571,David,Tarjeta de crédito,1289.98,0.527,0,Asalariado privado,9,99.8
+CL71042,OP133768,David,Tarjeta de crédito,2459.33,0.519,0,Asalariado privado,0,99.8
+CL67356,OP125188,David,Tarjeta de crédito,115.01,0.493,0,Independiente,0,99.8
+CL59501,OP127107,Colón,Tarjeta de crédito,1627.74,0.512,2,Asalariado privado,38,99.8
+CL70854,OP133650,Panamá,Tarjeta de crédito,3087.22,0.488,1,Independiente,0,99.8
+CL59238,OP107084,Panamá,Tarjeta de crédito,663.59,0.548,2,Asalariado privado,5,99.8
+CL64146,OP133718,Panamá,Tarjeta de crédito,744.43,0.53,0,Independiente,19,99.8
+CL62048,OP123073,Panamá,Tarjeta de crédito,1108.93,0.526,0,Independiente,17,99.8
+CL68787,OP128881,Panamá,Tarjeta de crédito,2191.18,0.547,0,Asalariado privado,0,99.8
+CL68580,OP131197,Colón,Tarjeta de crédito,1242.29,0.54,1,Sector público,4,99.8
+CL69831,OP132111,Colón,Tarjeta de crédito,1519.29,0.548,0,Independiente,1,99.8
+CL69745,OP131059,David,Tarjeta de crédito,338.92,0.497,0,Independiente,0,99.8
+CL71589,OP134213,Colón,Tarjeta de crédito,694.27,0.542,0,Asalariado privado,0,99.8
+CL68779,OP129049,Panamá,Tarjeta de crédito,1571.15,0.528,0,Independiente,0,99.8
+CL59166,OP104044,Colón,Tarjeta de crédito,345.07,0.515,0,Independiente,0,99.7
+CL71148,OP133428,Colón,Tarjeta de crédito,1079.67,0.532,0,Independiente,0,99.7
+CL65312,OP120737,Panamá,Tarjeta de crédito,958.33,0.542,0,Independiente,0,99.7
+CL55389,OP102621,David,Tarjeta de crédito,4687.28,0.538,1,Sector público,49,99.7
+CL70862,OP133135,Panamá,Tarjeta de crédito,217.3,0.542,0,Asalariado privado,0,99.7
+CL62987,OP126312,David,Tarjeta de crédito,2956.86,0.519,0,Independiente,16,99.7
+CL69027,OP128979,Colón,Tarjeta de crédito,1053.99,0.507,2,Sector público,0,99.7
+CL50248,OP128902,Panamá,Tarjeta de crédito,1027.87,0.529,1,Asalariado privado,42,99.7
+CL59059,OP103927,Panamá,Tarjeta de crédito,1205.22,0.543,0,Asalariado privado,0,99.7
+CL67070,OP124751,Colón,Tarjeta de crédito,617.08,0.543,1,Asalariado privado,0,99.7
+CL68769,OP128915,Panamá,Tarjeta de crédito,1631.25,0.529,1,Independiente,0,99.7
+CL57956,OP127802,David,Tarjeta de crédito,1823.02,0.509,0,Independiente,48,99.7
+CL68593,OP128251,Colón,Tarjeta de crédito,971.45,0.55,0,Asalariado privado,0,99.7
+CL69585,OP130648,Panamá,Tarjeta de crédito,4155.9,0.519,1,Asalariado privado,0,99.7
+CL68935,OP128590,David,Tarjeta de crédito,1404.18,0.426,2,Independiente,0,99.7
+CL71062,OP133417,David,Tarjeta de crédito,471.26,0.501,0,Independiente,0,99.7
+CL69726,OP130839,David,Tarjeta de crédito,2511.91,0.533,0,Asalariado privado,0,99.7
+CL68744,OP128936,Panamá,Tarjeta de crédito,1073.41,0.549,0,Asalariado privado,0,99.7
+CL71350,OP134612,Panamá,Tarjeta de crédito,1232.08,0.533,0,Asalariado privado,0,99.7
+CL69023,OP128706,Colón,Tarjeta de crédito,1527.29,0.539,0,Independiente,0,99.7
+CL71587,OP134719,Colón,Tarjeta de crédito,600.69,0.543,0,Asalariado privado,0,99.7
+CL63299,OP114792,Panamá,Tarjeta de crédito,1071.53,0.547,0,Sector público,0,99.6
+CL62805,OP115839,David,Tarjeta de crédito,2094.52,0.537,0,Asalariado privado,4,99.6
+CL62633,OP115819,David,Tarjeta de crédito,570.4,0.492,1,Asalariado privado,5,99.6
+CL69519,OP132349,Panamá,Tarjeta de crédito,455.91,0.497,1,Asalariado privado,1,99.6
+CL63996,OP116531,David,Tarjeta de crédito,833.2,0.529,0,Asalariado privado,0,99.6
+CL71324,OP134567,Panamá,Tarjeta de crédito,2117.86,0.524,1,Sector público,0,99.6
+CL57251,OP100001,Colón,Tarjeta de crédito,106.0,0.531,0,Independiente,62,99.6
+CL64645,OP118234,Colón,Tarjeta de crédito,1143.44,0.512,1,Asalariado privado,0,99.6
+CL66667,OP123437,David,Tarjeta de crédito,949.48,0.496,0,Independiente,0,99.6
+CL66380,OP124165,David,Tarjeta de crédito,3515.62,0.496,0,Independiente,1,99.6
+CL71328,OP134605,Panamá,Tarjeta de crédito,429.6,0.524,1,Asalariado privado,0,99.6
+CL71577,OP134107,Colón,Tarjeta de crédito,1281.57,0.533,0,Asalariado privado,0,99.6
+CL71580,OP134094,Colón,Tarjeta de crédito,1098.29,0.539,0,Asalariado privado,0,99.6
+CL70257,OP131387,Colón,Tarjeta de crédito,2466.01,0.509,1,Asalariado privado,0,99.6
+CL58782,OP130229,Panamá,Tarjeta de crédito,1157.26,0.535,2,Asalariado privado,45,99.6
+CL61595,OP132923,Panamá,Tarjeta de crédito,2184.69,0.53,0,Independiente,29,99.6
+CL70900,OP133861,Panamá,Tarjeta de crédito,1803.95,0.511,1,Independiente,0,99.6
+CL69147,OP129322,Panamá,Tarjeta de crédito,2159.67,0.55,1,Sector público,0,99.6
+CL57657,OP127522,Panamá,Tarjeta de crédito,1366.24,0.547,0,Independiente,50,99.6
+CL62134,OP127630,Colón,Tarjeta de crédito,1721.57,0.518,0,Independiente,22,99.6
+CL58658,OP103733,David,Tarjeta de crédito,2028.09,0.479,0,Independiente,2,99.5
+CL67885,OP126992,Panamá,Tarjeta de crédito,1804.18,0.549,0,Sector público,0,99.5
+CL63283,OP115170,Panamá,Tarjeta de crédito,1578.74,0.531,0,Asalariado privado,0,99.5
+CL69160,OP129478,Panamá,Tarjeta de crédito,5070.68,0.481,1,Independiente,0,99.5
+CL68179,OP133407,Colón,Tarjeta de crédito,1853.74,0.513,0,Independiente,7,99.5
+CL65131,OP133851,David,Tarjeta de crédito,2311.03,0.548,0,Sector público,16,99.5
+CL61952,OP129421,Colón,Tarjeta de crédito,1061.06,0.533,0,Asalariado privado,25,99.5
+CL67737,OP131319,Colón,Tarjeta de crédito,1228.55,0.506,1,Independiente,5,99.5
+CL58886,OP111137,Panamá,Tarjeta de crédito,886.43,0.54,0,Asalariado privado,17,99.5
+CL59473,OP104670,David,Tarjeta de crédito,319.63,0.483,0,Independiente,0,99.5
+CL59163,OP128718,Colón,Tarjeta de crédito,375.42,0.538,0,Asalariado privado,42,99.5
+CL50885,OP114088,Panamá,Tarjeta de crédito,2122.53,0.51,1,Asalariado privado,32,99.5
+CL60988,OP129677,Panamá,Tarjeta de crédito,1916.08,0.539,1,Sector público,31,99.5
+CL69164,OP129837,Panamá,Tarjeta de crédito,1284.4,0.524,1,Independiente,0,99.5
+CL71260,OP134818,Panamá,Tarjeta de crédito,273.53,0.538,0,Asalariado privado,0,99.5
+CL69435,OP129438,Colón,Tarjeta de crédito,2233.47,0.462,1,Independiente,0,99.5
+CL67867,OP126961,Panamá,Tarjeta de crédito,1973.36,0.464,1,Independiente,0,99.5
+CL64785,OP134079,Panamá,Tarjeta de crédito,2536.83,0.505,0,Independiente,18,99.5
+CL71136,OP133743,Colón,Tarjeta de crédito,2700.77,0.55,0,Asalariado privado,0,99.5
+CL70262,OP131926,Colón,Tarjeta de crédito,333.12,0.532,0,Asalariado privado,0,99.5
+CL58871,OP126616,Colón,Tarjeta de crédito,1655.53,0.515,1,Asalariado privado,42,99.5
+CL58117,OP121157,David,Tarjeta de crédito,1752.48,0.536,0,Asalariado privado,39,99.4
+CL65790,OP128163,Colón,Tarjeta de crédito,1725.49,0.504,1,Sector público,8,99.4
+CL71124,OP133050,Colón,Tarjeta de crédito,971.71,0.487,0,Independiente,0,99.4
+CL68174,OP127019,Colón,Tarjeta de crédito,2150.61,0.538,0,Asalariado privado,0,99.4
+CL50147,OP132396,Panamá,Tarjeta de crédito,1193.92,0.489,0,Independiente,28,99.4
+CL60139,OP114428,David,Tarjeta de crédito,1811.65,0.546,0,Asalariado privado,18,99.4
+CL69829,OP133643,Colón,Tarjeta de crédito,862.8,0.469,1,Independiente,3,99.4
+CL69371,OP132889,David,Tarjeta de crédito,2777.98,0.461,0,Independiente,3,99.4
+CL67187,OP125502,Panamá,Tarjeta de crédito,2779.91,0.487,0,Independiente,0,99.4
+CL61642,OP128082,Panamá,Tarjeta de crédito,841.67,0.525,1,Asalariado privado,25,99.4
+CL60443,OP132854,David,Tarjeta de crédito,2540.38,0.515,0,Asalariado privado,38,99.4
+CL64648,OP117861,Colón,Tarjeta de crédito,2115.91,0.523,0,Asalariado privado,0,99.4
+CL59411,OP117813,Panamá,Tarjeta de crédito,2108.4,0.506,1,Asalariado privado,26,99.4
+CL69761,OP131025,David,Tarjeta de crédito,2965.41,0.508,0,Asalariado privado,0,99.4
+CL69042,OP128850,Colón,Tarjeta de crédito,5549.65,0.501,1,Asalariado privado,0,99.4
+CL54647,OP109169,David,Tarjeta de crédito,1103.22,0.546,0,Asalariado privado,57,99.4
+CL57787,OP100592,Panamá,Tarjeta de crédito,495.01,0.529,0,Asalariado privado,0,99.4
+CL69820,OP130354,Colón,Tarjeta de crédito,2805.85,0.55,0,Asalariado privado,0,99.4
+CL68247,OP134450,Panamá,Tarjeta de crédito,372.28,0.521,0,Asalariado privado,7,99.4
+CL50160,OP129390,Panamá,Tarjeta de crédito,481.84,0.548,0,Asalariado privado,21,99.4
+CL67151,OP133601,Panamá,Tarjeta de crédito,624.44,0.513,0,Independiente,9,99.3
+CL59659,OP105130,Colón,Tarjeta de crédito,492.59,0.479,1,Independiente,0,99.3
+CL69419,OP129555,Colón,Tarjeta de crédito,2318.96,0.512,0,Asalariado privado,0,99.3
+CL57645,OP100381,Panamá,Tarjeta de crédito,645.83,0.523,0,Independiente,0,99.3
+CL59826,OP128148,Colón,Tarjeta de crédito,2742.64,0.548,0,Sector público,37,99.3
+CL55631,OP131433,David,Tarjeta de crédito,629.94,0.511,1,Asalariado privado,94,99.3
+CL59492,OP130517,Colón,Tarjeta de crédito,4123.69,0.541,0,Asalariado privado,41,99.3
+CL69845,OP130446,Colón,Tarjeta de crédito,958.47,0.505,1,Sector público,0,99.3
+CL51672,OP133709,Panamá,Tarjeta de crédito,173.31,0.496,1,Asalariado privado,54,99.3
+CL51971,OP100387,Panamá,Tarjeta de crédito,815.33,0.538,0,Asalariado privado,2,99.3
+CL54777,OP122428,David,Tarjeta de crédito,1487.33,0.53,0,Asalariado privado,79,99.3
+CL61271,OP127147,Colón,Tarjeta de crédito,1284.63,0.494,0,Independiente,27,99.3
+CL64503,OP121581,Panamá,Tarjeta de crédito,1546.24,0.525,0,Asalariado privado,4,99.3
+CL66266,OP123235,Panamá,Tarjeta de crédito,210.94,0.512,0,Independiente,0,99.3
+CL59487,OP114689,David,Tarjeta de crédito,916.23,0.524,0,Sector público,22,99.3
+CL66667,OP134825,David,Tarjeta de crédito,677.53,0.477,0,Independiente,12,99.3
+CL70453,OP132093,Panamá,Tarjeta de crédito,99.93,0.549,0,Sector público,0,99.3
+CL52593,OP129235,Panamá,Tarjeta de crédito,1439.22,0.514,2,Independiente,156,99.3
+CL68333,OP128137,Panamá,Tarjeta de crédito,1844.5,0.546,1,Independiente,0,99.3
+CL65233,OP119332,Colón,Tarjeta de crédito,671.12,0.481,1,Asalariado privado,0,99.3
+CL64055,OP129892,Colón,Tarjeta de crédito,3349.49,0.478,1,Asalariado privado,15,99.2
+CL71313,OP134683,Panamá,Tarjeta de crédito,403.69,0.543,1,Asalariado privado,0,99.2
+CL67783,OP128093,Colón,Tarjeta de crédito,1087.74,0.475,1,Asalariado privado,2,99.2
+CL69835,OP130695,Colón,Tarjeta de crédito,1053.02,0.483,1,Asalariado privado,0,99.2
+CL70727,OP133914,Colón,Tarjeta de crédito,670.06,0.459,2,Asalariado privado,1,99.2
+CL69430,OP129391,Colón,Tarjeta de crédito,2013.88,0.469,1,Asalariado privado,0,99.2
+CL61351,OP131978,Panamá,Tarjeta de crédito,2287.99,0.519,1,Asalariado privado,31,99.2
+CL71017,OP133231,David,Tarjeta de crédito,971.64,0.468,0,Independiente,0,99.2
+CL69622,OP130594,Panamá,Tarjeta de crédito,2272.82,0.506,0,Asalariado privado,0,99.2
+CL70838,OP133079,Panamá,Tarjeta de crédito,3106.97,0.473,1,Asalariado privado,0,99.2
+CL58148,OP128541,Colón,Tarjeta de crédito,2611.82,0.517,0,Independiente,48,99.2
+CL67942,OP127190,Panamá,Tarjeta de crédito,1618.31,0.469,1,Asalariado privado,0,99.2
+CL64962,OP127518,Colón,Tarjeta de crédito,1301.41,0.523,0,Asalariado privado,10,99.2
+CL60543,OP107703,Panamá,Tarjeta de crédito,2160.02,0.47,1,Asalariado privado,0,99.2
+CL68148,OP134309,Colón,Tarjeta de crédito,1148.84,0.494,0,Independiente,8,99.2
+CL64009,OP116596,David,Tarjeta de crédito,2522.69,0.494,0,Asalariado privado,0,99.2
+CL51491,OP134323,Panamá,Tarjeta de crédito,489.12,0.541,1,Asalariado privado,109,99.2
+CL71153,OP133519,Colón,Tarjeta de crédito,1919.37,0.494,1,Sector público,0,99.2
+CL68749,OP128379,Panamá,Tarjeta de crédito,507.35,0.483,1,Asalariado privado,0,99.2
+CL59960,OP134295,David,Tarjeta de crédito,578.19,0.52,0,Sector público,42,99.2
+CL53556,OP134824,Panamá,Tarjeta de crédito,1364.72,0.529,0,Asalariado privado,29,99.2
+CL69829,OP130750,Colón,Tarjeta de crédito,1087.88,0.456,1,Independiente,0,99.1
+CL71582,OP134584,Colón,Tarjeta de crédito,1098.93,0.479,0,Independiente,0,99.1
+CL57788,OP117015,Panamá,Tarjeta de crédito,188.85,0.521,1,Asalariado privado,36,99.1
+CL51785,OP100151,Panamá,Tarjeta de crédito,403.13,0.548,0,Sector público,76,99.1
+CL69221,OP129831,Panamá,Tarjeta de crédito,5712.76,0.48,0,Asalariado privado,0,99.1
+CL61713,OP131209,David,Tarjeta de crédito,803.85,0.521,0,Sector público,28,99.1
+CL62052,OP111729,Panamá,Tarjeta de crédito,3088.77,0.528,0,Asalariado privado,0,99.1
+CL61439,OP109759,Colón,Tarjeta de crédito,212.82,0.517,0,Sector público,0,99.1
+CL69605,OP130822,Panamá,Tarjeta de crédito,133.91,0.536,0,Sector público,0,99.1
+CL71578,OP134324,Colón,Tarjeta de crédito,941.36,0.473,0,Independiente,0,99.1
+CL69185,OP129489,Panamá,Tarjeta de crédito,7203.36,0.411,2,Independiente,0,99.1
+CL71278,OP134475,Panamá,Tarjeta de crédito,2128.7,0.484,0,Independiente,0,99.1
+CL71191,OP134713,Panamá,Préstamo personal,7010.94,0.541,2,Asalariado privado,0,99.1
+CL66234,OP131466,Panamá,Tarjeta de crédito,148.79,0.494,1,Asalariado privado,9,99.1
+CL53173,OP106591,Panamá,Tarjeta de crédito,608.14,0.502,0,Independiente,46,99.1
+CL60331,OP112448,Colón,Tarjeta de crédito,1064.03,0.514,0,Asalariado privado,13,99.1
+CL71036,OP133066,David,Tarjeta de crédito,1291.77,0.461,0,Independiente,0,99.1
+CL62393,OP112296,Panamá,Tarjeta de crédito,92.0,0.459,0,Independiente,0,99.1
+CL53243,OP131016,Panamá,Tarjeta de crédito,450.11,0.467,1,Independiente,23,99.1
+CL71128,OP133546,Colón,Tarjeta de crédito,314.93,0.5,0,Asalariado privado,0,99.1
+CL71267,OP134821,Panamá,Tarjeta de crédito,1199.32,0.491,0,Asalariado privado,0,99.0
+CL54030,OP100254,Panamá,Tarjeta de crédito,365.65,0.473,1,Independiente,40,99.0
+CL60424,OP111849,David,Tarjeta de crédito,858.59,0.511,0,Sector público,10,99.0
+CL70382,OP132513,Panamá,Préstamo personal,10981.23,0.513,3,Asalariado privado,0,99.0
+CL70852,OP133622,Panamá,Tarjeta de crédito,938.51,0.49,1,Asalariado privado,0,99.0
+CL71561,OP134030,Colón,Tarjeta de crédito,378.08,0.45,1,Independiente,0,99.0
+CL54687,OP105319,David,Tarjeta de crédito,314.82,0.494,0,Asalariado privado,8,99.0
+CL68761,OP128774,Panamá,Tarjeta de crédito,490.55,0.528,0,Asalariado privado,0,99.0
+CL60475,OP128926,Colón,Tarjeta de crédito,1037.6,0.511,1,Sector público,33,99.0
+CL53228,OP134620,Panamá,Tarjeta de crédito,724.05,0.477,2,Asalariado privado,54,99.0
+CL65131,OP119845,David,Tarjeta de crédito,723.82,0.517,0,Sector público,0,99.0
+CL69832,OP130295,Colón,Tarjeta de crédito,274.4,0.454,1,Independiente,0,99.0
+CL61404,OP127753,Colón,Tarjeta de crédito,647.39,0.52,0,Asalariado privado,26,99.0
+CL58163,OP106316,Panamá,Tarjeta de crédito,755.81,0.493,1,Sector público,11,99.0
+CL69939,OP131700,Panamá,Préstamo personal,7244.39,0.525,3,Asalariado privado,0,99.0
+CL70868,OP133316,Panamá,Tarjeta de crédito,1437.49,0.448,2,Asalariado privado,0,99.0
+CL62548,OP113014,Panamá,Tarjeta de crédito,1439.73,0.483,0,Independiente,0,99.0
+CL57871,OP100512,Colón,Tarjeta de crédito,864.44,0.512,0,Asalariado privado,0,99.0
+CL58795,OP103309,Panamá,Tarjeta de crédito,2432.59,0.527,0,Asalariado privado,0,99.0
+CL69171,OP130045,Panamá,Tarjeta de crédito,530.21,0.515,0,Asalariado privado,0,99.0
+CL63105,OP114454,Panamá,Tarjeta de crédito,2448.13,0.515,0,Asalariado privado,0,99.0
+CL63829,OP127499,Panamá,Tarjeta de crédito,722.04,0.541,0,Asalariado privado,13,98.9
+CL71287,OP134399,Panamá,Tarjeta de crédito,166.04,0.516,0,Asalariado privado,0,98.9
+CL69415,OP129415,Colón,Tarjeta de crédito,494.53,0.521,0,Asalariado privado,0,98.9
+CL70826,OP133912,Panamá,Tarjeta de crédito,569.75,0.498,0,Asalariado privado,0,98.9
+CL70029,OP131258,Panamá,Tarjeta de crédito,4100.78,0.447,1,Independiente,0,98.9
+CL62693,OP132031,Panamá,Tarjeta de crédito,1504.96,0.509,1,Asalariado privado,23,98.9
+CL68784,OP128894,Panamá,Tarjeta de crédito,1705.15,0.493,0,Asalariado privado,0,98.9
+CL56185,OP118286,Colón,Tarjeta de crédito,1480.23,0.52,0,Independiente,38,98.9
+CL62825,OP129774,Colón,Tarjeta de crédito,794.07,0.47,1,Asalariado privado,21,98.9
+CL66677,OP123950,David,Tarjeta de crédito,3876.01,0.474,0,Asalariado privado,0,98.9
+CL68558,OP130110,Colón,Tarjeta de crédito,1764.76,0.462,1,Asalariado privado,2,98.9
+CL62656,OP113182,Colón,Tarjeta de crédito,2155.2,0.47,1,Asalariado privado,0,98.9
+CL66261,OP122670,Panamá,Tarjeta de crédito,1150.71,0.488,1,Asalariado privado,0,98.9
+CL70882,OP133220,Panamá,Tarjeta de crédito,447.57,0.503,0,Independiente,0,98.9
+CL55781,OP105817,David,Tarjeta de crédito,1075.4,0.522,0,Independiente,98,98.9
+CL66378,OP122577,David,Tarjeta de crédito,475.6,0.503,0,Asalariado privado,0,98.9
+CL67939,OP127059,Panamá,Tarjeta de crédito,4860.05,0.512,0,Asalariado privado,0,98.9
+CL67903,OP127024,Panamá,Tarjeta de crédito,812.31,0.506,0,Asalariado privado,0,98.9
+CL62735,OP113205,Panamá,Tarjeta de crédito,912.28,0.54,0,Asalariado privado,0,98.9
+CL69559,OP130804,Panamá,Tarjeta de crédito,271.84,0.493,0,Independiente,0,98.9
+CL57616,OP134017,Panamá,Tarjeta de crédito,1639.66,0.489,1,Asalariado privado,57,98.8
+CL57094,OP129506,Colón,Tarjeta de crédito,4849.47,0.444,2,Asalariado privado,27,98.8
+CL56477,OP101255,Colón,Tarjeta de crédito,2482.32,0.444,1,Independiente,8,98.8
+CL71309,OP134020,Panamá,Tarjeta de crédito,681.64,0.505,0,Asalariado privado,0,98.8
+CL60386,OP107215,Panamá,Tarjeta de crédito,521.81,0.534,0,Independiente,0,98.8
+CL69441,OP130182,Colón,Tarjeta de crédito,701.37,0.498,2,Sector público,0,98.8
+CL70845,OP133174,Panamá,Tarjeta de crédito,659.5,0.504,0,Asalariado privado,0,98.8
+CL71289,OP134210,Panamá,Tarjeta de crédito,660.85,0.442,1,Independiente,0,98.8
+CL61185,OP125699,Panamá,Tarjeta de crédito,2118.9,0.525,0,Sector público,25,98.8
+CL59364,OP132829,Panamá,Tarjeta de crédito,2244.97,0.55,0,Sector público,44,98.8
+CL70704,OP132766,Colón,Tarjeta de crédito,670.32,0.481,0,Asalariado privado,0,98.8
+CL55030,OP104760,David,Tarjeta de crédito,1311.6,0.532,0,Asalariado privado,49,98.8
+CL62296,OP128349,Colón,Tarjeta de crédito,3072.96,0.485,1,Asalariado privado,22,98.8
+CL69024,OP128826,Colón,Tarjeta de crédito,177.45,0.507,0,Sector público,0,98.8
+CL52551,OP106272,Panamá,Préstamo personal,3236.86,0.513,3,Asalariado privado,32,98.8
+CL68296,OP127596,Panamá,Tarjeta de crédito,574.16,0.535,0,Sector público,0,98.8
+CL70271,OP131454,Colón,Tarjeta de crédito,4159.31,0.525,0,Asalariado privado,0,98.8
+CL69981,OP131571,Panamá,Tarjeta de crédito,499.4,0.461,1,Asalariado privado,0,98.8
+CL56838,OP126655,Colón,Tarjeta de crédito,3244.79,0.517,0,Independiente,120,98.8
+CL70441,OP132474,Panamá,Tarjeta de crédito,902.66,0.481,1,Asalariado privado,0,98.8
+CL62895,OP133306,Panamá,Tarjeta de crédito,1553.83,0.479,1,Sector público,24,98.7
+CL69598,OP130706,Panamá,Tarjeta de crédito,1875.08,0.504,1,Asalariado privado,0,98.7
+CL69976,OP131667,Panamá,Tarjeta de crédito,656.44,0.535,0,Asalariado privado,0,98.7
+CL55684,OP134744,David,Tarjeta de crédito,1037.32,0.544,0,Asalariado privado,153,98.7
+CL65905,OP132620,Panamá,Tarjeta de crédito,2511.67,0.513,0,Independiente,12,98.7
+CL71330,OP134188,Panamá,Tarjeta de crédito,1291.61,0.502,0,Sector público,0,98.7
+CL60440,OP122573,David,Tarjeta de crédito,477.22,0.479,0,Asalariado privado,26,98.7
+CL69756,OP130413,David,Tarjeta de crédito,1481.57,0.467,0,Asalariado privado,0,98.7
+CL69576,OP130461,Panamá,Tarjeta de crédito,1535.89,0.504,0,Asalariado privado,0,98.7
+CL65524,OP128545,Colón,Tarjeta de crédito,2848.81,0.462,1,Asalariado privado,10,98.7
+CL61096,OP109192,Colón,Tarjeta de crédito,780.14,0.487,0,Asalariado privado,0,98.7
+CL68347,OP128145,Panamá,Tarjeta de crédito,1513.51,0.498,1,Sector público,0,98.7
+CL70392,OP132953,Panamá,Tarjeta de crédito,964.26,0.483,1,Asalariado privado,0,98.7
+CL56671,OP126977,Colón,Tarjeta de crédito,606.0,0.491,1,Sector público,44,98.7
+CL52663,OP134304,Panamá,Tarjeta de crédito,512.12,0.492,0,Independiente,54,98.7
+CL68562,OP132268,Colón,Tarjeta de crédito,1112.83,0.534,0,Sector público,4,98.7
+CL69616,OP130786,Panamá,Tarjeta de crédito,6263.76,0.508,0,Sector público,0,98.7
+CL68942,OP129153,David,Tarjeta de crédito,1049.65,0.481,1,Sector público,0,98.7
+CL51428,OP122347,Panamá,Tarjeta de crédito,4911.8,0.5,1,Asalariado privado,106,98.7
+CL68475,OP127831,David,Tarjeta de crédito,1234.49,0.435,1,Asalariado privado,0,98.7
+CL68320,OP127937,Panamá,Tarjeta de crédito,713.83,0.481,0,Asalariado privado,0,98.7
+CL63117,OP129786,Panamá,Tarjeta de crédito,1629.96,0.435,1,Independiente,19,98.6
+CL50739,OP134159,Panamá,Tarjeta de crédito,186.24,0.504,1,Independiente,164,98.6
+CL64662,OP134767,Colón,Tarjeta de crédito,1447.37,0.447,1,Independiente,19,98.6
+CL71123,OP133915,Colón,Tarjeta de crédito,812.54,0.489,0,Asalariado privado,0,98.6
+CL69018,OP129244,Colón,Tarjeta de crédito,964.46,0.481,0,Asalariado privado,0,98.6
+CL71343,OP134395,Panamá,Tarjeta de crédito,1012.3,0.477,1,Asalariado privado,0,98.6
+CL67336,OP129023,David,Tarjeta de crédito,605.78,0.475,0,Asalariado privado,4,98.6
+CL61025,OP132546,Panamá,Tarjeta de crédito,2535.13,0.524,0,Sector público,34,98.6
+CL51445,OP119403,Panamá,Tarjeta de crédito,539.58,0.454,3,Independiente,16,98.6
+CL68295,OP127671,Panamá,Tarjeta de crédito,2283.47,0.507,0,Sector público,0,98.6
+CL60026,OP128644,Panamá,Tarjeta de crédito,3070.09,0.459,2,Asalariado privado,35,98.6
+CL57684,OP132194,David,Tarjeta de crédito,1137.52,0.464,1,Asalariado privado,55,98.6
+CL68075,OP126671,David,Tarjeta de crédito,1602.79,0.459,0,Asalariado privado,0,98.6
+CL51738,OP132209,Panamá,Tarjeta de crédito,258.0,0.462,1,Asalariado privado,33,98.6
+CL67806,OP128558,Panamá,Tarjeta de crédito,1276.19,0.49,0,Sector público,1,98.6
+CL68284,OP128038,Panamá,Tarjeta de crédito,436.47,0.502,0,Asalariado privado,0,98.6
+CL50720,OP131638,Panamá,Tarjeta de crédito,1369.4,0.53,0,Independiente,100,98.6
+CL51807,OP133921,Panamá,Tarjeta de crédito,595.52,0.524,1,Asalariado privado,135,98.6
+CL65943,OP121804,Panamá,Tarjeta de crédito,4789.51,0.466,1,Asalariado privado,0,98.6
+CL70267,OP131512,Colón,Tarjeta de crédito,2203.66,0.458,0,Independiente,0,98.6
+CL55026,OP133521,David,Tarjeta de crédito,341.45,0.482,0,Asalariado privado,36,98.5
+CL66547,OP125476,Panamá,Tarjeta de crédito,2079.34,0.5,0,Asalariado privado,2,98.5
+CL57730,OP103047,Colón,Tarjeta de crédito,2042.11,0.489,0,Asalariado privado,7,98.5
+CL56069,OP115148,David,Tarjeta de crédito,1241.52,0.535,0,Sector público,57,98.5
+CL56011,OP132450,David,Tarjeta de crédito,2016.14,0.424,2,Asalariado privado,46,98.5
+CL63019,OP130031,Colón,Tarjeta de crédito,1287.83,0.469,1,Sector público,20,98.5
+CL54558,OP130876,David,Tarjeta de crédito,1477.28,0.514,0,Independiente,121,98.5
+CL68734,OP128925,Panamá,Tarjeta de crédito,527.15,0.516,0,Sector público,0,98.5
+CL71259,OP134410,Panamá,Tarjeta de crédito,293.4,0.489,0,Asalariado privado,0,98.5
+CL66733,OP123277,Colón,Tarjeta de crédito,4883.58,0.434,1,Asalariado privado,0,98.5
+CL67877,OP126832,Panamá,Tarjeta de crédito,1663.34,0.494,1,Sector público,0,98.5
+CL70030,OP131373,Panamá,Tarjeta de crédito,3034.02,0.474,0,Independiente,0,98.5
+CL66143,OP127131,Colón,Tarjeta de crédito,334.48,0.513,0,Sector público,5,98.5
+CL62359,OP126983,Panamá,Tarjeta de crédito,1659.92,0.486,0,Asalariado privado,19,98.5
+CL69202,OP129526,Panamá,Tarjeta de crédito,1343.5,0.512,0,Sector público,0,98.5
+CL71469,OP133943,David,Tarjeta de crédito,798.95,0.412,1,Independiente,0,98.5
+CL71495,OP134419,David,Tarjeta de crédito,601.17,0.441,1,Sector público,0,98.5
+CL71337,OP134548,Panamá,Tarjeta de crédito,295.6,0.474,0,Asalariado privado,0,98.5
+CL64995,OP130515,Panamá,Tarjeta de crédito,1039.74,0.527,1,Sector público,12,98.5
+CL69562,OP130375,Panamá,Tarjeta de crédito,1149.41,0.469,1,Sector público,0,98.5
+CL67869,OP126913,Panamá,Tarjeta de crédito,1767.12,0.444,2,Sector público,0,98.5
+CL70828,OP133337,Panamá,Tarjeta de crédito,1931.5,0.411,2,Asalariado privado,0,98.4
+CL67941,OP126845,Panamá,Tarjeta de crédito,1406.04,0.538,0,Sector público,0,98.4
+CL68584,OP128158,Colón,Tarjeta de crédito,1132.15,0.495,0,Sector público,0,98.4
+CL66240,OP122531,Panamá,Tarjeta de crédito,1178.82,0.488,0,Asalariado privado,0,98.4
+CL67747,OP130657,Colón,Tarjeta de crédito,2371.17,0.489,0,Asalariado privado,5,98.4
+CL69425,OP129761,Colón,Tarjeta de crédito,1724.87,0.421,1,Independiente,0,98.4
+CL60097,OP106565,Panamá,Tarjeta de crédito,980.1,0.493,0,Sector público,0,98.4
+CL59798,OP130022,Colón,Tarjeta de crédito,1362.28,0.503,0,Asalariado privado,39,98.4
+CL68233,OP130111,Panamá,Tarjeta de crédito,1596.33,0.506,0,Sector público,2,98.4
+CL70203,OP131493,David,Tarjeta de crédito,3682.18,0.425,1,Asalariado privado,0,98.4
+CL66286,OP122555,Panamá,Tarjeta de crédito,725.26,0.55,0,Sector público,0,98.4
+CL65433,OP122321,David,Tarjeta de crédito,967.47,0.451,1,Sector público,2,98.4
+CL62422,OP118263,David,Tarjeta de crédito,1601.5,0.46,0,Asalariado privado,8,98.4
+CL65160,OP129582,David,Tarjeta de crédito,2148.54,0.446,1,Asalariado privado,11,98.4
+CL53378,OP109721,Panamá,Tarjeta de crédito,3176.44,0.528,0,Asalariado privado,58,98.4
+CL55483,OP109120,David,Tarjeta de crédito,970.79,0.444,0,Independiente,11,98.4
+CL53059,OP110505,Panamá,Tarjeta de crédito,1900.35,0.505,0,Sector público,4,98.4
+CL67750,OP126170,Colón,Tarjeta de crédito,1212.86,0.453,1,Asalariado privado,0,98.4
+CL64006,OP116752,David,Tarjeta de crédito,2445.48,0.481,0,Sector público,0,98.4
+CL71144,OP133563,Colón,Tarjeta de crédito,512.1,0.444,1,Asalariado privado,0,98.4
+CL51113,OP102895,Panamá,Tarjeta de crédito,586.24,0.505,0,Asalariado privado,44,98.3
+CL55562,OP116569,David,Tarjeta de crédito,963.65,0.488,0,Asalariado privado,32,98.3
+CL57703,OP111806,David,Tarjeta de crédito,838.5,0.447,1,Asalariado privado,28,98.3
+CL67679,OP126341,David,Tarjeta de crédito,727.12,0.488,0,Asalariado privado,0,98.3
+CL58923,OP132872,Panamá,Tarjeta de crédito,332.15,0.51,0,Asalariado privado,47,98.3
+CL51022,OP134404,Panamá,Tarjeta de crédito,6016.29,0.538,0,Asalariado privado,145,98.3
+CL69428,OP129810,Colón,Tarjeta de crédito,1742.68,0.496,0,Sector público,0,98.3
+CL68502,OP127633,David,Tarjeta de crédito,996.96,0.493,0,Asalariado privado,0,98.3
+CL65602,OP120846,Panamá,Tarjeta de crédito,1807.43,0.471,0,Asalariado privado,0,98.3
+CL68356,OP127705,Panamá,Tarjeta de crédito,456.74,0.474,1,Sector público,0,98.3
+CL70821,OP133293,Panamá,Préstamo personal,7200.99,0.549,0,Independiente,0,98.3
+CL67421,OP133144,Colón,Tarjeta de crédito,2261.07,0.432,1,Independiente,8,98.3
+CL70279,OP131524,Colón,Tarjeta de crédito,1502.36,0.44,1,Asalariado privado,0,98.3
+CL60891,OP130815,David,Tarjeta de crédito,886.08,0.461,0,Asalariado privado,32,98.3
+CL69031,OP129142,Colón,Tarjeta de crédito,1157.09,0.42,1,Independiente,0,98.3
+CL68770,OP128641,Panamá,Tarjeta de crédito,1414.74,0.453,0,Independiente,0,98.3
+CL59824,OP105486,Colón,Tarjeta de crédito,5233.79,0.48,0,Asalariado privado,0,98.3
+CL59452,OP117974,David,Tarjeta de crédito,2040.66,0.437,1,Asalariado privado,26,98.3
+CL63775,OP127431,Colón,Tarjeta de crédito,1727.31,0.49,0,Sector público,14,98.3
+CL71122,OP133752,Colón,Tarjeta de crédito,1777.72,0.442,1,Asalariado privado,0,98.3
+CL59888,OP129607,Panamá,Tarjeta de crédito,1304.28,0.456,1,Asalariado privado,37,98.2
+CL58490,OP102287,Panamá,Tarjeta de crédito,356.25,0.47,0,Asalariado privado,0,98.2
+CL69411,OP130052,Colón,Tarjeta de crédito,2436.74,0.497,0,Asalariado privado,0,98.2
+CL71314,OP134539,Panamá,Tarjeta de crédito,4497.44,0.538,0,Sector público,0,98.2
+CL69561,OP130651,Panamá,Tarjeta de crédito,2094.84,0.499,0,Independiente,0,98.2
+CL58910,OP119229,Panamá,Tarjeta de crédito,1086.73,0.485,0,Asalariado privado,31,98.2
+CL63027,OP118786,Colón,Tarjeta de crédito,1448.03,0.482,0,Asalariado privado,6,98.2
+CL51742,OP112903,Panamá,Tarjeta de crédito,1790.57,0.511,0,Asalariado privado,30,98.2
+CL68300,OP127543,Panamá,Tarjeta de crédito,2102.7,0.474,0,Sector público,0,98.2
+CL64856,OP122477,David,Tarjeta de crédito,932.33,0.462,0,Asalariado privado,4,98.2
+CL53215,OP113051,Panamá,Tarjeta de crédito,3675.9,0.508,0,Sector público,18,98.2
+CL52253,OP128277,Panamá,Tarjeta de crédito,605.27,0.539,0,Sector público,107,98.2
+CL51923,OP114179,Panamá,Tarjeta de crédito,508.26,0.511,0,Asalariado privado,96,98.2
+CL61221,OP123860,David,Tarjeta de crédito,852.51,0.536,0,Asalariado privado,23,98.2
+CL57126,OP130376,Colón,Tarjeta de crédito,408.8,0.462,1,Asalariado privado,62,98.2
+CL71566,OP134176,Colón,Tarjeta de crédito,233.46,0.438,0,Independiente,0,98.2
+CL50900,OP109270,Panamá,Tarjeta de crédito,521.39,0.501,0,Asalariado privado,104,98.2
+CL62548,OP116480,Panamá,Tarjeta de crédito,1108.27,0.432,1,Independiente,5,98.2
+CL71266,OP134263,Panamá,Tarjeta de crédito,1020.0,0.428,1,Asalariado privado,0,98.2
+CL61315,OP134344,Panamá,Tarjeta de crédito,148.17,0.486,0,Asalariado privado,33,98.2
+CL71223,OP134591,Panamá,Préstamo personal,1750.13,0.506,3,Asalariado privado,0,98.2
+CL69409,OP129769,Colón,Tarjeta de crédito,558.7,0.482,0,Asalariado privado,0,98.1
+CL58630,OP134647,Panamá,Tarjeta de crédito,3854.35,0.48,0,Independiente,50,98.1
+CL65218,OP131200,Colón,Tarjeta de crédito,2613.4,0.499,1,Sector público,13,98.1
+CL61767,OP125944,Colón,Tarjeta de crédito,1718.94,0.476,0,Asalariado privado,23,98.1
+CL58650,OP111349,Panamá,Tarjeta de crédito,1341.48,0.422,1,Independiente,20,98.1
+CL68078,OP127037,David,Tarjeta de crédito,2252.2,0.425,0,Independiente,0,98.1
+CL69592,OP130608,Panamá,Tarjeta de crédito,805.03,0.465,1,Asalariado privado,0,98.1
+CL52217,OP112589,Panamá,Tarjeta de crédito,332.88,0.532,0,Sector público,68,98.1
+CL65699,OP127538,Panamá,Préstamo personal,6570.71,0.523,2,Asalariado privado,7,98.1
+CL57612,OP113452,Panamá,Tarjeta de crédito,1002.61,0.546,0,Asalariado privado,32,98.1
+CL57710,OP122421,Colón,Tarjeta de crédito,289.43,0.477,0,Independiente,44,98.1
+CL66277,OP122553,Panamá,Tarjeta de crédito,552.48,0.469,0,Independiente,0,98.1
+CL70698,OP132602,Colón,Tarjeta de crédito,300.19,0.539,0,Sector público,0,98.1
+CL71305,OP134182,Panamá,Tarjeta de crédito,265.73,0.463,1,Sector público,0,98.1
+CL50214,OP129926,Panamá,Tarjeta de crédito,2383.52,0.45,1,Independiente,91,98.1
+CL57810,OP129204,Panamá,Tarjeta de crédito,1081.63,0.496,0,Asalariado privado,51,98.1
+CL52058,OP133074,Panamá,Tarjeta de crédito,1864.35,0.533,0,Independiente,67,98.1
+CL65211,OP119804,Colón,Tarjeta de crédito,4124.84,0.444,1,Asalariado privado,0,98.1
+CL57981,OP128079,Colón,Tarjeta de crédito,871.32,0.522,0,Sector público,49,98.1
+CL54361,OP120770,David,Tarjeta de crédito,2482.67,0.512,0,Sector público,91,98.1
+CL70274,OP131627,Colón,Tarjeta de crédito,581.56,0.5,0,Sector público,0,98.0
+CL70176,OP131435,David,Tarjeta de crédito,913.67,0.421,1,Asalariado privado,0,98.0
+CL61106,OP130225,Panamá,Tarjeta de crédito,3344.76,0.475,0,Asalariado privado,30,98.0
+CL68442,OP128099,David,Préstamo personal,2928.59,0.502,2,Asalariado privado,0,98.0
+CL55741,OP114760,David,Tarjeta de crédito,648.59,0.473,0,Asalariado privado,56,98.0
+CL59120,OP105263,David,Tarjeta de crédito,894.1,0.375,1,Independiente,3,98.0
+CL70473,OP132954,Panamá,Tarjeta de crédito,1311.74,0.448,0,Independiente,0,98.0
+CL67775,OP134077,Colón,Tarjeta de crédito,463.75,0.438,0,Independiente,8,98.0
+CL68351,OP133742,Panamá,Tarjeta de crédito,1652.01,0.453,0,Asalariado privado,5,98.0
+CL59017,OP133607,Colón,Tarjeta de crédito,2239.16,0.481,1,Asalariado privado,48,98.0
+CL71262,OP134473,Panamá,Tarjeta de crédito,888.7,0.466,0,Asalariado privado,0,98.0
+CL57978,OP130727,Colón,Tarjeta de crédito,423.15,0.488,1,Sector público,51,98.0
+CL64703,OP126610,Panamá,Tarjeta de crédito,4602.62,0.464,0,Asalariado privado,9,98.0
+CL69193,OP130112,Panamá,Tarjeta de crédito,3076.54,0.44,0,Independiente,0,98.0
+CL70715,OP132216,Colón,Tarjeta de crédito,915.63,0.497,0,Sector público,0,98.0
+CL61019,OP128525,Panamá,Tarjeta de crédito,2550.15,0.471,0,Asalariado privado,29,98.0
+CL65453,OP120345,David,Tarjeta de crédito,637.49,0.438,0,Asalariado privado,0,98.0
+CL51301,OP131785,Panamá,Tarjeta de crédito,4955.21,0.521,0,Asalariado privado,52,98.0
+CL67053,OP127135,Colón,Tarjeta de crédito,277.89,0.466,0,Asalariado privado,2,98.0
+CL56315,OP127803,Colón,Tarjeta de crédito,1278.54,0.509,1,Asalariado privado,161,98.0
+CL58526,OP109645,David,Préstamo personal,2072.3,0.532,0,Independiente,17,98.0
+CL69223,OP129431,Panamá,Tarjeta de crédito,912.06,0.352,2,Independiente,0,97.9
+CL68064,OP126857,David,Tarjeta de crédito,2641.13,0.361,3,Asalariado privado,0,97.9
+CL66771,OP130558,Panamá,Tarjeta de crédito,2348.9,0.454,1,Sector público,7,97.9
+CL55090,OP111697,David,Tarjeta de crédito,788.5,0.517,0,Sector público,131,97.9
+CL58552,OP109238,Colón,Tarjeta de crédito,1448.68,0.462,0,Asalariado privado,16,97.9
+CL54062,OP109297,Panamá,Tarjeta de crédito,2494.13,0.479,0,Sector público,6,97.9
+CL67591,OP129341,Panamá,Préstamo personal,17662.08,0.542,1,Asalariado privado,3,97.9
+CL68171,OP127025,Colón,Tarjeta de crédito,385.63,0.446,0,Independiente,0,97.9
+CL56576,OP111006,Colón,Tarjeta de crédito,1569.74,0.459,0,Independiente,38,97.9
+CL69996,OP131134,Panamá,Tarjeta de crédito,1942.51,0.425,1,Asalariado privado,0,97.9
+CL66987,OP124659,David,Tarjeta de crédito,482.32,0.435,1,Asalariado privado,0,97.9
+CL54792,OP116639,David,Tarjeta de crédito,366.06,0.449,0,Asalariado privado,40,97.9
+CL71247,OP134286,Panamá,Préstamo personal,4094.04,0.491,2,Asalariado privado,0,97.9
+CL70699,OP132835,Colón,Tarjeta de crédito,1161.06,0.431,1,Asalariado privado,0,97.9
+CL63894,OP116510,Panamá,Tarjeta de crédito,1307.49,0.466,0,Asalariado privado,0,97.9
+CL56009,OP105100,David,Tarjeta de crédito,5452.88,0.47,0,Sector público,30,97.9
+CL64859,OP127432,David,Préstamo personal,6580.66,0.517,1,Asalariado privado,10,97.9
+CL60637,OP128160,Panamá,Préstamo personal,2165.04,0.521,3,Asalariado privado,31,97.9
+CL71137,OP133075,Colón,Tarjeta de crédito,1358.7,0.371,3,Asalariado privado,0,97.9
+CL61028,OP108937,Panamá,Tarjeta de crédito,1229.35,0.485,0,Asalariado privado,0,97.9
+CL61168,OP133877,Panamá,Tarjeta de crédito,4093.8,0.481,0,Asalariado privado,34,97.8
+CL51392,OP114828,Panamá,Tarjeta de crédito,254.34,0.531,0,Asalariado privado,142,97.8
+CL57845,OP134747,Colón,Tarjeta de crédito,2520.0,0.499,0,Asalariado privado,57,97.8
+CL52479,OP130055,Panamá,Tarjeta de crédito,357.26,0.373,3,Independiente,92,97.8
+CL71265,OP134819,Panamá,Tarjeta de crédito,540.97,0.44,0,Asalariado privado,0,97.8
+CL67921,OP127361,Panamá,Tarjeta de crédito,613.83,0.462,1,Sector público,0,97.8
+CL70280,OP131603,Colón,Tarjeta de crédito,1017.96,0.475,0,Asalariado privado,0,97.8
+CL52312,OP110370,Panamá,Tarjeta de crédito,1141.69,0.478,0,Independiente,23,97.8
+CL57955,OP110702,David,Tarjeta de crédito,1417.61,0.37,1,Independiente,23,97.8
+CL61189,OP109284,Panamá,Tarjeta de crédito,948.53,0.451,0,Asalariado privado,0,97.8
+CL58819,OP126624,David,Tarjeta de crédito,1521.39,0.36,2,Independiente,41,97.8
+CL70883,OP133623,Panamá,Tarjeta de crédito,3333.95,0.512,0,Asalariado privado,0,97.8
+CL71239,OP134708,Panamá,Préstamo personal,6312.96,0.543,1,Asalariado privado,0,97.8
+CL66355,OP123057,David,Préstamo personal,23487.27,0.538,0,Asalariado privado,0,97.8
+CL69834,OP130806,Colón,Tarjeta de crédito,739.46,0.458,0,Asalariado privado,0,97.8
+CL69833,OP130753,Colón,Tarjeta de crédito,245.41,0.448,0,Asalariado privado,0,97.8
+CL71141,OP133502,Colón,Tarjeta de crédito,2102.25,0.495,1,Sector público,0,97.8
+CL68183,OP127035,Colón,Tarjeta de crédito,1126.41,0.425,1,Asalariado privado,0,97.8
+CL71455,OP134594,David,Tarjeta de crédito,1625.28,0.534,0,Sector público,0,97.8
+CL56837,OP129409,Colón,Préstamo personal,24458.19,0.496,1,Independiente,23,97.8
+CL71272,OP134027,Panamá,Tarjeta de crédito,280.68,0.429,1,Asalariado privado,0,97.7
+CL56205,OP121129,Colón,Tarjeta de crédito,2504.28,0.487,0,Asalariado privado,44,97.7
+CL69926,OP131950,Panamá,Préstamo personal,6307.68,0.528,1,Asalariado privado,0,97.7
+CL62823,OP134625,Colón,Préstamo personal,9471.58,0.495,2,Asalariado privado,26,97.7
+CL69817,OP131041,Colón,Préstamo personal,15827.56,0.544,0,Independiente,0,97.7
+CL71044,OP133203,David,Tarjeta de crédito,1383.99,0.476,0,Asalariado privado,0,97.7
+CL70859,OP133760,Panamá,Tarjeta de crédito,391.38,0.407,2,Asalariado privado,0,97.7
+CL65649,OP131327,Panamá,Préstamo personal,5001.08,0.528,1,Asalariado privado,11,97.7
+CL70705,OP132774,Colón,Tarjeta de crédito,2750.41,0.426,0,Independiente,0,97.7
+CL68609,OP128261,Colón,Tarjeta de crédito,2539.7,0.436,0,Independiente,0,97.7
+CL68585,OP127847,Colón,Tarjeta de crédito,799.01,0.482,0,Sector público,0,97.7
+CL60062,OP128035,Panamá,Tarjeta de crédito,982.3,0.503,0,Sector público,34,97.7
+CL59847,OP134062,Panamá,Préstamo personal,9110.37,0.477,3,Independiente,42,97.7
+CL71298,OP134179,Panamá,Tarjeta de crédito,784.33,0.425,0,Independiente,0,97.7
+CL53650,OP133044,Panamá,Tarjeta de crédito,496.82,0.481,1,Sector público,48,97.7
+CL65843,OP130336,Panamá,Tarjeta de crédito,1253.11,0.452,1,Sector público,9,97.7
+CL58096,OP101105,David,Tarjeta de crédito,3478.53,0.37,1,Independiente,0,97.7
+CL56160,OP134659,Colón,Tarjeta de crédito,881.64,0.469,0,Asalariado privado,57,97.7
+CL71333,OP134681,Panamá,Tarjeta de crédito,2722.91,0.408,2,Sector público,0,97.7
+CL55609,OP132281,David,Tarjeta de crédito,1035.01,0.524,0,Asalariado privado,167,97.7
+CL62590,OP134046,Panamá,Tarjeta de crédito,187.14,0.514,0,Asalariado privado,26,97.7
+CL69013,OP129045,Colón,Tarjeta de crédito,1603.95,0.49,0,Asalariado privado,0,97.6
+CL69084,OP132484,Panamá,Tarjeta de crédito,1406.89,0.371,1,Independiente,3,97.6
+CL70377,OP132369,Panamá,Préstamo personal,15236.67,0.542,2,Sector público,0,97.6
+CL69759,OP130756,David,Tarjeta de crédito,2264.84,0.427,0,Asalariado privado,0,97.6
+CL56623,OP124481,Colón,Tarjeta de crédito,495.01,0.519,0,Asalariado privado,82,97.6
+CL56365,OP129379,Colón,Tarjeta de crédito,1156.58,0.446,0,Independiente,42,97.6
+CL54723,OP112496,David,Tarjeta de crédito,6400.0,0.476,0,Sector público,29,97.6
+CL66460,OP123090,Colón,Tarjeta de crédito,2353.16,0.38,2,Asalariado privado,0,97.6
+CL58359,OP113210,David,Tarjeta de crédito,2080.45,0.443,0,Asalariado privado,26,97.6
+CL62830,OP113336,Colón,Tarjeta de crédito,1106.43,0.417,0,Independiente,0,97.6
+CL69602,OP130377,Panamá,Tarjeta de crédito,1229.66,0.474,0,Sector público,0,97.6
+CL70261,OP131831,Colón,Tarjeta de crédito,336.31,0.431,0,Independiente,0,97.6
+CL58801,OP103314,Panamá,Tarjeta de crédito,637.04,0.523,0,Asalariado privado,0,97.6
+CL69149,OP130100,Panamá,Tarjeta de crédito,1441.96,0.546,0,Asalariado privado,0,97.6
+CL60079,OP131699,Panamá,Préstamo personal,5318.67,0.516,2,Asalariado privado,39,97.6
+CL70254,OP131894,Colón,Tarjeta de crédito,777.8,0.423,2,Asalariado privado,0,97.6
+CL50741,OP129054,Panamá,Tarjeta de crédito,605.05,0.5,0,Independiente,129,97.6
+CL70691,OP132667,Colón,Tarjeta de crédito,1534.76,0.479,0,Sector público,0,97.6
+CL64934,OP132700,Colón,Tarjeta de crédito,2491.1,0.472,0,Asalariado privado,16,97.6
+CL64306,OP117563,David,Tarjeta de crédito,5440.08,0.374,1,Independiente,0,97.6
+CL50938,OP130119,Panamá,Tarjeta de crédito,1660.53,0.54,0,Asalariado privado,169,97.5
+CL63121,OP129920,David,Préstamo personal,8788.96,0.507,1,Independiente,19,97.5
+CL70719,OP132558,Colón,Tarjeta de crédito,2005.77,0.458,0,Sector público,0,97.5
+CL68997,OP129229,Colón,Préstamo personal,10867.76,0.543,1,Sector público,0,97.5
+CL63664,OP116292,David,Tarjeta de crédito,945.91,0.391,1,Asalariado privado,0,97.5
+CL58307,OP113860,Panamá,Tarjeta de crédito,1611.99,0.498,0,Independiente,27,97.5
+CL69339,OP129608,David,Tarjeta de crédito,2498.6,0.432,0,Asalariado privado,0,97.5
+CL70908,OP133728,Panamá,Tarjeta de crédito,331.01,0.472,0,Asalariado privado,0,97.5
+CL68085,OP126670,David,Tarjeta de crédito,1440.32,0.419,0,Asalariado privado,0,97.5
+CL50137,OP101189,Panamá,Tarjeta de crédito,357.1,0.461,1,Sector público,16,97.5
+CL69549,OP130563,Panamá,Tarjeta de crédito,1792.61,0.483,0,Sector público,0,97.5
+CL61197,OP109492,Panamá,Tarjeta de crédito,267.99,0.469,0,Sector público,0,97.5
+CL63148,OP127268,David,Tarjeta de crédito,2366.08,0.36,1,Independiente,16,97.5
+CL58198,OP108668,Panamá,Tarjeta de crédito,2227.28,0.351,2,Independiente,17,97.5
+CL55258,OP116427,David,Tarjeta de crédito,653.12,0.46,0,Asalariado privado,56,97.5
+CL70433,OP132394,Panamá,Tarjeta de crédito,596.02,0.495,0,Sector público,0,97.5
+CL57429,OP127660,Colón,Tarjeta de crédito,3863.66,0.407,1,Asalariado privado,19,97.5
+CL70823,OP133878,Panamá,Tarjeta de crédito,2257.08,0.467,0,Sector público,0,97.5
+CL63084,OP119962,Panamá,Tarjeta de crédito,1336.51,0.442,0,Asalariado privado,7,97.5
+CL51727,OP133905,Panamá,Tarjeta de crédito,1198.98,0.487,0,Asalariado privado,98,97.5
+CL69990,OP131884,Panamá,Tarjeta de crédito,823.64,0.459,1,Sector público,0,97.4
+CL51323,OP113758,Panamá,Tarjeta de crédito,3662.05,0.508,0,Sector público,55,97.4
+CL70455,OP132205,Panamá,Tarjeta de crédito,803.02,0.468,0,Asalariado privado,0,97.4
+CL68897,OP128476,David,Préstamo personal,13077.01,0.487,2,Asalariado privado,0,97.4
+CL56350,OP132761,Colón,Tarjeta de crédito,1384.94,0.412,1,Asalariado privado,27,97.4
+CL50702,OP100380,Panamá,Tarjeta de crédito,123.26,0.453,0,Asalariado privado,3,97.4
+CL50884,OP114132,Panamá,Tarjeta de crédito,902.81,0.499,0,Sector público,68,97.4
+CL68288,OP127842,Panamá,Tarjeta de crédito,725.9,0.448,0,Asalariado privado,0,97.4
+CL71474,OP134638,David,Tarjeta de crédito,695.56,0.371,1,Independiente,0,97.4
+CL52756,OP121338,Panamá,Tarjeta de crédito,4292.43,0.487,0,Sector público,57,97.4
+CL54530,OP133400,David,Tarjeta de crédito,1293.03,0.492,0,Asalariado privado,179,97.4
+CL64966,OP133241,Colón,Tarjeta de crédito,1574.97,0.443,1,Sector público,16,97.4
+CL62188,OP111990,Panamá,Tarjeta de crédito,2360.34,0.43,0,Asalariado privado,0,97.4
+CL70032,OP131341,Panamá,Tarjeta de crédito,1478.43,0.441,0,Independiente,0,97.4
+CL57012,OP127885,Colón,Tarjeta de crédito,3466.41,0.504,0,Independiente,186,97.4
+CL68439,OP134674,David,Préstamo personal,17444.28,0.513,1,Asalariado privado,6,97.4
+CL69226,OP130069,Panamá,Tarjeta de crédito,504.12,0.472,0,Sector público,0,97.4
+CL69422,OP129445,Colón,Tarjeta de crédito,1717.88,0.412,0,Independiente,0,97.4
+CL70622,OP132945,David,Tarjeta de crédito,3483.63,0.422,0,Asalariado privado,0,97.4
+CL69987,OP131999,Panamá,Tarjeta de crédito,3707.69,0.367,1,Independiente,0,97.4
+CL67921,OP128374,Panamá,Tarjeta de crédito,831.77,0.478,0,Sector público,1,97.4
+CL58176,OP110065,Panamá,Préstamo personal,3946.03,0.54,0,Independiente,20,97.3
+CL69175,OP129778,Panamá,Tarjeta de crédito,722.73,0.476,0,Asalariado privado,0,97.3
+CL66169,OP126385,Colón,Tarjeta de crédito,2053.75,0.415,0,Independiente,5,97.3
+CL69039,OP128853,Colón,Tarjeta de crédito,1073.67,0.448,0,Sector público,0,97.3
+CL57680,OP130332,David,Tarjeta de crédito,100.27,0.355,3,Asalariado privado,53,97.3
+CL64314,OP130328,David,Préstamo personal,12955.57,0.507,1,Independiente,15,97.3
+CL51027,OP106913,Panamá,Tarjeta de crédito,287.0,0.453,1,Independiente,122,97.3
+CL59374,OP113125,Panamá,Tarjeta de crédito,2236.36,0.47,0,Asalariado privado,18,97.3
+CL70182,OP131765,David,Tarjeta de crédito,621.84,0.332,2,Independiente,0,97.3
+CL52476,OP134327,Panamá,Tarjeta de crédito,299.07,0.506,0,Asalariado privado,58,97.3
+CL57351,OP133936,Colón,Tarjeta de crédito,1165.5,0.483,2,Asalariado privado,198,97.3
+CL63491,OP130746,Colón,Préstamo personal,17594.41,0.505,2,Asalariado privado,19,97.3
+CL69270,OP131661,Panamá,Tarjeta de crédito,361.29,0.417,0,Independiente,2,97.3
+CL69868,OP131125,Panamá,Préstamo personal,8751.7,0.488,2,Asalariado privado,0,97.3
+CL59481,OP125678,David,Tarjeta de crédito,735.3,0.388,1,Asalariado privado,36,97.3
+CL51006,OP111898,Panamá,Tarjeta de crédito,7639.92,0.426,0,Asalariado privado,3,97.3
+CL70041,OP131411,Panamá,Tarjeta de crédito,2474.18,0.462,0,Sector público,0,97.3
+CL66795,OP129020,Panamá,Tarjeta de crédito,573.93,0.412,1,Asalariado privado,4,97.3
+CL68695,OP129130,Panamá,Préstamo personal,6653.87,0.546,1,Asalariado privado,0,97.3
+CL57226,OP114749,Colón,Tarjeta de crédito,3209.35,0.433,0,Asalariado privado,13,97.3
+CL50140,OP103768,Panamá,Tarjeta de crédito,4901.04,0.518,0,Sector público,86,97.2
+CL57342,OP128967,Colón,Tarjeta de crédito,821.99,0.461,0,Asalariado privado,24,97.2
+CL64303,OP117580,David,Tarjeta de crédito,468.23,0.395,0,Independiente,0,97.2
+CL68395,OP133061,Panamá,Tarjeta de crédito,1170.12,0.452,0,Independiente,5,97.2
+CL59501,OP104727,Colón,Tarjeta de crédito,1582.69,0.375,2,Asalariado privado,0,97.2
+CL70617,OP132177,David,Tarjeta de crédito,367.73,0.441,0,Sector público,0,97.2
+CL60819,OP115298,Panamá,Tarjeta de crédito,1175.18,0.411,0,Independiente,14,97.2
+CL52549,OP129181,Panamá,Tarjeta de crédito,447.6,0.449,1,Asalariado privado,32,97.2
+CL68688,OP129065,Panamá,Préstamo personal,16846.92,0.541,0,Asalariado privado,0,97.2
+CL58231,OP106357,David,Tarjeta de crédito,5867.52,0.357,1,Independiente,11,97.2
+CL62636,OP112747,David,Tarjeta de crédito,4734.58,0.406,0,Asalariado privado,0,97.2
+CL64483,OP118462,Panamá,Tarjeta de crédito,42.0,0.417,1,Asalariado privado,0,97.2
+CL70696,OP132991,Colón,Tarjeta de crédito,3537.79,0.422,1,Asalariado privado,0,97.2
+CL69631,OP130842,Panamá,Tarjeta de crédito,1048.37,0.432,0,Asalariado privado,0,97.2
+CL50828,OP133299,Panamá,Tarjeta de crédito,1704.74,0.462,1,Asalariado privado,122,97.2
+CL65274,OP127541,Panamá,Tarjeta de crédito,490.12,0.435,0,Asalariado privado,8,97.2
+CL68301,OP127968,Panamá,Tarjeta de crédito,1149.04,0.442,1,Asalariado privado,0,97.2
+CL68463,OP127958,David,Préstamo personal,1988.65,0.513,0,Independiente,0,97.2
+CL71057,OP133205,David,Tarjeta de crédito,2529.13,0.385,0,Independiente,0,97.2
+CL57228,OP126777,Colón,Tarjeta de crédito,1370.63,0.464,0,Independiente,119,97.2
+CL62273,OP111965,David,Tarjeta de crédito,4265.59,0.383,1,Asalariado privado,0,97.2
+CL62125,OP111452,Colón,Préstamo personal,6713.74,0.539,0,Independiente,0,97.1
+CL70265,OP131339,Colón,Tarjeta de crédito,502.77,0.467,0,Sector público,0,97.1
+CL59626,OP110020,David,Préstamo personal,6284.71,0.501,1,Asalariado privado,11,97.1
+CL62684,OP126676,Panamá,Tarjeta de crédito,394.15,0.439,0,Asalariado privado,17,97.1
+CL60617,OP107556,Colón,Tarjeta de crédito,1387.91,0.411,1,Independiente,0,97.1
+CL53699,OP131447,Panamá,Tarjeta de crédito,1618.42,0.491,0,Asalariado privado,85,97.1
+CL71151,OP133235,Colón,Tarjeta de crédito,6202.17,0.46,0,Asalariado privado,0,97.1
+CL68068,OP126949,David,Tarjeta de crédito,3900.1,0.446,0,Asalariado privado,0,97.1
+CL64302,OP117038,David,Tarjeta de crédito,5399.49,0.437,0,Asalariado privado,0,97.1
+CL69173,OP129484,Panamá,Tarjeta de crédito,444.25,0.42,0,Independiente,0,97.1
+CL70401,OP132540,Panamá,Tarjeta de crédito,1665.1,0.457,0,Asalariado privado,0,97.1
+CL70774,OP133013,Panamá,Préstamo personal,18691.55,0.531,0,Independiente,0,97.1
+CL68832,OP133889,Panamá,Tarjeta de crédito,2647.6,0.374,2,Asalariado privado,5,97.1
+CL69034,OP128720,Colón,Tarjeta de crédito,2742.25,0.453,0,Sector público,0,97.1
+CL51882,OP119459,Panamá,Tarjeta de crédito,1329.63,0.523,0,Sector público,136,97.1
+CL69608,OP131481,Panamá,Tarjeta de crédito,2641.63,0.439,0,Asalariado privado,0,97.1
+CL67932,OP126745,Panamá,Tarjeta de crédito,2486.89,0.469,1,Asalariado privado,0,97.1
+CL53235,OP128200,Panamá,Tarjeta de crédito,788.22,0.519,0,Sector público,60,97.1
+CL65356,OP128119,Panamá,Tarjeta de crédito,1361.49,0.447,1,Sector público,8,97.1
+CL70028,OP132036,Panamá,Tarjeta de crédito,688.16,0.45,0,Sector público,0,97.1
+CL55800,OP111484,David,Tarjeta de crédito,641.44,0.363,2,Sector público,4,97.0
+CL61388,OP109686,David,Tarjeta de crédito,1730.81,0.376,0,Independiente,0,97.0
+CL67448,OP125444,Colón,Tarjeta de crédito,2012.59,0.45,0,Sector público,0,97.0
+CL67222,OP125377,Panamá,Tarjeta de crédito,2894.23,0.452,0,Asalariado privado,0,97.0
+CL53435,OP131584,Panamá,Tarjeta de crédito,820.07,0.509,0,Sector público,106,97.0
+CL68349,OP127529,Panamá,Tarjeta de crédito,3471.88,0.409,1,Asalariado privado,0,97.0
+CL61209,OP109503,David,Préstamo personal,1700.54,0.545,0,Asalariado privado,0,97.0
+CL58123,OP119629,Colón,Tarjeta de crédito,1981.69,0.475,0,Asalariado privado,38,97.0
+CL59026,OP107288,Colón,Tarjeta de crédito,1640.67,0.435,0,Asalariado privado,8,97.0
+CL55612,OP120408,David,Tarjeta de crédito,5176.34,0.487,1,Sector público,182,97.0
+CL71483,OP134113,David,Tarjeta de crédito,758.51,0.334,2,Independiente,0,97.0
+CL55721,OP107314,David,Tarjeta de crédito,404.99,0.461,0,Asalariado privado,52,97.0
+CL70150,OP131990,David,Préstamo personal,13981.56,0.478,1,Independiente,0,97.0
+CL53616,OP117968,Panamá,Tarjeta de crédito,1495.65,0.347,2,Independiente,28,97.0
+CL54437,OP105426,David,Tarjeta de crédito,969.74,0.343,2,Independiente,50,97.0
+CL50235,OP115094,Panamá,Tarjeta de crédito,3435.45,0.474,1,Sector público,80,97.0
+CL70421,OP132721,Panamá,Tarjeta de crédito,3717.02,0.45,0,Asalariado privado,0,97.0
+CL57580,OP129468,Colón,Tarjeta de crédito,1750.98,0.42,0,Independiente,41,97.0
+CL53245,OP114587,Panamá,Tarjeta de crédito,1057.86,0.517,0,Independiente,168,97.0
+CL67424,OP132453,Colón,Tarjeta de crédito,450.05,0.436,0,Asalariado privado,7,97.0
+CL71477,OP134570,David,Tarjeta de crédito,2699.67,0.374,0,Independiente,0,96.9
+CL61342,OP109902,Panamá,Tarjeta de crédito,1186.91,0.379,1,Asalariado privado,0,96.9
+CL59877,OP105830,Panamá,Tarjeta de crédito,1069.61,0.462,0,Sector público,0,96.9
+CL53435,OP127451,Panamá,Tarjeta de crédito,1168.21,0.506,0,Sector público,102,96.9
+CL51680,OP106126,Panamá,Tarjeta de crédito,571.65,0.427,0,Asalariado privado,24,96.9
+CL68587,OP128308,Colón,Tarjeta de crédito,668.31,0.409,1,Sector público,0,96.9
+CL69578,OP131055,Panamá,Tarjeta de crédito,2034.95,0.459,1,Sector público,0,96.9
+CL67855,OP127109,Panamá,Tarjeta de crédito,1182.09,0.431,0,Asalariado privado,0,96.9
+CL56376,OP126809,Colón,Tarjeta de crédito,393.35,0.499,1,Asalariado privado,193,96.9
+CL50726,OP103781,Panamá,Tarjeta de crédito,363.8,0.427,0,Asalariado privado,4,96.9
+CL70365,OP132232,Panamá,Préstamo personal,10576.06,0.542,0,Asalariado privado,0,96.9
+CL64124,OP126943,Panamá,Préstamo personal,8514.88,0.527,2,Asalariado privado,11,96.9
+CL70485,OP132159,Panamá,Tarjeta de crédito,768.71,0.375,1,Independiente,0,96.9
+CL52123,OP126999,Panamá,Tarjeta de crédito,1789.53,0.493,0,Asalariado privado,45,96.9
+CL57587,OP130629,Colón,Tarjeta de crédito,266.56,0.505,0,Asalariado privado,127,96.9
+CL57384,OP131619,Colón,Tarjeta de crédito,1637.85,0.389,1,Independiente,39,96.9
+CL69621,OP130329,Panamá,Tarjeta de crédito,570.1,0.419,0,Asalariado privado,0,96.9
+CL70878,OP133613,Panamá,Tarjeta de crédito,2506.71,0.439,1,Asalariado privado,0,96.9
+CL71273,OP134070,Panamá,Tarjeta de crédito,487.34,0.375,2,Sector público,0,96.9
+CL68170,OP127160,Colón,Tarjeta de crédito,619.04,0.437,0,Asalariado privado,0,96.9
+CL68647,OP128910,Panamá,Préstamo personal,24204.1,0.507,1,Asalariado privado,0,96.9
+CL71102,OP133465,Colón,Préstamo personal,29800.69,0.533,0,Independiente,0,96.8
+CL62510,OP128930,Panamá,Préstamo personal,2533.62,0.528,1,Asalariado privado,21,96.8
+CL62634,OP119300,David,Tarjeta de crédito,2658.48,0.355,2,Asalariado privado,10,96.8
+CL58045,OP104623,Panamá,Tarjeta de crédito,2740.08,0.38,1,Independiente,8,96.8
+CL68160,OP126753,Colón,Tarjeta de crédito,966.35,0.446,0,Sector público,0,96.8
+CL56085,OP120776,David,Tarjeta de crédito,527.31,0.44,1,Asalariado privado,116,96.8
+CL53986,OP132891,Panamá,Tarjeta de crédito,2778.36,0.473,0,Asalariado privado,60,96.8
+CL53481,OP134287,Panamá,Préstamo personal,20481.95,0.486,1,Independiente,23,96.8
+CL61102,OP110624,Colón,Tarjeta de crédito,1223.06,0.386,1,Asalariado privado,3,96.8
+CL53728,OP100058,Panamá,Tarjeta de crédito,1519.59,0.436,1,Asalariado privado,84,96.8
+CL60499,OP131715,Panamá,Préstamo personal,36800.63,0.543,0,Asalariado privado,36,96.8
+CL61957,OP123955,Panamá,Tarjeta de crédito,1563.7,0.457,0,Independiente,18,96.8
+CL53569,OP129909,Panamá,Tarjeta de crédito,1354.62,0.428,2,Independiente,196,96.8
+CL70020,OP131795,Panamá,Tarjeta de crédito,1072.68,0.436,0,Sector público,0,96.8
+CL63843,OP120703,Panamá,Préstamo personal,7221.25,0.517,1,Independiente,5,96.8
+CL57184,OP122386,Colón,Tarjeta de crédito,1219.18,0.476,0,Independiente,149,96.8
+CL67894,OP126994,Panamá,Tarjeta de crédito,1792.75,0.374,1,Independiente,0,96.8
+CL67440,OP125617,Colón,Tarjeta de crédito,167.16,0.388,2,Asalariado privado,0,96.8
+CL71448,OP134111,David,Préstamo personal,15990.67,0.495,1,Asalariado privado,0,96.8
+CL64882,OP134262,David,Tarjeta de crédito,1067.49,0.419,0,Asalariado privado,18,96.8
+CL55652,OP129444,David,Tarjeta de crédito,1297.77,0.466,0,Asalariado privado,120,96.7
+CL71475,OP133952,David,Tarjeta de crédito,839.35,0.337,1,Independiente,0,96.7
+CL62030,OP111394,Panamá,Tarjeta de crédito,1364.62,0.44,0,Asalariado privado,0,96.7
+CL61392,OP109977,David,Tarjeta de crédito,818.36,0.379,1,Asalariado privado,0,96.7
+CL71576,OP134761,Colón,Tarjeta de crédito,630.01,0.411,0,Asalariado privado,0,96.7
+CL69017,OP128635,Colón,Tarjeta de crédito,2305.27,0.409,0,Asalariado privado,0,96.7
+CL59391,OP111165,Panamá,Tarjeta de crédito,409.67,0.389,2,Asalariado privado,15,96.7
+CL51369,OP106436,Panamá,Tarjeta de crédito,1807.82,0.521,0,Sector público,63,96.7
+CL67241,OP125459,Panamá,Tarjeta de crédito,663.66,0.415,1,Sector público,0,96.7
+CL69991,OP131919,Panamá,Tarjeta de crédito,1750.61,0.351,1,Independiente,0,96.7
+CL50214,OP106746,Panamá,Tarjeta de crédito,849.85,0.362,2,Independiente,55,96.7
+CL61279,OP130124,Colón,Tarjeta de crédito,903.84,0.419,1,Asalariado privado,30,96.7
+CL71288,OP134209,Panamá,Tarjeta de crédito,186.02,0.454,0,Asalariado privado,0,96.7
+CL50940,OP109308,Panamá,Tarjeta de crédito,722.06,0.423,0,Independiente,9,96.7
+CL66343,OP133562,Panamá,Tarjeta de crédito,2565.39,0.422,0,Asalariado privado,12,96.7
+CL64067,OP133828,Colón,Tarjeta de crédito,2028.71,0.429,0,Asalariado privado,20,96.7
+CL71307,OP134798,Panamá,Tarjeta de crédito,524.85,0.453,0,Asalariado privado,0,96.7
+CL67297,OP130551,Panamá,Tarjeta de crédito,1743.01,0.353,2,Asalariado privado,6,96.7
+CL51715,OP120028,Panamá,Tarjeta de crédito,520.29,0.478,0,Asalariado privado,55,96.7
+CL69038,OP129177,Colón,Tarjeta de crédito,1451.1,0.44,0,Asalariado privado,0,96.7
+CL70191,OP133692,David,Préstamo personal,11067.14,0.488,2,Sector público,2,96.7
+CL66915,OP134754,Panamá,Tarjeta de crédito,1275.53,0.375,1,Independiente,11,96.6
+CL67476,OP127853,Colón,Tarjeta de crédito,1738.21,0.391,1,Asalariado privado,2,96.6
+CL56984,OP134763,Colón,Préstamo personal,3093.53,0.536,1,Independiente,55,96.6
+CL66989,OP134015,David,Préstamo personal,25189.54,0.482,1,Asalariado privado,11,96.6
+CL50884,OP126707,Panamá,Tarjeta de crédito,514.37,0.485,0,Sector público,84,96.6
+CL53412,OP130845,Panamá,Tarjeta de crédito,1342.09,0.507,0,Asalariado privado,182,96.6
+CL59479,OP127570,David,Tarjeta de crédito,2632.2,0.39,0,Independiente,38,96.6
+CL71258,OP134045,Panamá,Tarjeta de crédito,564.18,0.496,0,Sector público,0,96.6
+CL52206,OP133627,Panamá,Tarjeta de crédito,10405.05,0.436,1,Independiente,144,96.6
+CL69841,OP131083,Colón,Tarjeta de crédito,1295.65,0.414,0,Asalariado privado,0,96.6
+CL69803,OP130984,Colón,Préstamo personal,18133.65,0.5,0,Independiente,0,96.6
+CL59804,OP114227,Colón,Tarjeta de crédito,1519.68,0.388,1,Asalariado privado,19,96.6
+CL69527,OP131063,Panamá,Préstamo personal,6695.86,0.536,0,Asalariado privado,0,96.6
+CL57842,OP100943,Colón,Tarjeta de crédito,1984.23,0.361,1,Independiente,1,96.6
+CL55799,OP100929,David,Tarjeta de crédito,825.63,0.441,0,Sector público,19,96.6
+CL71217,OP134661,Panamá,Préstamo personal,5468.47,0.514,0,Independiente,0,96.6
+CL63493,OP117483,Colón,Tarjeta de crédito,1148.92,0.443,0,Sector público,2,96.6
+CL71092,OP133422,Colón,Préstamo personal,14280.54,0.538,0,Asalariado privado,0,96.6
+CL52923,OP134301,Panamá,Tarjeta de crédito,407.29,0.548,0,Sector público,186,96.6
+CL67612,OP130812,Panamá,Tarjeta de crédito,26.0,0.43,0,Sector público,5,96.6
+CL58209,OP126645,Panamá,Tarjeta de crédito,1201.31,0.431,0,Independiente,46,96.5
+CL62863,OP117507,Panamá,Tarjeta de crédito,1097.61,0.385,2,Asalariado privado,5,96.5
+CL57154,OP129486,Colón,Tarjeta de crédito,2050.55,0.473,0,Asalariado privado,100,96.5
+CL61356,OP132541,Panamá,Tarjeta de crédito,503.15,0.43,1,Sector público,32,96.5
+CL56611,OP127183,Colón,Tarjeta de crédito,1255.84,0.418,2,Asalariado privado,78,96.5
+CL58746,OP104217,Panamá,Tarjeta de crédito,3023.45,0.356,1,Independiente,2,96.5
+CL56222,OP104661,Colón,Tarjeta de crédito,1175.44,0.423,0,Asalariado privado,13,96.5
+CL71445,OP134026,David,Préstamo personal,17911.15,0.519,0,Asalariado privado,0,96.5
+CL68279,OP127984,Panamá,Tarjeta de crédito,1233.25,0.369,2,Asalariado privado,0,96.5
+CL66145,OP121666,Colón,Tarjeta de crédito,3401.11,0.384,1,Asalariado privado,0,96.5
+CL53791,OP106368,Panamá,Tarjeta de crédito,1462.42,0.386,1,Asalariado privado,6,96.5
+CL61462,OP132280,Panamá,Tarjeta de crédito,1998.5,0.44,0,Asalariado privado,30,96.5
+CL60596,OP111019,David,Tarjeta de crédito,1588.63,0.381,0,Independiente,7,96.5
+CL60008,OP123279,Colón,Tarjeta de crédito,1638.03,0.346,3,Sector público,30,96.5
+CL60333,OP128077,Colón,Tarjeta de crédito,1516.33,0.454,0,Asalariado privado,34,96.5
+CL62668,OP126984,Colón,Tarjeta de crédito,385.64,0.39,1,Asalariado privado,19,96.5
+CL57460,OP128791,Colón,Tarjeta de crédito,2221.53,0.502,0,Independiente,179,96.5
+CL59017,OP121138,Colón,Tarjeta de crédito,2323.19,0.466,0,Asalariado privado,34,96.5
+CL58581,OP113575,Panamá,Préstamo personal,3824.74,0.531,0,Independiente,25,96.5
+CL62272,OP112033,David,Tarjeta de crédito,1145.93,0.36,1,Asalariado privado,0,96.5
+CL70241,OP131181,Colón,Préstamo personal,8151.65,0.542,0,Independiente,0,96.4
+CL68586,OP132493,Colón,Préstamo personal,7013.31,0.495,2,Sector público,5,96.4
+CL69935,OP131994,Panamá,Préstamo personal,13427.93,0.472,2,Asalariado privado,0,96.4
+CL57922,OP104263,Panamá,Tarjeta de crédito,627.86,0.355,2,Asalariado privado,9,96.4
+CL69004,OP132930,Colón,Préstamo personal,31338.45,0.481,1,Asalariado privado,4,96.4
+CL68144,OP127198,Colón,Préstamo personal,9067.72,0.528,0,Independiente,0,96.4
+CL70281,OP131943,Colón,Tarjeta de crédito,1410.5,0.352,1,Independiente,0,96.4
+CL59580,OP105024,Panamá,Tarjeta de crédito,820.14,0.304,2,Independiente,0,96.4
+CL65791,OP121191,Colón,Préstamo personal,9992.51,0.546,0,Asalariado privado,0,96.4
+CL67213,OP125462,Panamá,Tarjeta de crédito,4348.06,0.384,1,Asalariado privado,0,96.4
+CL57111,OP131269,Colón,Tarjeta de crédito,1538.56,0.485,0,Asalariado privado,129,96.4
+CL70824,OP133194,Panamá,Tarjeta de crédito,1971.5,0.406,1,Asalariado privado,0,96.4
+CL69125,OP130036,Panamá,Préstamo personal,17375.8,0.504,1,Asalariado privado,0,96.4
+CL67906,OP127637,Panamá,Tarjeta de crédito,2065.16,0.537,0,Sector público,0,96.4
+CL67005,OP124485,David,Tarjeta de crédito,1316.65,0.382,0,Independiente,0,96.4
+CL64247,OP122206,Panamá,Tarjeta de crédito,2269.88,0.39,1,Sector público,6,96.4
+CL70694,OP132960,Colón,Tarjeta de crédito,1706.53,0.385,1,Asalariado privado,0,96.4
+CL69334,OP130093,David,Tarjeta de crédito,1982.89,0.42,0,Sector público,0,96.4
+CL70477,OP132808,Panamá,Tarjeta de crédito,1957.21,0.428,0,Sector público,0,96.4
+CL66372,OP122706,David,Tarjeta de crédito,2369.24,0.386,1,Asalariado privado,0,96.4
+CL65672,OP134109,Panamá,Préstamo personal,15443.37,0.548,0,Asalariado privado,14,96.4
+CL56521,OP117008,Colón,Tarjeta de crédito,3160.13,0.36,2,Asalariado privado,44,96.3
+CL66393,OP132451,David,Tarjeta de crédito,2689.15,0.38,1,Asalariado privado,11,96.3
+CL61381,OP109671,David,Tarjeta de crédito,1153.67,0.357,1,Asalariado privado,0,96.3
+CL64747,OP133471,Panamá,Tarjeta de crédito,1317.2,0.425,1,Sector público,17,96.3
+CL64180,OP117232,Panamá,Tarjeta de crédito,1813.66,0.374,1,Asalariado privado,0,96.3
+CL50641,OP111306,Panamá,Tarjeta de crédito,1580.49,0.44,0,Asalariado privado,21,96.3
+CL64109,OP126890,Panamá,Tarjeta de crédito,1021.66,0.329,3,Independiente,11,96.3
+CL59319,OP119713,David,Tarjeta de crédito,997.68,0.317,2,Independiente,29,96.3
+CL62322,OP120078,Colón,Tarjeta de crédito,2213.61,0.387,0,Independiente,12,96.3
+CL63773,OP130616,Colón,Tarjeta de crédito,1815.52,0.439,0,Asalariado privado,17,96.3
+CL68592,OP133723,Colón,Préstamo personal,9610.12,0.516,0,Asalariado privado,6,96.3
+CL68709,OP129205,Panamá,Tarjeta de crédito,558.56,0.349,1,Independiente,0,96.3
+CL70901,OP133111,Panamá,Tarjeta de crédito,7392.48,0.447,0,Sector público,0,96.3
+CL68760,OP128649,Panamá,Tarjeta de crédito,603.98,0.444,0,Asalariado privado,0,96.3
+CL59403,OP104822,Panamá,Préstamo personal,2100.09,0.468,2,Asalariado privado,0,96.3
+CL71304,OP134530,Panamá,Tarjeta de crédito,1274.0,0.375,1,Asalariado privado,0,96.3
+CL70758,OP133247,Panamá,Préstamo personal,13746.46,0.541,0,Sector público,0,96.3
+CL59223,OP108886,Panamá,Tarjeta de crédito,79.46,0.354,1,Independiente,11,96.3
+CL67088,OP127665,Colón,Tarjeta de crédito,2662.62,0.42,0,Asalariado privado,4,96.3
+CL71024,OP133909,David,Tarjeta de crédito,1630.7,0.39,1,Asalariado privado,0,96.3
+CL71299,OP134012,Panamá,Tarjeta de crédito,2079.93,0.435,0,Asalariado privado,0,96.2
+CL63558,OP115983,Panamá,Tarjeta de crédito,34.83,0.386,0,Independiente,0,96.2
+CL70605,OP132215,David,Tarjeta de crédito,26.0,0.363,1,Asalariado privado,0,96.2
+CL68138,OP127216,Colón,Préstamo personal,19171.43,0.5,2,Asalariado privado,0,96.2
+CL64012,OP116231,David,Tarjeta de crédito,407.55,0.36,0,Independiente,0,96.2
+CL58478,OP102479,Panamá,Tarjeta de crédito,619.54,0.359,2,Asalariado privado,0,96.2
+CL64288,OP129396,David,Tarjeta de crédito,1735.51,0.347,2,Sector público,14,96.2
+CL61829,OP110982,Panamá,Tarjeta de crédito,1506.23,0.428,0,Asalariado privado,0,96.2
+CL51851,OP127975,Panamá,Tarjeta de crédito,1023.76,0.42,1,Asalariado privado,73,96.2
+CL61919,OP111382,David,Tarjeta de crédito,1120.59,0.329,2,Asalariado privado,0,96.2
+CL67361,OP125181,David,Tarjeta de crédito,1759.09,0.382,0,Asalariado privado,0,96.2
+CL64862,OP118846,David,Tarjeta de crédito,789.58,0.355,0,Independiente,0,96.2
+CL53911,OP124005,Panamá,Tarjeta de crédito,272.82,0.498,0,Asalariado privado,151,96.2
+CL68292,OP127555,Panamá,Tarjeta de crédito,132.98,0.424,1,Asalariado privado,0,96.2
+CL60349,OP107517,Panamá,Préstamo personal,1865.27,0.549,0,Asalariado privado,0,96.2
+CL64671,OP121330,Colón,Tarjeta de crédito,903.06,0.37,1,Independiente,4,96.2
+CL58384,OP112655,David,Tarjeta de crédito,1208.34,0.407,0,Asalariado privado,24,96.2
+CL66027,OP122374,David,Préstamo personal,3812.11,0.541,0,Sector público,0,96.2
+CL64191,OP133380,Panamá,Tarjeta de crédito,1819.28,0.455,0,Asalariado privado,18,96.2
+CL68923,OP128867,David,Tarjeta de crédito,1099.55,0.341,2,Asalariado privado,0,96.2
+CL62611,OP119192,David,Préstamo personal,4868.68,0.528,0,Asalariado privado,9,96.2
+CL58378,OP106068,David,Tarjeta de crédito,1196.38,0.36,1,Asalariado privado,9,96.1
+CL58113,OP101260,David,Tarjeta de crédito,5829.28,0.36,1,Asalariado privado,0,96.1
+CL70684,OP132532,Colón,Préstamo personal,5205.91,0.539,0,Asalariado privado,0,96.1
+CL57774,OP100713,Panamá,Tarjeta de crédito,466.7,0.334,2,Asalariado privado,0,96.1
+CL69558,OP130957,Panamá,Tarjeta de crédito,2340.45,0.456,0,Sector público,0,96.1
+CL62792,OP131151,David,Tarjeta de crédito,117.56,0.407,0,Asalariado privado,22,96.1
+CL63682,OP117836,David,Tarjeta de crédito,1415.01,0.41,0,Asalariado privado,2,96.1
+CL58596,OP112488,Panamá,Tarjeta de crédito,1688.03,0.446,0,Sector público,22,96.1
+CL52081,OP129036,Panamá,Préstamo personal,3346.7,0.545,0,Asalariado privado,30,96.1
+CL61387,OP109689,David,Tarjeta de crédito,1664.25,0.352,1,Asalariado privado,0,96.1
+CL70146,OP131337,David,Préstamo personal,10268.79,0.537,0,Sector público,0,96.1
+CL66608,OP131483,Panamá,Tarjeta de crédito,4674.0,0.412,1,Sector público,9,96.1
+CL59317,OP113547,David,Tarjeta de crédito,1257.08,0.39,0,Independiente,20,96.1
+CL56935,OP125843,Colón,Tarjeta de crédito,1162.35,0.491,0,Asalariado privado,122,96.1
+CL69999,OP131969,Panamá,Tarjeta de crédito,3271.75,0.467,0,Asalariado privado,0,96.1
+CL66144,OP121803,Colón,Tarjeta de crédito,3209.82,0.383,1,Asalariado privado,0,96.1
+CL59330,OP114878,Colón,Préstamo personal,4140.72,0.498,1,Asalariado privado,24,96.1
+CL64732,OP124226,Panamá,Tarjeta de crédito,1365.37,0.345,2,Asalariado privado,6,96.1
+CL69967,OP131763,Panamá,Tarjeta de crédito,643.79,0.416,0,Independiente,0,96.1
+CL69525,OP130234,Panamá,Préstamo personal,4701.71,0.473,1,Independiente,0,96.1
+CL68708,OP128440,Panamá,Tarjeta de crédito,1490.56,0.361,1,Asalariado privado,0,96.0
+CL69902,OP131546,Panamá,Préstamo personal,7310.29,0.491,1,Asalariado privado,0,96.0
+CL61487,OP133561,Panamá,Tarjeta de crédito,667.97,0.48,0,Asalariado privado,32,96.0
+CL59740,OP105399,Panamá,Tarjeta de crédito,664.59,0.424,1,Sector público,0,96.0
+CL59109,OP105204,David,Tarjeta de crédito,6423.6,0.337,2,Asalariado privado,2,96.0
+CL63726,OP120774,David,Tarjeta de crédito,1204.8,0.329,2,Sector público,6,96.0
+CL63822,OP116336,Panamá,Préstamo personal,5589.05,0.512,1,Asalariado privado,0,96.0
+CL62945,OP116053,Panamá,Tarjeta de crédito,1070.17,0.374,0,Independiente,3,96.0
+CL54741,OP100801,David,Tarjeta de crédito,846.19,0.416,0,Asalariado privado,37,96.0
+CL69417,OP129817,Colón,Tarjeta de crédito,1711.32,0.428,0,Asalariado privado,0,96.0
+CL56892,OP129541,Colón,Tarjeta de crédito,2318.73,0.483,0,Sector público,132,96.0
+CL58385,OP101841,David,Tarjeta de crédito,1323.2,0.357,1,Asalariado privado,0,96.0
+CL67685,OP126000,David,Tarjeta de crédito,1340.71,0.352,1,Independiente,0,96.0
+CL61442,OP109847,Colón,Tarjeta de crédito,1034.18,0.393,1,Asalariado privado,0,96.0
+CL68507,OP127766,David,Tarjeta de crédito,1366.72,0.347,0,Independiente,0,96.0
+CL62367,OP133500,Panamá,Tarjeta de crédito,769.36,0.45,0,Asalariado privado,27,96.0
+CL64533,OP127346,Panamá,Préstamo personal,3065.35,0.503,1,Asalariado privado,11,96.0
+CL67672,OP125733,David,Tarjeta de crédito,906.93,0.351,1,Asalariado privado,0,96.0
+CL70245,OP131836,Colón,Préstamo personal,4004.18,0.528,1,Sector público,0,96.0
+CL59312,OP105389,David,Tarjeta de crédito,794.2,0.41,0,Sector público,2,96.0
+CL62241,OP112189,Panamá,Tarjeta de crédito,1655.1,0.383,1,Asalariado privado,0,95.9
+CL57007,OP127742,Colón,Tarjeta de crédito,3367.82,0.407,1,Asalariado privado,26,95.9
+CL69388,OP129545,Colón,Préstamo personal,15848.55,0.507,1,Asalariado privado,0,95.9
+CL56256,OP105651,Colón,Tarjeta de crédito,2218.89,0.398,2,Independiente,112,95.9
+CL69977,OP131556,Panamá,Tarjeta de crédito,225.05,0.429,0,Sector público,0,95.9
+CL71480,OP134335,David,Tarjeta de crédito,1005.04,0.28,3,Asalariado privado,0,95.9
+CL62047,OP111400,Panamá,Tarjeta de crédito,1870.94,0.34,1,Independiente,0,95.9
+CL62801,OP113489,David,Tarjeta de crédito,460.98,0.377,0,Independiente,0,95.9
+CL62937,OP113941,Panamá,Tarjeta de crédito,2468.54,0.382,1,Asalariado privado,0,95.9
+CL67741,OP126269,Colón,Tarjeta de crédito,1392.27,0.422,0,Sector público,0,95.9
+CL70325,OP132725,Colón,Tarjeta de crédito,1192.93,0.417,0,Asalariado privado,1,95.9
+CL58645,OP102722,Panamá,Tarjeta de crédito,1673.43,0.386,0,Independiente,0,95.9
+CL57225,OP101761,Colón,Préstamo personal,2428.73,0.543,1,Sector público,92,95.9
+CL67245,OP131135,Panamá,Tarjeta de crédito,487.67,0.405,1,Sector público,6,95.9
+CL59130,OP111265,David,Tarjeta de crédito,1640.03,0.295,2,Independiente,17,95.9
+CL52568,OP115524,Panamá,Tarjeta de crédito,540.13,0.46,0,Asalariado privado,70,95.9
+CL63407,OP115419,David,Tarjeta de crédito,1561.45,0.393,0,Asalariado privado,0,95.9
+CL67541,OP133822,Panamá,Préstamo personal,2605.76,0.459,2,Asalariado privado,8,95.9
+CL68178,OP126680,Colón,Tarjeta de crédito,233.88,0.445,0,Sector público,0,95.9
+CL57955,OP102013,David,Tarjeta de crédito,961.78,0.285,2,Independiente,2,95.9
+CL71248,OP134063,Panamá,Préstamo personal,2997.81,0.496,1,Independiente,0,95.9
+CL69178,OP133566,Panamá,Préstamo personal,13625.92,0.545,1,Asalariado privado,3,95.8
+CL71571,OP134312,Colón,Tarjeta de crédito,5550.29,0.475,0,Sector público,0,95.8
+CL56564,OP116031,Colón,Tarjeta de crédito,675.01,0.388,1,Asalariado privado,23,95.8
+CL57046,OP109684,Colón,Tarjeta de crédito,1331.95,0.418,1,Sector público,25,95.8
+CL57950,OP126813,David,Préstamo personal,11750.06,0.537,0,Asalariado privado,47,95.8
+CL63254,OP134757,Panamá,Tarjeta de crédito,488.32,0.437,0,Sector público,23,95.8
+CL56280,OP115014,Colón,Tarjeta de crédito,1262.4,0.447,0,Asalariado privado,27,95.8
+CL63273,OP114968,Panamá,Tarjeta de crédito,1390.44,0.381,1,Asalariado privado,0,95.8
+CL53765,OP128332,Panamá,Préstamo personal,7413.83,0.531,1,Asalariado privado,87,95.8
+CL71535,OP134208,Colón,Préstamo personal,7261.32,0.483,1,Asalariado privado,0,95.8
+CL56721,OP120533,Colón,Tarjeta de crédito,341.46,0.369,2,Independiente,121,95.8
+CL70804,OP133596,Panamá,Préstamo personal,14759.87,0.542,1,Sector público,0,95.8
+CL70019,OP131977,Panamá,Tarjeta de crédito,1860.52,0.408,0,Asalariado privado,0,95.8
+CL64914,OP118731,Colón,Préstamo personal,3797.13,0.472,1,Independiente,0,95.8
+CL66229,OP122717,Panamá,Préstamo personal,3745.94,0.538,0,Sector público,0,95.8
+CL62378,OP130539,Panamá,Préstamo personal,11943.83,0.519,0,Independiente,23,95.8
+CL51928,OP131442,Panamá,Tarjeta de crédito,532.62,0.465,0,Sector público,85,95.8
+CL69807,OP130360,Colón,Préstamo personal,11284.25,0.513,1,Asalariado privado,0,95.8
+CL69739,OP130550,David,Tarjeta de crédito,2394.17,0.41,0,Sector público,0,95.8
+CL71570,OP134171,Colón,Tarjeta de crédito,704.69,0.422,0,Sector público,0,95.8
+CL68494,OP132452,David,Tarjeta de crédito,3799.13,0.291,2,Independiente,5,95.7
+CL67836,OP126916,Panamá,Préstamo personal,26005.73,0.534,0,Asalariado privado,0,95.7
+CL62008,OP115730,Panamá,Préstamo personal,7420.58,0.502,1,Sector público,7,95.7
+CL58424,OP101876,Colón,Tarjeta de crédito,1479.73,0.361,0,Independiente,0,95.7
+CL57963,OP101015,David,Tarjeta de crédito,3508.94,0.367,0,Independiente,0,95.7
+CL59771,OP134673,David,Tarjeta de crédito,916.8,0.354,1,Independiente,43,95.7
+CL55333,OP130572,David,Tarjeta de crédito,557.08,0.438,0,Asalariado privado,110,95.7
+CL50422,OP113706,Panamá,Tarjeta de crédito,1387.52,0.466,0,Asalariado privado,128,95.7
+CL66400,OP125543,David,Tarjeta de crédito,1116.21,0.391,0,Asalariado privado,3,95.7
+CL68168,OP127071,Colón,Tarjeta de crédito,1752.17,0.471,1,Asalariado privado,0,95.7
+CL55525,OP120589,David,Tarjeta de crédito,3531.44,0.35,1,Independiente,70,95.7
+CL67220,OP125379,Panamá,Tarjeta de crédito,986.96,0.368,1,Asalariado privado,0,95.7
+CL69345,OP134231,David,Tarjeta de crédito,1650.05,0.333,1,Independiente,4,95.7
+CL67563,OP125838,Panamá,Tarjeta de crédito,365.91,0.335,1,Independiente,0,95.7
+CL68600,OP128159,Colón,Tarjeta de crédito,714.91,0.371,0,Independiente,0,95.7
+CL71548,OP134218,Colón,Préstamo personal,6281.32,0.517,0,Asalariado privado,0,95.7
+CL53179,OP106709,Panamá,Tarjeta de crédito,1784.79,0.383,1,Asalariado privado,13,95.7
+CL56361,OP133223,Colón,Tarjeta de crédito,503.94,0.431,0,Sector público,34,95.7
+CL55758,OP109702,David,Tarjeta de crédito,1748.88,0.391,0,Asalariado privado,9,95.7
+CL68302,OP127837,Panamá,Tarjeta de crédito,2208.37,0.414,0,Independiente,0,95.7
+CL61684,OP110619,Panamá,Tarjeta de crédito,737.97,0.342,2,Asalariado privado,0,95.7
+CL51782,OP100046,Panamá,Tarjeta de crédito,3183.72,0.412,1,Asalariado privado,89,95.6
+CL58516,OP102331,David,Préstamo personal,1688.18,0.492,0,Asalariado privado,0,95.6
+CL50210,OP102805,Panamá,Tarjeta de crédito,2005.62,0.37,2,Asalariado privado,91,95.6
+CL71461,OP133978,David,Tarjeta de crédito,1198.19,0.419,0,Sector público,0,95.6
+CL58619,OP108928,Panamá,Tarjeta de crédito,1129.46,0.454,0,Sector público,14,95.6
+CL63301,OP114881,Panamá,Tarjeta de crédito,3229.02,0.371,0,Independiente,0,95.6
+CL63633,OP123997,Panamá,Tarjeta de crédito,1759.35,0.372,1,Asalariado privado,10,95.6
+CL52542,OP129072,Panamá,Tarjeta de crédito,2748.81,0.516,0,Asalariado privado,194,95.6
+CL67681,OP125815,David,Tarjeta de crédito,1946.82,0.371,0,Independiente,0,95.6
+CL67434,OP132665,Colón,Préstamo personal,6532.97,0.541,0,Asalariado privado,8,95.6
+CL61399,OP109945,David,Tarjeta de crédito,2116.54,0.367,0,Independiente,0,95.6
+CL67721,OP132099,David,Tarjeta de crédito,1135.89,0.367,1,Sector público,6,95.6
+CL70668,OP132227,Colón,Préstamo personal,5186.01,0.478,1,Asalariado privado,0,95.6
+CL64164,OP117682,Panamá,Tarjeta de crédito,5717.92,0.411,0,Asalariado privado,0,95.6
+CL56506,OP103342,Colón,Tarjeta de crédito,1656.84,0.446,0,Asalariado privado,100,95.6
+CL57879,OP128437,Panamá,Tarjeta de crédito,1566.91,0.445,0,Asalariado privado,49,95.6
+CL62635,OP113089,David,Tarjeta de crédito,1570.8,0.375,1,Asalariado privado,0,95.6
+CL55401,OP130255,David,Tarjeta de crédito,4350.18,0.422,0,Sector público,52,95.6
+CL57170,OP130483,Colón,Tarjeta de crédito,4197.47,0.44,0,Asalariado privado,79,95.6
+CL52519,OP130717,Panamá,Tarjeta de crédito,439.45,0.522,0,Asalariado privado,101,95.6
+CL62366,OP132330,Panamá,Préstamo personal,7296.36,0.523,0,Asalariado privado,26,95.5
+CL60200,OP127314,Panamá,Tarjeta de crédito,1933.34,0.463,0,Asalariado privado,33,95.5
+CL64303,OP134520,David,Tarjeta de crédito,636.73,0.338,1,Independiente,19,95.5
+CL62189,OP113412,Panamá,Tarjeta de crédito,239.3,0.419,0,Asalariado privado,3,95.5
+CL69600,OP130555,Panamá,Tarjeta de crédito,860.35,0.415,0,Asalariado privado,0,95.5
+CL59933,OP106212,David,Préstamo personal,6762.7,0.471,1,Asalariado privado,0,95.5
+CL60425,OP107344,David,Préstamo personal,1775.0,0.502,0,Asalariado privado,0,95.5
+CL53386,OP128007,Panamá,Tarjeta de crédito,1324.55,0.423,1,Sector público,19,95.5
+CL51548,OP112920,Panamá,Tarjeta de crédito,2536.51,0.468,0,Asalariado privado,139,95.5
+CL69557,OP130687,Panamá,Tarjeta de crédito,2964.58,0.358,1,Independiente,0,95.5
+CL68679,OP128565,Panamá,Préstamo personal,6771.03,0.486,2,Asalariado privado,0,95.5
+CL66431,OP126751,Colón,Tarjeta de crédito,1489.17,0.329,2,Asalariado privado,5,95.5
+CL67829,OP126884,Panamá,Préstamo personal,5601.48,0.53,0,Asalariado privado,0,95.5
+CL54538,OP134217,David,Préstamo personal,12382.69,0.521,0,Asalariado privado,25,95.5
+CL71436,OP134334,David,Préstamo personal,5973.57,0.483,1,Asalariado privado,0,95.5
+CL56151,OP104091,Colón,Tarjeta de crédito,576.45,0.364,1,Asalariado privado,5,95.5
+CL68059,OP126774,David,Tarjeta de crédito,1752.59,0.322,2,Asalariado privado,0,95.5
+CL61236,OP109531,David,Tarjeta de crédito,1306.79,0.298,3,Asalariado privado,0,95.5
+CL71040,OP133633,David,Tarjeta de crédito,1437.18,0.355,1,Sector público,0,95.5
+CL71560,OP134629,Colón,Préstamo personal,7702.69,0.508,0,Asalariado privado,0,95.5
+CL65336,OP120099,Panamá,Tarjeta de crédito,1047.89,0.382,0,Independiente,0,95.4
+CL54958,OP131280,David,Tarjeta de crédito,3935.47,0.377,2,Asalariado privado,132,95.4
+CL66559,OP123708,Panamá,Tarjeta de crédito,2281.34,0.366,0,Independiente,0,95.4
+CL64003,OP122774,David,Tarjeta de crédito,6328.13,0.368,1,Asalariado privado,7,95.4
+CL58449,OP102282,Panamá,Préstamo personal,1167.7,0.507,0,Asalariado privado,0,95.4
+CL57738,OP100051,Colón,Tarjeta de crédito,493.97,0.341,1,Independiente,0,95.4
+CL60053,OP106456,Panamá,Préstamo personal,4391.7,0.483,1,Asalariado privado,0,95.4
+CL57161,OP132534,Colón,Tarjeta de crédito,1216.15,0.447,0,Asalariado privado,58,95.4
+CL71526,OP134446,Colón,Préstamo personal,7543.04,0.5,0,Asalariado privado,0,95.4
+CL68981,OP134607,David,Préstamo personal,9757.58,0.454,1,Independiente,5,95.4
+CL54338,OP109388,David,Tarjeta de crédito,3592.46,0.304,3,Asalariado privado,56,95.4
+CL50076,OP103975,Panamá,Tarjeta de crédito,1218.71,0.438,0,Independiente,79,95.4
+CL67928,OP126683,Panamá,Tarjeta de crédito,1834.6,0.432,0,Asalariado privado,0,95.4
+CL67367,OP125179,David,Tarjeta de crédito,1673.59,0.378,0,Asalariado privado,0,95.4
+CL61227,OP109208,David,Tarjeta de crédito,1072.3,0.349,0,Independiente,0,95.4
+CL60784,OP108177,Colón,Tarjeta de crédito,1624.73,0.372,0,Independiente,0,95.4
+CL54679,OP106942,David,Tarjeta de crédito,379.8,0.366,1,Asalariado privado,16,95.4
+CL70600,OP132082,David,Tarjeta de crédito,168.0,0.374,0,Independiente,0,95.4
+CL51237,OP127173,Panamá,Tarjeta de crédito,2070.61,0.435,1,Asalariado privado,143,95.4
+CL50900,OP131740,Panamá,Tarjeta de crédito,1885.48,0.444,0,Asalariado privado,137,95.4
+CL70985,OP133667,David,Préstamo personal,4949.51,0.525,0,Sector público,0,95.4
+CL58571,OP102359,Colón,Tarjeta de crédito,8015.93,0.374,2,Sector público,0,95.3
+CL60997,OP108861,Panamá,Tarjeta de crédito,1890.98,0.347,1,Asalariado privado,0,95.3
+CL55901,OP126822,David,Tarjeta de crédito,1339.12,0.433,0,Independiente,187,95.3
+CL63400,OP115115,David,Tarjeta de crédito,1164.4,0.29,2,Independiente,0,95.3
+CL52537,OP131388,Panamá,Tarjeta de crédito,154.97,0.374,1,Independiente,54,95.3
+CL67803,OP126648,Panamá,Préstamo personal,10130.59,0.494,1,Sector público,0,95.3
+CL54056,OP116706,Panamá,Tarjeta de crédito,1168.84,0.442,1,Asalariado privado,160,95.3
+CL51273,OP128969,Panamá,Tarjeta de crédito,2155.51,0.454,0,Asalariado privado,69,95.3
+CL56721,OP129866,Colón,Tarjeta de crédito,620.4,0.433,0,Independiente,132,95.3
+CL67914,OP126589,Panamá,Tarjeta de crédito,2000.0,0.466,0,Independiente,0,95.3
+CL69546,OP130647,Panamá,Tarjeta de crédito,400.86,0.438,0,Sector público,0,95.3
+CL62942,OP113729,Panamá,Tarjeta de crédito,2805.52,0.325,2,Asalariado privado,0,95.3
+CL57076,OP102036,Colón,Tarjeta de crédito,1705.47,0.406,0,Asalariado privado,17,95.3
+CL55591,OP129910,David,Tarjeta de crédito,6748.9,0.43,0,Sector público,60,95.3
+CL70399,OP132794,Panamá,Tarjeta de crédito,691.99,0.363,0,Independiente,0,95.3
+CL61026,OP109170,Panamá,Tarjeta de crédito,4718.89,0.354,1,Asalariado privado,0,95.3
+CL52553,OP126861,Panamá,Tarjeta de crédito,2632.3,0.497,0,Sector público,154,95.3
+CL62625,OP120605,David,Préstamo personal,4510.14,0.489,0,Independiente,11,95.3
+CL68561,OP128327,Colón,Préstamo personal,2098.86,0.54,0,Asalariado privado,0,95.3
+CL66273,OP131141,Panamá,Tarjeta de crédito,4243.98,0.327,2,Asalariado privado,9,95.3
+CL69387,OP129570,Colón,Préstamo personal,5440.5,0.456,2,Sector público,0,95.2
+CL70709,OP132882,Colón,Tarjeta de crédito,2675.14,0.41,0,Asalariado privado,0,95.2
+CL69581,OP131423,Panamá,Tarjeta de crédito,3454.53,0.311,2,Independiente,0,95.2
+CL58987,OP103404,David,Tarjeta de crédito,1265.81,0.364,0,Asalariado privado,0,95.2
+CL56100,OP102104,Colón,Tarjeta de crédito,1853.6,0.479,1,Asalariado privado,138,95.2
+CL61774,OP127443,Colón,Tarjeta de crédito,773.96,0.438,0,Sector público,24,95.2
+CL57667,OP100307,Panamá,Tarjeta de crédito,1651.83,0.391,0,Asalariado privado,0,95.2
+CL58098,OP101440,David,Tarjeta de crédito,354.94,0.38,0,Asalariado privado,0,95.2
+CL63866,OP116242,Panamá,Tarjeta de crédito,2107.87,0.331,2,Asalariado privado,0,95.2
+CL66946,OP133488,Panamá,Tarjeta de crédito,485.48,0.372,1,Asalariado privado,9,95.2
+CL61950,OP130866,Colón,Tarjeta de crédito,5864.67,0.408,0,Asalariado privado,27,95.2
+CL54615,OP130848,David,Préstamo personal,3465.01,0.497,1,Sector público,35,95.2
+CL68768,OP128642,Panamá,Tarjeta de crédito,1572.98,0.42,0,Asalariado privado,0,95.2
+CL64464,OP117987,Panamá,Tarjeta de crédito,56.45,0.367,1,Asalariado privado,0,95.2
+CL55943,OP112944,David,Tarjeta de crédito,333.0,0.373,0,Independiente,40,95.2
+CL70022,OP131847,Panamá,Tarjeta de crédito,1535.99,0.418,1,Asalariado privado,0,95.2
+CL61399,OP111971,David,Tarjeta de crédito,669.38,0.326,1,Independiente,4,95.2
+CL66199,OP127641,Panamá,Tarjeta de crédito,920.04,0.42,0,Asalariado privado,5,95.2
+CL69812,OP130956,Colón,Préstamo personal,8376.55,0.503,0,Asalariado privado,0,95.2
+CL60853,OP112828,Panamá,Tarjeta de crédito,910.23,0.368,1,Asalariado privado,9,95.2
+CL69102,OP130200,Panamá,Préstamo personal,3756.86,0.519,1,Asalariado privado,0,95.2
+CL68775,OP128959,Panamá,Tarjeta de crédito,1708.73,0.372,1,Asalariado privado,0,95.1
+CL57813,OP107407,David,Tarjeta de crédito,919.69,0.378,0,Asalariado privado,16,95.1
+CL60285,OP112605,David,Tarjeta de crédito,1995.77,0.375,0,Asalariado privado,13,95.1
+CL57253,OP129479,Colón,Tarjeta de crédito,785.55,0.383,2,Asalariado privado,121,95.1
+CL69338,OP129385,David,Tarjeta de crédito,800.53,0.365,0,Asalariado privado,0,95.1
+CL50723,OP132501,Panamá,Tarjeta de crédito,3403.55,0.465,1,Sector público,170,95.1
+CL52879,OP101329,Panamá,Tarjeta de crédito,328.39,0.476,0,Sector público,118,95.1
+CL54495,OP127692,David,Préstamo personal,3229.4,0.545,1,Sector público,45,95.1
+CL57735,OP100376,Colón,Tarjeta de crédito,1739.37,0.382,0,Independiente,0,95.1
+CL71302,OP134430,Panamá,Tarjeta de crédito,2765.99,0.379,0,Asalariado privado,0,95.1
+CL57242,OP133387,Colón,Tarjeta de crédito,472.66,0.464,1,Asalariado privado,198,95.1
+CL62826,OP120802,Colón,Tarjeta de crédito,844.66,0.388,0,Independiente,9,95.1
+CL67625,OP131959,Panamá,Tarjeta de crédito,2410.42,0.372,0,Independiente,6,95.1
+CL67845,OP127110,Panamá,Préstamo personal,15392.46,0.475,1,Independiente,0,95.1
+CL54407,OP112793,David,Tarjeta de crédito,3594.67,0.373,1,Asalariado privado,43,95.1
+CL58397,OP102078,David,Tarjeta de crédito,1129.12,0.332,1,Asalariado privado,0,95.1
+CL55546,OP103684,David,Tarjeta de crédito,2072.21,0.322,1,Independiente,26,95.1
+CL51835,OP123352,Panamá,Tarjeta de crédito,1880.24,0.3,2,Independiente,36,95.1
+CL50385,OP130577,Panamá,Préstamo personal,30770.62,0.495,1,Independiente,115,95.1
+CL66729,OP123309,Colón,Tarjeta de crédito,848.58,0.354,2,Sector público,0,95.1
+CL58432,OP108458,Colón,Tarjeta de crédito,1416.1,0.425,0,Asalariado privado,15,95.0
+CL57967,OP100861,David,Tarjeta de crédito,1639.98,0.36,1,Asalariado privado,0,95.0
+CL63126,OP121824,David,Tarjeta de crédito,115.1,0.356,1,Asalariado privado,9,95.0
+CL66291,OP122665,Panamá,Tarjeta de crédito,2878.59,0.365,1,Asalariado privado,0,95.0
+CL66465,OP123070,Colón,Tarjeta de crédito,670.5,0.364,0,Independiente,0,95.0
+CL60532,OP107567,Panamá,Tarjeta de crédito,1086.69,0.348,0,Independiente,0,95.0
+CL58615,OP119498,Panamá,Tarjeta de crédito,940.91,0.454,0,Sector público,34,95.0
+CL63301,OP118067,Panamá,Tarjeta de crédito,1723.81,0.366,0,Independiente,4,95.0
+CL65304,OP130924,Panamá,Tarjeta de crédito,858.57,0.343,2,Asalariado privado,11,95.0
+CL64078,OP116254,Colón,Tarjeta de crédito,1522.39,0.357,1,Asalariado privado,0,95.0
+CL68893,OP128500,David,Préstamo personal,8059.74,0.48,0,Asalariado privado,0,95.0
+CL65936,OP121798,Panamá,Tarjeta de crédito,325.34,0.35,1,Asalariado privado,0,95.0
+CL56394,OP100266,Colón,Préstamo personal,2537.5,0.492,1,Sector público,31,95.0
+CL51613,OP128196,Panamá,Tarjeta de crédito,4015.23,0.455,0,Sector público,63,95.0
+CL65078,OP125144,Panamá,Tarjeta de crédito,563.81,0.344,1,Asalariado privado,6,95.0
+CL62911,OP126611,Panamá,Tarjeta de crédito,446.17,0.362,2,Asalariado privado,16,95.0
+CL68641,OP128734,Panamá,Préstamo personal,15461.93,0.537,1,Sector público,0,95.0
+CL69172,OP129670,Panamá,Tarjeta de crédito,2172.5,0.398,1,Asalariado privado,0,95.0
+CL68949,OP128377,David,Tarjeta de crédito,888.89,0.327,1,Independiente,0,95.0
+CL59655,OP105052,Colón,Tarjeta de crédito,914.64,0.376,1,Independiente,0,95.0
+CL58572,OP102310,Colón,Tarjeta de crédito,1935.0,0.376,0,Asalariado privado,0,94.9
+CL57955,OP100993,David,Tarjeta de crédito,421.73,0.337,0,Independiente,0,94.9
+CL53619,OP111222,Panamá,Tarjeta de crédito,7576.39,0.372,1,Independiente,142,94.9
+CL57828,OP105762,David,Tarjeta de crédito,1001.46,0.364,0,Asalariado privado,13,94.9
+CL65381,OP131386,Panamá,Tarjeta de crédito,472.02,0.342,3,Sector público,12,94.9
+CL69220,OP129648,Panamá,Tarjeta de crédito,1000.0,0.328,2,Asalariado privado,0,94.9
+CL60545,OP129262,Panamá,Tarjeta de crédito,2266.39,0.413,0,Sector público,33,94.9
+CL53092,OP127531,Panamá,Tarjeta de crédito,788.89,0.468,1,Sector público,122,94.9
+CL66794,OP127418,Panamá,Tarjeta de crédito,74.0,0.447,0,Sector público,3,94.9
+CL55600,OP109240,David,Tarjeta de crédito,552.21,0.354,0,Independiente,24,94.9
+CL53243,OP129848,Panamá,Préstamo personal,15193.32,0.468,1,Independiente,22,94.9
+CL70232,OP131797,Colón,Préstamo personal,9186.86,0.543,0,Asalariado privado,0,94.9
+CL65177,OP131503,David,Tarjeta de crédito,1310.94,0.329,1,Independiente,14,94.9
+CL59032,OP133001,Panamá,Tarjeta de crédito,1324.37,0.424,0,Asalariado privado,46,94.9
+CL61470,OP130157,Panamá,Tarjeta de crédito,1542.32,0.424,0,Sector público,28,94.9
+CL56847,OP133130,Colón,Tarjeta de crédito,2432.5,0.407,0,Independiente,75,94.9
+CL53982,OP103662,Panamá,Préstamo personal,2852.73,0.542,1,Sector público,8,94.9
+CL59700,OP121614,Panamá,Tarjeta de crédito,2825.25,0.428,0,Sector público,29,94.9
+CL55291,OP112979,David,Tarjeta de crédito,1593.1,0.418,0,Independiente,159,94.9
+CL66267,OP130995,Panamá,Tarjeta de crédito,811.25,0.426,0,Asalariado privado,9,94.9
+CL60536,OP119377,Panamá,Tarjeta de crédito,5977.36,0.367,2,Sector público,21,94.9
+CL55616,OP102904,David,Tarjeta de crédito,900.26,0.394,0,Asalariado privado,56,94.8
+CL54943,OP102045,David,Tarjeta de crédito,877.23,0.38,0,Asalariado privado,44,94.8
+CL64003,OP116626,David,Tarjeta de crédito,689.83,0.39,0,Asalariado privado,0,94.8
+CL60702,OP108567,Panamá,Préstamo personal,7146.69,0.494,1,Asalariado privado,1,94.8
+CL62709,OP131303,Panamá,Tarjeta de crédito,706.48,0.32,2,Independiente,22,94.8
+CL61057,OP108777,David,Tarjeta de crédito,1421.91,0.357,0,Asalariado privado,0,94.8
+CL55466,OP111910,David,Tarjeta de crédito,6651.03,0.384,0,Asalariado privado,12,94.8
+CL66717,OP127006,Colón,Tarjeta de crédito,2646.86,0.372,1,Asalariado privado,3,94.8
+CL56991,OP130712,Colón,Tarjeta de crédito,1017.36,0.433,0,Independiente,152,94.8
+CL60439,OP107469,David,Tarjeta de crédito,582.22,0.336,0,Independiente,0,94.8
+CL65223,OP130469,Colón,Préstamo personal,6250.72,0.545,0,Sector público,12,94.8
+CL67370,OP125548,David,Tarjeta de crédito,532.13,0.337,0,Independiente,0,94.8
+CL59561,OP105028,Panamá,Tarjeta de crédito,1313.13,0.328,3,Sector público,0,94.8
+CL71134,OP133129,Colón,Tarjeta de crédito,2356.69,0.354,1,Independiente,0,94.8
+CL65853,OP133679,Panamá,Préstamo personal,15853.68,0.525,0,Independiente,13,94.8
+CL64081,OP116642,Colón,Tarjeta de crédito,1395.97,0.385,0,Asalariado privado,0,94.8
+CL51488,OP115866,Panamá,Tarjeta de crédito,519.28,0.412,0,Independiente,75,94.8
+CL69567,OP130883,Panamá,Tarjeta de crédito,1792.41,0.368,0,Asalariado privado,0,94.8
+CL64376,OP117179,Colón,Tarjeta de crédito,3343.15,0.379,0,Asalariado privado,0,94.8
+CL69341,OP129564,David,Tarjeta de crédito,1842.05,0.311,1,Independiente,0,94.8
+CL70357,OP132458,Panamá,Préstamo personal,8756.18,0.488,1,Asalariado privado,0,94.7
+CL69128,OP130026,Panamá,Préstamo personal,12965.82,0.507,0,Sector público,0,94.7
+CL62748,OP125072,Panamá,Tarjeta de crédito,1487.21,0.351,1,Asalariado privado,16,94.7
+CL64205,OP122987,Panamá,Tarjeta de crédito,332.22,0.369,0,Independiente,6,94.7
+CL51001,OP131264,Panamá,Tarjeta de crédito,969.27,0.378,1,Independiente,43,94.7
+CL69964,OP131318,Panamá,Tarjeta de crédito,2112.27,0.315,2,Asalariado privado,0,94.7
+CL68488,OP127974,David,Tarjeta de crédito,2379.32,0.36,0,Asalariado privado,0,94.7
+CL64577,OP117945,David,Tarjeta de crédito,1190.09,0.363,1,Asalariado privado,0,94.7
+CL59067,OP132631,Panamá,Préstamo personal,5238.94,0.539,0,Asalariado privado,45,94.7
+CL71549,OP134032,Colón,Préstamo personal,9474.0,0.481,0,Independiente,0,94.7
+CL62782,OP113586,David,Préstamo personal,2734.47,0.477,1,Asalariado privado,0,94.7
+CL51211,OP105439,Panamá,Préstamo personal,6704.31,0.513,0,Asalariado privado,66,94.7
+CL59551,OP126742,Panamá,Tarjeta de crédito,2179.59,0.412,0,Asalariado privado,36,94.7
+CL69839,OP131065,Colón,Tarjeta de crédito,1386.32,0.443,0,Sector público,0,94.7
+CL70753,OP133567,Panamá,Préstamo personal,8185.32,0.507,0,Asalariado privado,0,94.7
+CL56722,OP102154,Colón,Tarjeta de crédito,1387.87,0.413,0,Sector público,5,94.7
+CL54807,OP101169,David,Tarjeta de crédito,816.18,0.306,2,Asalariado privado,28,94.7
+CL67007,OP124910,David,Tarjeta de crédito,1110.85,0.359,0,Asalariado privado,0,94.7
+CL66868,OP124483,Panamá,Tarjeta de crédito,451.82,0.313,2,Asalariado privado,0,94.7
+CL64346,OP123343,David,Tarjeta de crédito,577.58,0.379,0,Asalariado privado,7,94.7
+CL62805,OP113291,David,Tarjeta de crédito,1632.17,0.346,1,Asalariado privado,0,94.6
+CL53960,OP115230,Panamá,Tarjeta de crédito,1243.93,0.369,1,Asalariado privado,51,94.6
+CL63585,OP115725,Panamá,Tarjeta de crédito,1564.54,0.374,0,Asalariado privado,0,94.6
+CL60341,OP131976,Panamá,Tarjeta de crédito,407.94,0.333,2,Asalariado privado,36,94.6
+CL50197,OP104965,Panamá,Tarjeta de crédito,1042.14,0.433,0,Asalariado privado,115,94.6
+CL65879,OP128317,Panamá,Tarjeta de crédito,531.46,0.398,0,Asalariado privado,7,94.6
+CL63116,OP114412,Panamá,Tarjeta de crédito,1370.16,0.369,1,Sector público,0,94.6
+CL57964,OP100915,David,Tarjeta de crédito,5344.14,0.327,1,Asalariado privado,0,94.6
+CL51263,OP108116,Panamá,Tarjeta de crédito,2226.42,0.386,0,Independiente,59,94.6
+CL56837,OP126283,Colón,Tarjeta de crédito,2022.34,0.353,0,Independiente,20,94.6
+CL63187,OP114298,Colón,Tarjeta de crédito,2348.44,0.371,1,Asalariado privado,0,94.6
+CL61554,OP117285,David,Tarjeta de crédito,1929.8,0.306,2,Independiente,12,94.6
+CL62164,OP112062,Panamá,Préstamo personal,4306.12,0.486,0,Asalariado privado,0,94.6
+CL66861,OP124868,Panamá,Tarjeta de crédito,1369.33,0.347,0,Independiente,0,94.6
+CL53845,OP113511,Panamá,Tarjeta de crédito,2650.12,0.457,0,Asalariado privado,161,94.6
+CL61844,OP111204,Panamá,Tarjeta de crédito,2027.51,0.359,0,Independiente,0,94.6
+CL55259,OP108898,David,Préstamo personal,3497.63,0.546,0,Sector público,80,94.6
+CL63453,OP133682,Colón,Préstamo personal,7054.58,0.524,0,Asalariado privado,21,94.6
+CL54237,OP104688,David,Préstamo personal,322.48,0.492,1,Asalariado privado,83,94.6
+CL67837,OP126775,Panamá,Préstamo personal,3126.32,0.545,0,Sector público,0,94.6
+CL61268,OP109451,Colón,Tarjeta de crédito,1044.29,0.384,0,Asalariado privado,0,94.6
+CL69197,OP129994,Panamá,Tarjeta de crédito,322.63,0.426,0,Asalariado privado,0,94.5
+CL58834,OP103241,David,Tarjeta de crédito,2252.79,0.347,0,Independiente,0,94.5
+CL51513,OP105872,Panamá,Tarjeta de crédito,166.96,0.372,1,Sector público,18,94.5
+CL71482,OP134827,David,Tarjeta de crédito,715.23,0.335,1,Asalariado privado,0,94.5
+CL67658,OP126345,David,Préstamo personal,18617.52,0.487,1,Sector público,0,94.5
+CL71465,OP134372,David,Tarjeta de crédito,2690.57,0.365,0,Asalariado privado,0,94.5
+CL51983,OP118365,Panamá,Tarjeta de crédito,920.41,0.358,0,Independiente,18,94.5
+CL67437,OP125268,Colón,Tarjeta de crédito,745.4,0.374,1,Sector público,0,94.5
+CL59656,OP105295,Colón,Tarjeta de crédito,1524.19,0.372,0,Independiente,0,94.5
+CL53875,OP130974,Panamá,Tarjeta de crédito,650.2,0.411,1,Independiente,114,94.5
+CL54944,OP112952,David,Tarjeta de crédito,645.56,0.341,1,Independiente,29,94.5
+CL60239,OP121220,Panamá,Tarjeta de crédito,1864.59,0.392,0,Asalariado privado,25,94.5
+CL60079,OP106261,Panamá,Tarjeta de crédito,2363.22,0.383,0,Asalariado privado,0,94.5
+CL55062,OP106955,David,Tarjeta de crédito,2480.77,0.367,1,Asalariado privado,51,94.5
+CL55920,OP113551,David,Tarjeta de crédito,405.48,0.351,1,Asalariado privado,28,94.5
+CL57068,OP105933,Colón,Préstamo personal,5447.18,0.545,0,Asalariado privado,14,94.5
+CL63506,OP131942,Panamá,Tarjeta de crédito,646.31,0.3,2,Independiente,18,94.5
+CL60892,OP108610,David,Tarjeta de crédito,2788.56,0.339,1,Asalariado privado,0,94.5
+CL55031,OP112571,David,Tarjeta de crédito,1356.36,0.355,1,Asalariado privado,24,94.5
+CL70199,OP131262,David,Tarjeta de crédito,906.66,0.378,0,Sector público,0,94.5
+CL56130,OP129012,Colón,Tarjeta de crédito,746.95,0.422,2,Asalariado privado,189,94.4
+CL61052,OP114007,David,Tarjeta de crédito,1225.59,0.371,0,Asalariado privado,11,94.4
+CL70872,OP133474,Panamá,Tarjeta de crédito,3086.71,0.355,0,Independiente,0,94.4
+CL63726,OP126639,David,Tarjeta de crédito,438.29,0.348,1,Sector público,13,94.4
+CL70207,OP131456,David,Tarjeta de crédito,1506.74,0.334,0,Independiente,0,94.4
+CL71016,OP133795,David,Tarjeta de crédito,184.36,0.346,1,Sector público,0,94.4
+CL62380,OP112430,Panamá,Tarjeta de crédito,1231.76,0.352,1,Asalariado privado,0,94.4
+CL62119,OP133398,Colón,Tarjeta de crédito,1291.04,0.407,0,Independiente,29,94.4
+CL58887,OP103380,Panamá,Préstamo personal,4240.85,0.522,0,Sector público,0,94.4
+CL62263,OP113506,David,Tarjeta de crédito,2669.3,0.349,0,Independiente,3,94.4
+CL60128,OP106249,David,Tarjeta de crédito,1242.75,0.364,0,Asalariado privado,0,94.4
+CL69005,OP129221,Colón,Préstamo personal,7565.22,0.516,0,Asalariado privado,0,94.4
+CL65437,OP120588,David,Tarjeta de crédito,1062.0,0.325,1,Asalariado privado,0,94.4
+CL68727,OP128693,Panamá,Tarjeta de crédito,976.64,0.375,0,Asalariado privado,0,94.4
+CL54506,OP133624,David,Préstamo personal,7602.55,0.502,0,Asalariado privado,23,94.4
+CL64948,OP119212,Colón,Tarjeta de crédito,436.06,0.35,1,Independiente,0,94.4
+CL64579,OP119957,David,Tarjeta de crédito,739.29,0.346,1,Asalariado privado,2,94.4
+CL68717,OP128863,Panamá,Tarjeta de crédito,1390.69,0.435,0,Asalariado privado,0,94.4
+CL66571,OP123260,Panamá,Tarjeta de crédito,1483.79,0.312,2,Independiente,0,94.4
+CL60740,OP108891,David,Tarjeta de crédito,3013.96,0.308,1,Independiente,1,94.4
+CL51965,OP105814,Panamá,Tarjeta de crédito,6600.0,0.365,1,Asalariado privado,58,94.4
+CL67571,OP125786,Panamá,Tarjeta de crédito,795.66,0.373,1,Sector público,0,94.3
+CL56687,OP104840,Colón,Tarjeta de crédito,645.22,0.357,1,Asalariado privado,10,94.3
+CL67547,OP126186,Panamá,Tarjeta de crédito,1285.6,0.317,1,Independiente,0,94.3
+CL67517,OP126361,Panamá,Préstamo personal,5252.83,0.504,0,Independiente,0,94.3
+CL61417,OP110051,Colón,Préstamo personal,3735.45,0.529,1,Sector público,0,94.3
+CL63185,OP130811,Colón,Tarjeta de crédito,1939.23,0.422,0,Asalariado privado,20,94.3
+CL51387,OP104568,Panamá,Tarjeta de crédito,2067.97,0.391,0,Independiente,79,94.3
+CL51842,OP112691,Panamá,Tarjeta de crédito,240.47,0.426,0,Asalariado privado,43,94.3
+CL55769,OP112216,David,Tarjeta de crédito,1486.4,0.334,1,Asalariado privado,17,94.3
+CL69224,OP129719,Panamá,Tarjeta de crédito,500.0,0.416,0,Sector público,0,94.3
+CL57308,OP114887,Colón,Préstamo personal,7508.39,0.471,0,Independiente,24,94.3
+CL57644,OP124585,Panamá,Tarjeta de crédito,936.68,0.417,0,Asalariado privado,47,94.3
+CL60335,OP110629,Colón,Tarjeta de crédito,993.63,0.351,1,Asalariado privado,8,94.3
+CL59098,OP134101,Panamá,Préstamo personal,10360.18,0.486,1,Asalariado privado,47,94.3
+CL71277,OP134205,Panamá,Tarjeta de crédito,180.06,0.32,1,Independiente,0,94.3
+CL53488,OP121237,Panamá,Tarjeta de crédito,2567.29,0.361,2,Sector público,16,94.3
+CL67202,OP125660,Panamá,Tarjeta de crédito,3307.1,0.43,0,Independiente,0,94.3
+CL51868,OP102451,Panamá,Tarjeta de crédito,2313.86,0.417,1,Sector público,78,94.3
+CL70606,OP132202,David,Tarjeta de crédito,1085.09,0.322,2,Sector público,0,94.3
+CL71113,OP133577,Colón,Préstamo personal,5635.41,0.47,1,Asalariado privado,0,94.3
+CL63861,OP116794,Panamá,Tarjeta de crédito,1491.76,0.423,0,Sector público,0,94.2
+CL60995,OP116558,Panamá,Tarjeta de crédito,1205.1,0.385,0,Asalariado privado,15,94.2
+CL70206,OP131291,David,Tarjeta de crédito,1520.63,0.386,0,Sector público,0,94.2
+CL71348,OP133951,Panamá,Tarjeta de crédito,2756.33,0.356,0,Independiente,0,94.2
+CL58612,OP113966,Panamá,Tarjeta de crédito,1788.53,0.371,0,Independiente,26,94.2
+CL50368,OP100361,Panamá,Tarjeta de crédito,372.12,0.413,0,Asalariado privado,15,94.2
+CL52929,OP102992,Panamá,Préstamo personal,4259.28,0.485,1,Asalariado privado,9,94.2
+CL67152,OP125284,Panamá,Préstamo personal,21207.29,0.516,0,Sector público,0,94.2
+CL57603,OP119209,Panamá,Tarjeta de crédito,809.71,0.446,0,Sector público,40,94.2
+CL68083,OP127020,David,Tarjeta de crédito,2266.08,0.374,0,Sector público,0,94.2
+CL65379,OP127033,Panamá,Tarjeta de crédito,291.94,0.386,1,Asalariado privado,7,94.2
+CL54521,OP111347,David,Tarjeta de crédito,1404.24,0.384,0,Asalariado privado,3,94.2
+CL62284,OP111998,David,Tarjeta de crédito,5628.02,0.375,0,Asalariado privado,0,94.2
+CL62109,OP131529,David,Préstamo personal,13875.17,0.512,0,Sector público,27,94.2
+CL58876,OP108254,Colón,Tarjeta de crédito,3464.51,0.372,1,Asalariado privado,12,94.2
+CL71238,OP134016,Panamá,Préstamo personal,8982.01,0.521,0,Asalariado privado,0,94.2
+CL65426,OP121315,David,Tarjeta de crédito,346.34,0.383,0,Sector público,0,94.2
+CL67184,OP128669,Panamá,Préstamo personal,6348.27,0.415,1,Independiente,4,94.2
+CL68176,OP126772,Colón,Tarjeta de crédito,2301.37,0.347,0,Independiente,0,94.2
+CL69613,OP130789,Panamá,Tarjeta de crédito,1319.33,0.357,1,Asalariado privado,0,94.2
+CL69439,OP129507,Colón,Tarjeta de crédito,2005.8,0.41,0,Sector público,0,94.1
+CL57828,OP100474,David,Tarjeta de crédito,2105.17,0.247,3,Asalariado privado,0,94.1
+CL71468,OP134730,David,Tarjeta de crédito,674.74,0.406,0,Asalariado privado,0,94.1
+CL67211,OP125400,Panamá,Tarjeta de crédito,574.79,0.374,1,Independiente,0,94.1
+CL55161,OP123413,David,Tarjeta de crédito,715.5,0.374,0,Asalariado privado,36,94.1
+CL71545,OP134056,Colón,Préstamo personal,4012.48,0.463,2,Asalariado privado,0,94.1
+CL69434,OP134127,Colón,Préstamo personal,13643.74,0.47,0,Independiente,4,94.1
+CL65746,OP121188,David,Tarjeta de crédito,1008.01,0.344,0,Independiente,0,94.1
+CL65733,OP121213,David,Tarjeta de crédito,1324.79,0.328,0,Independiente,0,94.1
+CL63019,OP113737,Colón,Tarjeta de crédito,984.65,0.36,1,Sector público,0,94.1
+CL70269,OP131741,Colón,Tarjeta de crédito,1001.99,0.34,2,Sector público,0,94.1
+CL69583,OP130747,Panamá,Tarjeta de crédito,1365.55,0.349,1,Asalariado privado,0,94.1
+CL57302,OP106806,Colón,Tarjeta de crédito,1583.48,0.321,2,Independiente,58,94.1
+CL62070,OP113409,David,Tarjeta de crédito,795.7,0.39,0,Sector público,4,94.1
+CL66051,OP122036,David,Tarjeta de crédito,2102.93,0.372,0,Sector público,0,94.1
+CL58233,OP106074,David,Tarjeta de crédito,863.22,0.345,0,Independiente,11,94.1
+CL69982,OP131450,Panamá,Tarjeta de crédito,767.7,0.421,0,Sector público,0,94.1
+CL56730,OP117906,Colón,Tarjeta de crédito,501.37,0.471,0,Asalariado privado,178,94.1
+CL60931,OP108415,Colón,Tarjeta de crédito,674.96,0.344,1,Asalariado privado,0,94.1
+CL61557,OP110255,David,Tarjeta de crédito,2815.83,0.327,1,Independiente,0,94.1
+CL61516,OP110250,Panamá,Tarjeta de crédito,605.05,0.35,1,Asalariado privado,0,94.1
+CL62055,OP114451,Panamá,Tarjeta de crédito,366.03,0.326,1,Independiente,5,94.0
+CL59726,OP114508,Panamá,Tarjeta de crédito,1060.47,0.368,0,Independiente,20,94.0
+CL62510,OP117359,Panamá,Tarjeta de crédito,3541.38,0.374,0,Asalariado privado,7,94.0
+CL58952,OP103399,Panamá,Tarjeta de crédito,381.99,0.367,0,Asalariado privado,0,94.0
+CL70238,OP131390,Colón,Préstamo personal,5208.54,0.522,0,Asalariado privado,0,94.0
+CL60680,OP108028,Panamá,Tarjeta de crédito,349.29,0.356,1,Asalariado privado,0,94.0
+CL62573,OP122602,Panamá,Tarjeta de crédito,1752.63,0.346,0,Independiente,13,94.0
+CL55370,OP113081,David,Tarjeta de crédito,1387.86,0.386,2,Sector público,164,94.0
+CL59959,OP117286,David,Tarjeta de crédito,1263.01,0.372,0,Asalariado privado,23,94.0
+CL63109,OP114369,Panamá,Tarjeta de crédito,378.42,0.321,2,Asalariado privado,0,94.0
+CL56253,OP128593,Colón,Tarjeta de crédito,1804.8,0.489,0,Sector público,169,94.0
+CL55894,OP123337,David,Tarjeta de crédito,289.96,0.322,2,Independiente,57,94.0
+CL60533,OP118994,Panamá,Tarjeta de crédito,1304.72,0.366,2,Asalariado privado,21,94.0
+CL59423,OP134601,Panamá,Tarjeta de crédito,934.26,0.422,0,Sector público,45,94.0
+CL53602,OP110345,Panamá,Tarjeta de crédito,1697.09,0.385,0,Asalariado privado,42,94.0
+CL59715,OP105459,Panamá,Tarjeta de crédito,1737.67,0.351,2,Sector público,0,94.0
+CL62103,OP114171,David,Préstamo personal,1085.48,0.526,0,Asalariado privado,5,94.0
+CL69028,OP129273,Colón,Tarjeta de crédito,4415.8,0.406,0,Asalariado privado,0,94.0
+CL65230,OP119837,Colón,Tarjeta de crédito,293.07,0.349,0,Independiente,0,94.0
+CL64861,OP118695,David,Tarjeta de crédito,398.44,0.355,0,Asalariado privado,0,94.0
+CL60563,OP133323,David,Préstamo personal,10681.35,0.482,1,Asalariado privado,38,93.9
+CL50215,OP107368,Panamá,Tarjeta de crédito,929.39,0.338,0,Independiente,9,93.9
+CL63010,OP131570,Colón,Préstamo personal,3735.03,0.549,0,Sector público,22,93.9
+CL58481,OP112562,Panamá,Tarjeta de crédito,3920.61,0.374,1,Asalariado privado,23,93.9
+CL66365,OP123202,David,Tarjeta de crédito,1972.65,0.391,0,Sector público,0,93.9
+CL60551,OP107732,Panamá,Tarjeta de crédito,3472.48,0.386,1,Sector público,0,93.9
+CL61196,OP109480,Panamá,Tarjeta de crédito,1324.25,0.359,0,Asalariado privado,0,93.9
+CL57511,OP101863,Colón,Tarjeta de crédito,288.88,0.462,0,Sector público,132,93.9
+CL50101,OP133338,Panamá,Préstamo personal,3716.13,0.538,0,Asalariado privado,90,93.9
+CL66860,OP124560,Panamá,Tarjeta de crédito,2327.79,0.337,1,Asalariado privado,0,93.9
+CL60572,OP114229,David,Tarjeta de crédito,338.32,0.362,1,Sector público,14,93.9
+CL54708,OP120925,David,Tarjeta de crédito,1167.07,0.375,0,Asalariado privado,12,93.9
+CL69611,OP130975,Panamá,Tarjeta de crédito,3465.47,0.356,0,Independiente,0,93.9
+CL69628,OP130826,Panamá,Tarjeta de crédito,101.37,0.299,2,Independiente,0,93.9
+CL53314,OP101484,Panamá,Tarjeta de crédito,5984.94,0.377,1,Independiente,128,93.9
+CL57968,OP101014,David,Tarjeta de crédito,3760.2,0.355,0,Asalariado privado,0,93.9
+CL58343,OP101881,Panamá,Tarjeta de crédito,995.62,0.382,0,Asalariado privado,0,93.9
+CL62584,OP118644,Panamá,Tarjeta de crédito,766.56,0.366,0,Asalariado privado,8,93.9
+CL70376,OP132580,Panamá,Préstamo personal,6875.08,0.487,1,Asalariado privado,0,93.9
+CL71208,OP134389,Panamá,Préstamo personal,8909.75,0.494,0,Asalariado privado,0,93.9
+CL55223,OP129080,David,Préstamo personal,11212.86,0.447,2,Independiente,103,93.9
+CL64163,OP117157,Panamá,Tarjeta de crédito,1425.98,0.368,0,Independiente,0,93.8
+CL69340,OP129556,David,Tarjeta de crédito,1356.13,0.336,1,Asalariado privado,0,93.8
+CL63113,OP114423,Panamá,Tarjeta de crédito,2766.0,0.348,1,Asalariado privado,0,93.8
+CL66676,OP123382,David,Tarjeta de crédito,1106.67,0.382,0,Asalariado privado,0,93.8
+CL65286,OP124687,Panamá,Préstamo personal,5787.07,0.547,0,Sector público,5,93.8
+CL61766,OP110588,Colón,Tarjeta de crédito,1191.14,0.382,0,Independiente,0,93.8
+CL51934,OP108661,Panamá,Tarjeta de crédito,5125.35,0.372,1,Independiente,90,93.8
+CL59215,OP107777,Panamá,Tarjeta de crédito,1832.96,0.336,1,Asalariado privado,8,93.8
+CL65444,OP120443,David,Tarjeta de crédito,1150.41,0.363,0,Asalariado privado,0,93.8
+CL65611,OP120863,Panamá,Tarjeta de crédito,1366.91,0.323,2,Sector público,0,93.8
+CL50119,OP104256,Panamá,Tarjeta de crédito,490.74,0.348,1,Asalariado privado,13,93.8
+CL52568,OP132014,Panamá,Préstamo personal,6632.69,0.489,2,Asalariado privado,89,93.8
+CL58838,OP103094,David,Tarjeta de crédito,6601.96,0.357,0,Asalariado privado,0,93.8
+CL59914,OP106123,Panamá,Tarjeta de crédito,1897.15,0.326,1,Independiente,0,93.8
+CL67930,OP126535,Panamá,Tarjeta de crédito,1365.92,0.419,0,Sector público,0,93.8
+CL71034,OP133260,David,Tarjeta de crédito,354.07,0.367,0,Asalariado privado,0,93.8
+CL57285,OP109668,Colón,Préstamo personal,9933.5,0.541,0,Asalariado privado,112,93.8
+CL63002,OP113858,David,Tarjeta de crédito,1658.04,0.359,0,Independiente,0,93.8
+CL57489,OP107505,Colón,Préstamo personal,8752.76,0.518,0,Asalariado privado,24,93.8
+CL54549,OP109019,David,Préstamo personal,819.5,0.481,0,Independiente,34,93.8
+CL61718,OP112276,David,Tarjeta de crédito,3937.64,0.29,1,Independiente,3,93.7
+CL58241,OP101542,David,Tarjeta de crédito,2152.7,0.344,1,Sector público,0,93.7
+CL57479,OP129692,Colón,Tarjeta de crédito,961.74,0.49,0,Sector público,110,93.7
+CL62484,OP112552,Colón,Tarjeta de crédito,4718.69,0.376,0,Asalariado privado,0,93.7
+CL71575,OP134582,Colón,Tarjeta de crédito,738.52,0.327,2,Asalariado privado,0,93.7
+CL62999,OP116269,David,Tarjeta de crédito,970.15,0.333,1,Asalariado privado,3,93.7
+CL59514,OP107814,Panamá,Tarjeta de crédito,932.3,0.326,1,Independiente,6,93.7
+CL60301,OP106831,David,Tarjeta de crédito,356.56,0.329,1,Asalariado privado,0,93.7
+CL57235,OP105561,Colón,Tarjeta de crédito,1003.46,0.372,1,Independiente,59,93.7
+CL58059,OP110277,Panamá,Tarjeta de crédito,212.26,0.355,1,Asalariado privado,22,93.7
+CL71491,OP134122,David,Tarjeta de crédito,933.07,0.3,1,Independiente,0,93.7
+CL60482,OP107427,Colón,Tarjeta de crédito,1524.03,0.372,0,Asalariado privado,0,93.7
+CL59705,OP108125,Panamá,Tarjeta de crédito,1116.97,0.392,0,Sector público,5,93.7
+CL63165,OP114332,David,Tarjeta de crédito,1617.21,0.365,0,Asalariado privado,0,93.7
+CL53290,OP101564,Panamá,Tarjeta de crédito,816.72,0.363,0,Independiente,59,93.7
+CL70892,OP133592,Panamá,Tarjeta de crédito,376.56,0.374,1,Asalariado privado,0,93.7
+CL61410,OP133767,Colón,Préstamo personal,6402.77,0.424,3,Asalariado privado,33,93.7
+CL51481,OP125849,Panamá,Tarjeta de crédito,591.9,0.41,0,Asalariado privado,48,93.7
+CL65599,OP130526,Panamá,Préstamo personal,8451.58,0.518,0,Asalariado privado,10,93.7
+CL68057,OP126702,David,Tarjeta de crédito,632.37,0.357,1,Asalariado privado,0,93.7
+CL59790,OP105431,David,Tarjeta de crédito,2686.73,0.345,0,Asalariado privado,0,93.6
+CL52226,OP120564,Panamá,Tarjeta de crédito,2555.94,0.369,0,Asalariado privado,8,93.6
+CL61613,OP110697,Panamá,Préstamo personal,10338.47,0.55,0,Asalariado privado,0,93.6
+CL58078,OP101133,Panamá,Tarjeta de crédito,850.08,0.309,1,Independiente,0,93.6
+CL69227,OP129697,Panamá,Tarjeta de crédito,797.93,0.373,0,Asalariado privado,0,93.6
+CL65846,OP133903,Panamá,Préstamo personal,2385.87,0.517,2,Sector público,13,93.6
+CL65321,OP120425,Panamá,Tarjeta de crédito,774.58,0.385,0,Sector público,0,93.6
+CL53336,OP116700,Panamá,Tarjeta de crédito,348.31,0.393,1,Asalariado privado,129,93.6
+CL60540,OP133409,Panamá,Tarjeta de crédito,156.96,0.424,0,Sector público,37,93.6
+CL60812,OP123224,Panamá,Tarjeta de crédito,369.75,0.347,0,Independiente,24,93.6
+CL54737,OP109811,David,Préstamo personal,4159.79,0.507,0,Asalariado privado,1,93.6
+CL62568,OP113032,Panamá,Tarjeta de crédito,1455.09,0.372,0,Asalariado privado,0,93.6
+CL59305,OP104303,David,Tarjeta de crédito,966.89,0.322,0,Independiente,0,93.6
+CL65665,OP128335,Panamá,Tarjeta de crédito,664.43,0.41,0,Sector público,8,93.6
+CL58858,OP108775,Colón,Tarjeta de crédito,3868.88,0.377,1,Sector público,13,93.6
+CL59734,OP105410,Panamá,Tarjeta de crédito,1896.89,0.373,1,Sector público,0,93.6
+CL66539,OP123751,Panamá,Tarjeta de crédito,322.58,0.384,0,Asalariado privado,0,93.6
+CL56081,OP109436,David,Tarjeta de crédito,1729.64,0.354,1,Independiente,61,93.6
+CL58579,OP102804,Panamá,Préstamo personal,1538.58,0.509,0,Sector público,0,93.6
+CL60732,OP108216,David,Tarjeta de crédito,1315.99,0.35,1,Asalariado privado,0,93.6
+CL67071,OP124796,Colón,Tarjeta de crédito,497.68,0.397,0,Sector público,0,93.6
+CL61867,OP111178,Panamá,Tarjeta de crédito,1597.55,0.384,0,Asalariado privado,0,93.5
+CL70452,OP132961,Panamá,Tarjeta de crédito,321.54,0.358,1,Asalariado privado,0,93.5
+CL70991,OP133084,David,Préstamo personal,2628.45,0.484,0,Asalariado privado,0,93.5
+CL65149,OP119921,David,Tarjeta de crédito,52.0,0.317,0,Independiente,0,93.5
+CL58447,OP112452,Panamá,Tarjeta de crédito,3329.69,0.348,0,Independiente,23,93.5
+CL63860,OP116713,Panamá,Tarjeta de crédito,1682.47,0.368,0,Independiente,0,93.5
+CL58866,OP103111,Colón,Tarjeta de crédito,751.9,0.377,1,Independiente,0,93.5
+CL63991,OP116574,David,Tarjeta de crédito,2530.82,0.345,0,Asalariado privado,0,93.5
+CL57367,OP132596,Colón,Tarjeta de crédito,805.56,0.422,0,Sector público,41,93.5
+CL70788,OP133867,Panamá,Préstamo personal,4145.05,0.522,0,Asalariado privado,0,93.5
+CL56672,OP130613,Colón,Tarjeta de crédito,2223.86,0.478,0,Sector público,132,93.5
+CL61229,OP109236,David,Tarjeta de crédito,118.05,0.342,0,Asalariado privado,0,93.5
+CL64077,OP116917,Colón,Tarjeta de crédito,1672.33,0.374,0,Asalariado privado,0,93.5
+CL67228,OP125706,Panamá,Tarjeta de crédito,698.55,0.361,1,Asalariado privado,0,93.5
+CL53493,OP105285,Panamá,Tarjeta de crédito,2364.33,0.309,2,Asalariado privado,15,93.5
+CL62460,OP112719,David,Tarjeta de crédito,2013.89,0.358,0,Asalariado privado,0,93.5
+CL56140,OP104078,Colón,Tarjeta de crédito,803.28,0.37,1,Asalariado privado,48,93.5
+CL53433,OP110567,Panamá,Tarjeta de crédito,2719.74,0.405,0,Asalariado privado,25,93.5
+CL61341,OP115571,Panamá,Tarjeta de crédito,2838.17,0.411,0,Sector público,11,93.5
+CL61354,OP113461,Panamá,Préstamo personal,4016.05,0.439,1,Independiente,8,93.5
+CL59414,OP117533,Panamá,Tarjeta de crédito,845.15,0.352,1,Asalariado privado,26,93.4
+CL61665,OP120009,Panamá,Tarjeta de crédito,599.35,0.335,1,Independiente,15,93.4
+CL71473,OP134173,David,Tarjeta de crédito,756.11,0.307,2,Sector público,0,93.4
+CL66243,OP122462,Panamá,Tarjeta de crédito,4658.24,0.374,0,Asalariado privado,0,93.4
+CL67900,OP126554,Panamá,Tarjeta de crédito,1392.3,0.415,0,Sector público,0,93.4
+CL67524,OP126393,Panamá,Tarjeta de crédito,984.54,0.342,0,Independiente,0,93.4
+CL70450,OP132307,Panamá,Tarjeta de crédito,206.74,0.352,1,Sector público,0,93.4
+CL57368,OP102995,Colón,Tarjeta de crédito,908.97,0.432,0,Asalariado privado,9,93.4
+CL70375,OP132647,Panamá,Préstamo personal,6863.44,0.459,1,Asalariado privado,0,93.4
+CL68079,OP126864,David,Tarjeta de crédito,895.74,0.316,1,Asalariado privado,0,93.4
+CL62452,OP121706,David,Tarjeta de crédito,1622.26,0.37,0,Asalariado privado,14,93.4
+CL59882,OP113067,Panamá,Tarjeta de crédito,545.82,0.341,1,Independiente,16,93.4
+CL66358,OP122979,David,Tarjeta de crédito,1314.06,0.36,1,Sector público,0,93.4
+CL53715,OP101505,Panamá,Tarjeta de crédito,1484.31,0.353,1,Asalariado privado,4,93.4
+CL66752,OP125373,Colón,Tarjeta de crédito,2424.39,0.349,0,Independiente,2,93.4
+CL60621,OP107570,Colón,Tarjeta de crédito,271.54,0.383,0,Asalariado privado,0,93.4
+CL58198,OP101615,Panamá,Tarjeta de crédito,32.73,0.344,0,Independiente,0,93.4
+CL61904,OP111205,David,Tarjeta de crédito,2357.27,0.307,1,Independiente,0,93.4
+CL54600,OP111434,David,Tarjeta de crédito,990.46,0.305,2,Independiente,51,93.4
+CL71459,OP133987,David,Tarjeta de crédito,99.61,0.346,0,Asalariado privado,0,93.4
+CL68946,OP128407,David,Tarjeta de crédito,2231.64,0.369,0,Asalariado privado,0,93.4
+CL58641,OP102940,Panamá,Tarjeta de crédito,1431.48,0.388,0,Asalariado privado,0,93.3
+CL65708,OP121015,David,Préstamo personal,7799.85,0.494,0,Asalariado privado,0,93.3
+CL68044,OP127336,David,Préstamo personal,5153.49,0.467,0,Independiente,0,93.3
+CL68596,OP127486,Colón,Tarjeta de crédito,1422.71,0.363,0,Asalariado privado,0,93.3
+CL56515,OP100890,Colón,Tarjeta de crédito,3125.09,0.41,0,Sector público,43,93.3
+CL58973,OP118078,David,Tarjeta de crédito,2927.36,0.372,0,Asalariado privado,29,93.3
+CL61009,OP108944,Panamá,Tarjeta de crédito,6328.22,0.371,0,Asalariado privado,0,93.3
+CL64866,OP118532,David,Tarjeta de crédito,2075.32,0.327,0,Independiente,0,93.3
+CL64045,OP121133,David,Tarjeta de crédito,463.47,0.327,0,Independiente,6,93.3
+CL55769,OP134049,David,Tarjeta de crédito,957.47,0.372,0,Asalariado privado,45,93.3
+CL71106,OP133186,Colón,Préstamo personal,10057.88,0.489,0,Asalariado privado,0,93.3
+CL53200,OP112635,Panamá,Préstamo personal,11608.5,0.545,0,Sector público,107,93.3
+CL69929,OP131684,Panamá,Préstamo personal,11883.7,0.492,0,Independiente,0,93.3
+CL57124,OP132845,Colón,Tarjeta de crédito,1600.92,0.417,0,Asalariado privado,103,93.3
+CL57927,OP100763,Panamá,Tarjeta de crédito,1432.4,0.358,0,Asalariado privado,0,93.3
+CL54325,OP101765,David,Tarjeta de crédito,2039.35,0.337,0,Independiente,53,93.3
+CL68941,OP129098,David,Tarjeta de crédito,822.37,0.37,0,Sector público,0,93.3
+CL61520,OP110429,Panamá,Tarjeta de crédito,1209.16,0.344,0,Independiente,0,93.3
+CL50648,OP120900,Panamá,Tarjeta de crédito,2039.92,0.373,0,Independiente,63,93.3
+CL66057,OP131858,David,Tarjeta de crédito,702.39,0.373,0,Asalariado privado,10,93.3
+CL57694,OP100244,David,Tarjeta de crédito,228.48,0.328,1,Asalariado privado,0,93.2
+CL64597,OP117748,David,Tarjeta de crédito,1156.99,0.357,0,Asalariado privado,0,93.2
+CL71336,OP134789,Panamá,Tarjeta de crédito,1204.34,0.345,1,Asalariado privado,0,93.2
+CL70333,OP132621,Panamá,Préstamo personal,7984.06,0.503,0,Asalariado privado,0,93.2
+CL58934,OP110014,Panamá,Tarjeta de crédito,651.43,0.342,1,Asalariado privado,14,93.2
+CL63233,OP115060,Panamá,Préstamo personal,10561.21,0.455,0,Independiente,0,93.2
+CL57736,OP100075,Colón,Tarjeta de crédito,4387.01,0.374,0,Asalariado privado,0,93.2
+CL59037,OP106221,Panamá,Tarjeta de crédito,1199.13,0.358,1,Independiente,5,93.2
+CL70779,OP133900,Panamá,Préstamo personal,24602.53,0.494,1,Sector público,0,93.2
+CL61830,OP130807,Panamá,Tarjeta de crédito,1334.24,0.341,1,Asalariado privado,27,93.2
+CL54272,OP105085,David,Tarjeta de crédito,1516.58,0.334,0,Independiente,45,93.2
+CL66270,OP122549,Panamá,Tarjeta de crédito,4209.21,0.363,0,Asalariado privado,0,93.2
+CL65130,OP119388,David,Tarjeta de crédito,2299.58,0.354,0,Asalariado privado,0,93.2
+CL59955,OP107864,David,Tarjeta de crédito,2364.76,0.363,0,Asalariado privado,4,93.2
+CL67920,OP126719,Panamá,Tarjeta de crédito,706.61,0.325,1,Independiente,0,93.2
+CL52904,OP134297,Panamá,Préstamo personal,7651.28,0.544,0,Asalariado privado,52,93.2
+CL59305,OP110682,David,Tarjeta de crédito,4574.28,0.324,0,Independiente,15,93.2
+CL62566,OP112762,Panamá,Tarjeta de crédito,290.21,0.33,2,Asalariado privado,0,93.2
+CL69846,OP130559,Colón,Tarjeta de crédito,928.09,0.352,1,Sector público,0,93.2
+CL68735,OP128710,Panamá,Tarjeta de crédito,3229.08,0.327,1,Independiente,0,93.2
+CL51429,OP131706,Panamá,Préstamo personal,5550.21,0.529,1,Independiente,193,93.1
+CL56723,OP130861,Colón,Tarjeta de crédito,343.18,0.46,0,Asalariado privado,159,93.1
+CL64312,OP117663,David,Tarjeta de crédito,1002.0,0.318,0,Independiente,0,93.1
+CL66141,OP121818,Colón,Tarjeta de crédito,430.72,0.388,0,Asalariado privado,0,93.1
+CL57978,OP131317,Colón,Tarjeta de crédito,407.64,0.432,0,Sector público,52,93.1
+CL57079,OP133199,Colón,Tarjeta de crédito,704.0,0.44,0,Independiente,187,93.1
+CL59542,OP128385,Panamá,Tarjeta de crédito,874.44,0.382,1,Asalariado privado,38,93.1
+CL50802,OP104977,Panamá,Tarjeta de crédito,1850.69,0.333,1,Independiente,42,93.1
+CL60557,OP120298,Panamá,Tarjeta de crédito,4404.75,0.366,0,Asalariado privado,22,93.1
+CL54449,OP108566,David,Tarjeta de crédito,1653.15,0.385,0,Asalariado privado,58,93.1
+CL71346,OP134054,Panamá,Tarjeta de crédito,437.95,0.312,2,Asalariado privado,0,93.1
+CL70170,OP131960,David,Tarjeta de crédito,1167.66,0.3,1,Asalariado privado,0,93.1
+CL50312,OP108992,Panamá,Tarjeta de crédito,1529.46,0.459,0,Asalariado privado,123,93.1
+CL56048,OP109688,David,Tarjeta de crédito,1333.62,0.36,1,Asalariado privado,30,93.1
+CL71012,OP133852,David,Préstamo personal,10747.41,0.42,1,Independiente,0,93.1
+CL61190,OP109271,Panamá,Tarjeta de crédito,557.14,0.389,1,Asalariado privado,0,93.1
+CL61483,OP110209,Panamá,Tarjeta de crédito,1883.89,0.362,1,Asalariado privado,0,93.1
+CL57783,OP101975,Panamá,Tarjeta de crédito,1301.7,0.348,1,Asalariado privado,4,93.1
+CL71546,OP134198,Colón,Préstamo personal,7418.94,0.464,1,Asalariado privado,0,93.1
+CL65714,OP132455,David,Préstamo personal,6478.4,0.437,1,Independiente,13,93.1
+CL70395,OP132483,Panamá,Tarjeta de crédito,256.83,0.407,0,Asalariado privado,0,93.1
+CL68496,OP127976,David,Tarjeta de crédito,1404.03,0.312,0,Independiente,0,93.0
+CL55243,OP105740,David,Préstamo personal,3034.86,0.5,0,Independiente,126,93.0
+CL61852,OP111248,Panamá,Tarjeta de crédito,536.36,0.335,0,Independiente,0,93.0
+CL57565,OP110601,Colón,Tarjeta de crédito,435.41,0.413,0,Asalariado privado,82,93.0
+CL51595,OP127652,Panamá,Préstamo personal,10183.23,0.468,1,Asalariado privado,52,93.0
+CL71551,OP133930,Colón,Préstamo personal,3622.72,0.427,2,Asalariado privado,0,93.0
+CL68154,OP127430,Colón,Tarjeta de crédito,426.15,0.339,1,Asalariado privado,0,93.0
+CL59655,OP127778,Colón,Tarjeta de crédito,4793.63,0.376,1,Independiente,38,93.0
+CL67753,OP125970,Colón,Tarjeta de crédito,1330.96,0.378,0,Asalariado privado,0,93.0
+CL57445,OP108463,Colón,Tarjeta de crédito,680.4,0.357,1,Independiente,95,93.0
+CL58101,OP101125,David,Tarjeta de crédito,7373.96,0.354,0,Sector público,0,93.0
+CL63763,OP115887,Colón,Tarjeta de crédito,719.88,0.355,0,Independiente,0,93.0
+CL66562,OP123468,Panamá,Tarjeta de crédito,773.14,0.354,1,Sector público,0,93.0
+CL67447,OP125008,Colón,Tarjeta de crédito,904.29,0.33,2,Sector público,0,93.0
+CL70394,OP132931,Panamá,Tarjeta de crédito,534.84,0.334,1,Asalariado privado,0,93.0
+CL66649,OP131070,David,Tarjeta de crédito,1367.61,0.325,0,Independiente,8,93.0
+CL53877,OP132198,Panamá,Tarjeta de crédito,56.0,0.438,0,Sector público,59,93.0
+CL58326,OP102120,Panamá,Tarjeta de crédito,771.12,0.304,1,Independiente,0,93.0
+CL69403,OP129712,Colón,Préstamo personal,21475.71,0.515,0,Asalariado privado,0,93.0
+CL56055,OP120223,David,Tarjeta de crédito,1513.2,0.385,0,Asalariado privado,48,93.0
+CL57977,OP115333,Colón,Tarjeta de crédito,931.96,0.28,3,Independiente,33,92.9
+CL62920,OP132643,Panamá,Tarjeta de crédito,2042.68,0.379,0,Asalariado privado,22,92.9
+CL56658,OP124908,Colón,Tarjeta de crédito,460.32,0.377,1,Asalariado privado,68,92.9
+CL70398,OP132637,Panamá,Tarjeta de crédito,1043.92,0.378,0,Asalariado privado,0,92.9
+CL56521,OP109947,Colón,Tarjeta de crédito,383.48,0.385,0,Asalariado privado,31,92.9
+CL69744,OP130605,David,Tarjeta de crédito,1070.16,0.35,0,Asalariado privado,0,92.9
+CL68636,OP128808,Panamá,Préstamo personal,2534.19,0.545,0,Independiente,0,92.9
+CL57038,OP106402,Colón,Préstamo personal,3424.74,0.456,1,Independiente,34,92.9
+CL57907,OP109589,Panamá,Préstamo personal,2080.79,0.532,0,Asalariado privado,21,92.9
+CL59916,OP110027,Panamá,Tarjeta de crédito,1141.24,0.271,2,Independiente,9,92.9
+CL60978,OP109086,Panamá,Tarjeta de crédito,1480.07,0.349,0,Independiente,0,92.9
+CL51238,OP108966,Panamá,Tarjeta de crédito,1423.54,0.324,1,Independiente,38,92.9
+CL67664,OP126194,David,Tarjeta de crédito,994.2,0.3,1,Independiente,0,92.9
+CL55249,OP113833,David,Tarjeta de crédito,299.82,0.332,1,Asalariado privado,41,92.9
+CL50452,OP101524,Panamá,Tarjeta de crédito,1081.45,0.381,0,Asalariado privado,55,92.9
+CL58283,OP101544,Colón,Tarjeta de crédito,1137.82,0.335,2,Sector público,0,92.9
+CL60919,OP120475,Colón,Tarjeta de crédito,2936.02,0.38,0,Asalariado privado,20,92.9
+CL70478,OP132419,Panamá,Tarjeta de crédito,1364.8,0.321,1,Independiente,0,92.9
+CL55290,OP131982,David,Tarjeta de crédito,184.88,0.368,1,Sector público,36,92.9
+CL65049,OP119508,Panamá,Tarjeta de crédito,2183.81,0.381,0,Sector público,0,92.9
+CL59832,OP120212,Panamá,Tarjeta de crédito,1373.01,0.376,0,Independiente,27,92.9
+CL65225,OP119552,Colón,Tarjeta de crédito,2735.91,0.341,0,Independiente,0,92.8
+CL62793,OP113544,David,Tarjeta de crédito,1143.19,0.336,1,Sector público,0,92.8
+CL57184,OP112329,Colón,Tarjeta de crédito,492.52,0.349,2,Independiente,134,92.8
+CL55215,OP123804,David,Tarjeta de crédito,2609.09,0.378,0,Asalariado privado,27,92.8
+CL65904,OP121660,Panamá,Tarjeta de crédito,3888.24,0.348,0,Asalariado privado,0,92.8
+CL50719,OP129347,Panamá,Tarjeta de crédito,893.65,0.436,0,Asalariado privado,104,92.8
+CL65223,OP124998,Colón,Tarjeta de crédito,1253.56,0.383,0,Sector público,6,92.8
+CL67138,OP125078,Panamá,Préstamo personal,4206.93,0.465,0,Independiente,0,92.8
+CL70347,OP132578,Panamá,Préstamo personal,13576.95,0.468,2,Sector público,0,92.8
+CL60139,OP106499,David,Tarjeta de crédito,330.56,0.377,0,Asalariado privado,0,92.8
+CL57686,OP127514,David,Tarjeta de crédito,814.24,0.311,3,Asalariado privado,50,92.8
+CL54732,OP105789,David,Préstamo personal,320.26,0.345,4,Asalariado privado,9,92.8
+CL56457,OP102972,Colón,Tarjeta de crédito,642.54,0.356,0,Independiente,35,92.8
+CL55305,OP104218,David,Tarjeta de crédito,571.11,0.29,2,Asalariado privado,23,92.8
+CL69522,OP130352,Panamá,Préstamo personal,5788.35,0.495,0,Asalariado privado,0,92.8
+CL66445,OP130582,Colón,Préstamo personal,5998.83,0.488,0,Independiente,8,92.8
+CL65491,OP130868,Colón,Tarjeta de crédito,910.3,0.339,2,Sector público,12,92.8
+CL60400,OP108084,Panamá,Tarjeta de crédito,624.52,0.374,0,Asalariado privado,1,92.8
+CL55877,OP127255,David,Tarjeta de crédito,890.63,0.335,1,Asalariado privado,32,92.8
+CL55316,OP107908,David,Tarjeta de crédito,2625.87,0.395,0,Asalariado privado,76,92.8
+CL65738,OP124763,David,Tarjeta de crédito,942.1,0.335,1,Asalariado privado,3,92.7
+CL63702,OP115596,David,Tarjeta de crédito,3113.36,0.344,0,Asalariado privado,0,92.7
+CL64309,OP117135,David,Tarjeta de crédito,885.09,0.333,1,Sector público,0,92.7
+CL59046,OP106851,Panamá,Tarjeta de crédito,1904.3,0.358,1,Asalariado privado,7,92.7
+CL51600,OP126951,Panamá,Tarjeta de crédito,4421.45,0.502,0,Asalariado privado,157,92.7
+CL60401,OP107520,Panamá,Tarjeta de crédito,317.0,0.354,0,Asalariado privado,0,92.7
+CL68081,OP127043,David,Tarjeta de crédito,985.08,0.352,0,Asalariado privado,0,92.7
+CL50493,OP100416,Panamá,Tarjeta de crédito,625.28,0.445,0,Sector público,56,92.7
+CL69089,OP129980,Panamá,Préstamo personal,7171.01,0.518,0,Sector público,0,92.7
+CL69324,OP129742,David,Tarjeta de crédito,1273.38,0.338,0,Independiente,0,92.7
+CL61977,OP132464,Panamá,Tarjeta de crédito,606.21,0.369,0,Asalariado privado,28,92.7
+CL65895,OP121636,Panamá,Tarjeta de crédito,933.29,0.339,0,Independiente,0,92.7
+CL69911,OP131223,Panamá,Préstamo personal,16040.47,0.496,0,Asalariado privado,0,92.7
+CL64010,OP116238,David,Tarjeta de crédito,22.0,0.288,2,Sector público,0,92.7
+CL54134,OP131249,Panamá,Tarjeta de crédito,3912.76,0.476,0,Sector público,77,92.7
+CL52859,OP132778,Panamá,Tarjeta de crédito,164.98,0.413,0,Asalariado privado,40,92.7
+CL60503,OP109150,Panamá,Préstamo personal,6369.93,0.451,0,Independiente,3,92.7
+CL54732,OP133608,David,Tarjeta de crédito,2207.33,0.37,0,Asalariado privado,52,92.7
+CL56082,OP111393,David,Tarjeta de crédito,741.95,0.351,0,Independiente,66,92.7
+CL65224,OP119873,Colón,Tarjeta de crédito,1432.4,0.372,0,Asalariado privado,0,92.7
+CL60533,OP117054,Panamá,Tarjeta de crédito,3941.36,0.342,2,Asalariado privado,18,92.6
+CL56046,OP101932,David,Tarjeta de crédito,1585.22,0.366,0,Asalariado privado,9,92.6
+CL69336,OP129584,David,Tarjeta de crédito,1218.16,0.363,0,Asalariado privado,0,92.6
+CL71188,OP134135,Panamá,Préstamo personal,5894.83,0.461,1,Asalariado privado,0,92.6
+CL56625,OP134064,Colón,Préstamo personal,20036.97,0.499,1,Asalariado privado,82,92.6
+CL55490,OP103253,David,Tarjeta de crédito,1634.96,0.351,1,Asalariado privado,68,92.6
+CL54777,OP104102,David,Tarjeta de crédito,2274.79,0.331,1,Asalariado privado,45,92.6
+CL60844,OP108544,Panamá,Tarjeta de crédito,1001.07,0.365,0,Independiente,0,92.6
+CL61017,OP108976,Panamá,Tarjeta de crédito,578.22,0.331,0,Independiente,0,92.6
+CL66052,OP127605,David,Tarjeta de crédito,870.48,0.375,0,Sector público,6,92.6
+CL59527,OP107091,Panamá,Tarjeta de crédito,2025.52,0.353,1,Asalariado privado,4,92.6
+CL51661,OP133904,Panamá,Tarjeta de crédito,2401.88,0.342,1,Independiente,31,92.6
+CL68308,OP127509,Panamá,Tarjeta de crédito,813.07,0.299,2,Asalariado privado,0,92.6
+CL51690,OP132617,Panamá,Tarjeta de crédito,1089.76,0.366,2,Independiente,172,92.6
+CL60745,OP112288,David,Tarjeta de crédito,1073.03,0.356,0,Asalariado privado,9,92.6
+CL66596,OP131879,Panamá,Tarjeta de crédito,4809.45,0.356,0,Asalariado privado,9,92.6
+CL65044,OP119368,Panamá,Tarjeta de crédito,534.27,0.394,0,Asalariado privado,0,92.6
+CL66672,OP123434,David,Tarjeta de crédito,1033.32,0.318,1,Asalariado privado,0,92.6
+CL61129,OP117671,Panamá,Tarjeta de crédito,1495.35,0.343,1,Sector público,15,92.6
+CL65913,OP121933,Panamá,Tarjeta de crédito,1273.97,0.384,0,Asalariado privado,0,92.6
+CL67002,OP124296,David,Tarjeta de crédito,516.07,0.338,0,Asalariado privado,0,92.6
+CL57950,OP100985,David,Tarjeta de crédito,982.85,0.342,0,Asalariado privado,0,92.5
+CL58502,OP134684,Panamá,Tarjeta de crédito,781.0,0.438,0,Asalariado privado,52,92.5
+CL54113,OP114062,Panamá,Préstamo personal,1928.91,0.452,2,Asalariado privado,43,92.5
+CL61740,OP115053,David,Tarjeta de crédito,1140.78,0.349,0,Asalariado privado,8,92.5
+CL63431,OP120933,David,Tarjeta de crédito,5516.08,0.313,1,Asalariado privado,7,92.5
+CL59485,OP113564,David,Tarjeta de crédito,1199.1,0.379,0,Asalariado privado,20,92.5
+CL58631,OP124990,Panamá,Tarjeta de crédito,1288.27,0.32,1,Independiente,41,92.5
+CL59953,OP106041,David,Tarjeta de crédito,382.02,0.315,1,Asalariado privado,0,92.5
+CL68297,OP127992,Panamá,Tarjeta de crédito,487.66,0.297,2,Asalariado privado,0,92.5
+CL60672,OP108080,Panamá,Tarjeta de crédito,257.97,0.325,0,Independiente,0,92.5
+CL61047,OP108763,David,Tarjeta de crédito,2500.72,0.329,0,Independiente,0,92.5
+CL68500,OP127879,David,Tarjeta de crédito,2972.65,0.331,1,Sector público,0,92.5
+CL60241,OP121278,Panamá,Tarjeta de crédito,1016.21,0.396,0,Asalariado privado,25,92.5
+CL71563,OP134487,Colón,Tarjeta de crédito,192.71,0.376,0,Asalariado privado,0,92.5
+CL65911,OP121994,Panamá,Tarjeta de crédito,53.78,0.332,1,Asalariado privado,0,92.5
+CL63858,OP116394,Panamá,Tarjeta de crédito,905.4,0.367,0,Asalariado privado,0,92.5
+CL65443,OP120581,David,Tarjeta de crédito,1481.93,0.343,0,Independiente,0,92.5
+CL60703,OP131102,Panamá,Tarjeta de crédito,1546.66,0.426,0,Sector público,34,92.5
+CL71041,OP133302,David,Tarjeta de crédito,745.67,0.388,0,Asalariado privado,0,92.5
+CL70349,OP132595,Panamá,Préstamo personal,8749.8,0.467,0,Independiente,0,92.5
+CL66068,OP121642,David,Tarjeta de crédito,757.06,0.371,0,Asalariado privado,0,92.4
+CL61902,OP114092,David,Tarjeta de crédito,5548.64,0.315,1,Independiente,6,92.4
+CL67352,OP125614,David,Tarjeta de crédito,286.87,0.38,0,Asalariado privado,0,92.4
+CL58388,OP132989,David,Tarjeta de crédito,668.66,0.325,1,Independiente,51,92.4
+CL67375,OP125661,David,Tarjeta de crédito,9651.86,0.349,0,Asalariado privado,0,92.4
+CL58204,OP102405,Panamá,Tarjeta de crédito,660.77,0.338,0,Independiente,2,92.4
+CL62147,OP113066,Panamá,Tarjeta de crédito,1070.71,0.338,1,Asalariado privado,1,92.4
+CL63102,OP114235,Panamá,Tarjeta de crédito,2455.31,0.358,0,Asalariado privado,0,92.4
+CL58533,OP106573,David,Tarjeta de crédito,956.01,0.325,0,Independiente,10,92.4
+CL59014,OP103570,Colón,Tarjeta de crédito,996.92,0.378,0,Asalariado privado,0,92.4
+CL71532,OP134342,Colón,Préstamo personal,7111.88,0.481,0,Asalariado privado,0,92.4
+CL54547,OP104701,David,Tarjeta de crédito,913.95,0.364,0,Asalariado privado,31,92.4
+CL63645,OP130284,Panamá,Préstamo personal,9044.34,0.474,1,Asalariado privado,17,92.4
+CL59850,OP105901,Panamá,Préstamo personal,958.94,0.488,0,Asalariado privado,0,92.4
+CL61023,OP109179,Panamá,Tarjeta de crédito,40.0,0.32,1,Asalariado privado,0,92.4
+CL54461,OP111192,David,Tarjeta de crédito,1921.48,0.348,1,Asalariado privado,53,92.4
+CL53771,OP100665,Panamá,Tarjeta de crédito,687.87,0.361,0,Asalariado privado,22,92.4
+CL69174,OP129859,Panamá,Tarjeta de crédito,954.28,0.361,0,Asalariado privado,0,92.4
+CL58738,OP104228,Panamá,Tarjeta de crédito,165.64,0.352,1,Asalariado privado,2,92.4
+CL67747,OP126088,Colón,Tarjeta de crédito,2417.96,0.369,0,Asalariado privado,0,92.4
+CL60700,OP107970,Panamá,Tarjeta de crédito,1114.42,0.345,0,Independiente,0,92.3
+CL60539,OP107748,Panamá,Tarjeta de crédito,680.65,0.351,0,Independiente,0,92.3
+CL71494,OP134021,David,Tarjeta de crédito,2086.67,0.301,2,Sector público,0,92.3
+CL58069,OP104995,Panamá,Tarjeta de crédito,1530.99,0.376,0,Asalariado privado,9,92.3
+CL60377,OP113214,Panamá,Tarjeta de crédito,304.8,0.351,0,Independiente,13,92.3
+CL63245,OP114622,Panamá,Tarjeta de crédito,471.89,0.353,1,Sector público,0,92.3
+CL59298,OP111602,David,Tarjeta de crédito,786.2,0.354,1,Sector público,16,92.3
+CL50682,OP114233,Panamá,Tarjeta de crédito,349.9,0.358,1,Independiente,100,92.3
+CL67167,OP125651,Panamá,Préstamo personal,7710.41,0.456,0,Asalariado privado,0,92.3
+CL58393,OP113603,David,Tarjeta de crédito,443.63,0.3,1,Independiente,27,92.3
+CL52476,OP114580,Panamá,Préstamo personal,3227.59,0.528,0,Asalariado privado,34,92.3
+CL63567,OP119125,Panamá,Tarjeta de crédito,1473.79,0.361,0,Asalariado privado,4,92.3
+CL65232,OP119353,Colón,Tarjeta de crédito,1591.69,0.369,1,Asalariado privado,0,92.3
+CL62765,OP117159,David,Tarjeta de crédito,928.01,0.322,0,Independiente,6,92.3
+CL65507,OP122261,Colón,Tarjeta de crédito,2361.81,0.387,0,Asalariado privado,2,92.3
+CL59065,OP106656,Panamá,Tarjeta de crédito,1729.1,0.367,0,Asalariado privado,6,92.3
+CL69476,OP130726,Panamá,Préstamo personal,5944.2,0.524,0,Asalariado privado,0,92.3
+CL61375,OP109936,David,Tarjeta de crédito,1670.37,0.362,0,Sector público,0,92.3
+CL63630,OP129654,Panamá,Préstamo personal,10399.14,0.461,1,Asalariado privado,16,92.3
+CL59475,OP120039,David,Tarjeta de crédito,415.17,0.341,0,Independiente,29,92.3
+CL54538,OP118156,David,Tarjeta de crédito,506.98,0.292,2,Asalariado privado,6,92.3
+CL56378,OP100482,Colón,Tarjeta de crédito,1767.39,0.366,1,Sector público,45,92.2
+CL54267,OP123203,David,Tarjeta de crédito,837.9,0.356,0,Independiente,78,92.2
+CL71241,OP134795,Panamá,Préstamo personal,28498.8,0.492,0,Asalariado privado,0,92.2
+CL58530,OP102517,David,Tarjeta de crédito,350.45,0.335,0,Asalariado privado,0,92.2
+CL53485,OP102130,Panamá,Tarjeta de crédito,1944.93,0.377,0,Independiente,25,92.2
+CL52407,OP100874,Panamá,Tarjeta de crédito,3236.99,0.371,0,Asalariado privado,27,92.2
+CL66995,OP124130,David,Tarjeta de crédito,687.28,0.31,0,Independiente,0,92.2
+CL62586,OP113100,Panamá,Tarjeta de crédito,1558.42,0.353,0,Asalariado privado,0,92.2
+CL57363,OP113700,Colón,Tarjeta de crédito,1345.22,0.426,0,Asalariado privado,52,92.2
+CL58854,OP132587,Colón,Préstamo personal,9404.92,0.539,0,Sector público,47,92.2
+CL58482,OP120720,Panamá,Tarjeta de crédito,320.81,0.278,3,Independiente,36,92.2
+CL62588,OP120707,Panamá,Tarjeta de crédito,549.08,0.356,0,Asalariado privado,11,92.2
+CL58715,OP102584,Colón,Tarjeta de crédito,1281.09,0.357,1,Asalariado privado,0,92.2
+CL68487,OP127676,David,Tarjeta de crédito,1391.76,0.355,0,Asalariado privado,0,92.2
+CL59712,OP105772,Panamá,Tarjeta de crédito,2139.82,0.334,1,Asalariado privado,0,92.2
+CL64525,OP133626,Panamá,Préstamo personal,13314.41,0.438,0,Independiente,18,92.2
+CL56042,OP109205,David,Tarjeta de crédito,756.15,0.35,0,Independiente,45,92.2
+CL51816,OP105049,Panamá,Tarjeta de crédito,200.81,0.371,0,Asalariado privado,23,92.2
+CL70621,OP132765,David,Tarjeta de crédito,648.97,0.335,0,Asalariado privado,0,92.2
+CL64025,OP123992,David,Tarjeta de crédito,4381.76,0.356,0,Asalariado privado,9,92.2
+CL69178,OP130213,Panamá,Tarjeta de crédito,2146.48,0.408,0,Asalariado privado,0,92.1
+CL59471,OP107352,David,Tarjeta de crédito,732.09,0.35,1,Sector público,5,92.1
+CL59515,OP106062,Panamá,Tarjeta de crédito,738.8,0.345,1,Sector público,2,92.1
+CL54831,OP130533,David,Tarjeta de crédito,2254.34,0.37,1,Independiente,195,92.1
+CL68215,OP127964,Panamá,Préstamo personal,9850.5,0.474,0,Asalariado privado,0,92.1
+CL66431,OP127718,Colón,Préstamo personal,5465.83,0.448,1,Asalariado privado,6,92.1
+CL61329,OP109922,Panamá,Tarjeta de crédito,2198.89,0.349,0,Asalariado privado,0,92.1
+CL57789,OP107883,Panamá,Tarjeta de crédito,3287.5,0.293,2,Independiente,18,92.1
+CL67787,OP126704,Panamá,Préstamo personal,7835.38,0.463,0,Asalariado privado,0,92.1
+CL57870,OP124435,Colón,Tarjeta de crédito,948.41,0.361,1,Asalariado privado,45,92.1
+CL65009,OP119525,Panamá,Tarjeta de crédito,2319.61,0.372,0,Sector público,0,92.1
+CL65136,OP119932,David,Tarjeta de crédito,3811.49,0.353,0,Asalariado privado,0,92.1
+CL69992,OP131702,Panamá,Tarjeta de crédito,100.67,0.323,1,Asalariado privado,0,92.1
+CL53864,OP130009,Panamá,Tarjeta de crédito,132.15,0.429,0,Sector público,48,92.1
+CL62619,OP112774,David,Tarjeta de crédito,244.83,0.345,0,Asalariado privado,0,92.1
+CL57211,OP114269,Colón,Tarjeta de crédito,556.18,0.367,1,Independiente,124,92.1
+CL61207,OP116142,David,Tarjeta de crédito,3381.67,0.31,1,Asalariado privado,13,92.1
+CL60029,OP108751,Panamá,Tarjeta de crédito,817.48,0.325,1,Asalariado privado,5,92.1
+CL57643,OP128131,Panamá,Tarjeta de crédito,353.1,0.331,1,Independiente,50,92.1
+CL69749,OP130819,David,Tarjeta de crédito,11649.84,0.319,1,Sector público,0,92.1
+CL66323,OP125494,Panamá,Tarjeta de crédito,801.96,0.353,0,Independiente,3,92.1
+CL69629,OP130243,Panamá,Tarjeta de crédito,690.64,0.383,0,Sector público,0,92.0
+CL70575,OP134134,David,Préstamo personal,8143.88,0.464,0,Independiente,1,92.0
+CL54530,OP102761,David,Tarjeta de crédito,1461.11,0.36,1,Asalariado privado,129,92.0
+CL58081,OP104179,David,Tarjeta de crédito,1340.71,0.331,0,Independiente,7,92.0
+CL62229,OP111909,Panamá,Tarjeta de crédito,929.54,0.362,0,Asalariado privado,0,92.0
+CL61324,OP109766,Panamá,Tarjeta de crédito,5899.78,0.338,0,Independiente,0,92.0
+CL54730,OP109407,David,Tarjeta de crédito,993.62,0.363,0,Asalariado privado,10,92.0
+CL69545,OP130912,Panamá,Tarjeta de crédito,374.83,0.321,1,Asalariado privado,0,92.0
+CL60526,OP107899,Panamá,Tarjeta de crédito,522.62,0.336,1,Asalariado privado,0,92.0
+CL60669,OP108147,Panamá,Tarjeta de crédito,1263.83,0.306,2,Sector público,0,92.0
+CL58089,OP105059,David,Tarjeta de crédito,1015.14,0.349,0,Asalariado privado,10,92.0
+CL60480,OP107423,Colón,Tarjeta de crédito,826.86,0.38,0,Asalariado privado,0,92.0
+CL61197,OP132348,Panamá,Tarjeta de crédito,3068.79,0.366,1,Sector público,32,92.0
+CL63384,OP115276,David,Préstamo personal,499.2,0.477,0,Independiente,0,92.0
+CL64382,OP132858,Colón,Tarjeta de crédito,1037.94,0.428,0,Sector público,18,92.0
+CL62273,OP113898,David,Tarjeta de crédito,545.69,0.309,1,Asalariado privado,4,92.0
+CL62705,OP113513,Panamá,Tarjeta de crédito,4493.54,0.353,0,Asalariado privado,0,92.0
+CL68143,OP132305,Colón,Tarjeta de crédito,1023.39,0.413,0,Asalariado privado,6,92.0
+CL58070,OP101400,Panamá,Tarjeta de crédito,994.37,0.329,1,Asalariado privado,0,92.0
+CL65519,OP120430,Colón,Tarjeta de crédito,1056.17,0.347,1,Sector público,0,92.0
+CL51595,OP100197,Panamá,Tarjeta de crédito,7429.28,0.308,1,Asalariado privado,2,91.9
+CL68989,OP128580,Colón,Préstamo personal,16216.14,0.53,0,Asalariado privado,0,91.9
+CL64135,OP127537,Panamá,Tarjeta de crédito,2394.32,0.372,0,Asalariado privado,12,91.9
+CL65436,OP120619,David,Tarjeta de crédito,3006.93,0.363,0,Sector público,0,91.9
+CL70237,OP131712,Colón,Préstamo personal,19648.71,0.475,0,Asalariado privado,0,91.9
+CL70194,OP131635,David,Tarjeta de crédito,1516.51,0.339,0,Asalariado privado,0,91.9
+CL71097,OP133809,Colón,Préstamo personal,20603.37,0.477,0,Asalariado privado,0,91.9
+CL55031,OP118272,David,Tarjeta de crédito,3303.87,0.363,0,Asalariado privado,33,91.9
+CL51447,OP133552,Panamá,Tarjeta de crédito,6706.59,0.368,0,Asalariado privado,23,91.9
+CL62142,OP111741,Colón,Tarjeta de crédito,585.64,0.356,0,Independiente,0,91.9
+CL56442,OP124598,Colón,Tarjeta de crédito,2021.79,0.484,0,Asalariado privado,182,91.9
+CL58357,OP102677,Panamá,Tarjeta de crédito,887.81,0.374,0,Asalariado privado,1,91.9
+CL58382,OP102002,David,Tarjeta de crédito,625.52,0.34,0,Asalariado privado,0,91.9
+CL55348,OP113378,David,Tarjeta de crédito,147.18,0.391,0,Asalariado privado,35,91.9
+CL63058,OP114300,Panamá,Préstamo personal,5063.07,0.459,1,Asalariado privado,0,91.9
+CL66705,OP124841,David,Tarjeta de crédito,1947.28,0.345,0,Asalariado privado,1,91.9
+CL63877,OP116220,Panamá,Tarjeta de crédito,355.12,0.406,1,Sector público,0,91.9
+CL54418,OP133792,David,Tarjeta de crédito,395.7,0.409,1,Asalariado privado,191,91.9
+CL66251,OP122953,Panamá,Tarjeta de crédito,1006.5,0.355,0,Asalariado privado,0,91.9
+CL59885,OP124025,Panamá,Tarjeta de crédito,1420.61,0.431,0,Asalariado privado,31,91.9
+CL65416,OP120231,David,Préstamo personal,1921.98,0.519,0,Asalariado privado,0,91.8
+CL63447,OP122942,Colón,Tarjeta de crédito,718.16,0.362,0,Asalariado privado,9,91.8
+CL53602,OP107631,Panamá,Tarjeta de crédito,502.35,0.334,1,Asalariado privado,35,91.8
+CL59111,OP106548,David,Tarjeta de crédito,1671.86,0.306,1,Asalariado privado,5,91.8
+CL64593,OP118116,David,Tarjeta de crédito,1433.71,0.347,0,Asalariado privado,0,91.8
+CL55691,OP116207,David,Tarjeta de crédito,1653.24,0.375,1,Independiente,112,91.8
+CL64064,OP116337,Colón,Tarjeta de crédito,1794.04,0.341,0,Independiente,0,91.8
+CL51624,OP126540,Panamá,Préstamo personal,6668.6,0.54,1,Sector público,161,91.8
+CL52040,OP109464,Panamá,Tarjeta de crédito,974.74,0.31,2,Independiente,72,91.8
+CL56214,OP133123,Colón,Préstamo personal,5752.29,0.47,0,Independiente,71,91.8
+CL60250,OP113642,Panamá,Préstamo personal,1638.78,0.518,1,Asalariado privado,15,91.8
+CL62946,OP113857,Panamá,Tarjeta de crédito,1409.65,0.322,0,Independiente,0,91.8
+CL58114,OP101395,David,Tarjeta de crédito,961.47,0.325,2,Sector público,0,91.8
+CL57994,OP101027,Colón,Tarjeta de crédito,4013.55,0.335,0,Independiente,0,91.8
+CL57978,OP102470,Colón,Tarjeta de crédito,3046.9,0.333,2,Sector público,3,91.8
+CL68925,OP128937,David,Tarjeta de crédito,1975.68,0.366,0,Asalariado privado,0,91.8
+CL55614,OP112037,David,Tarjeta de crédito,544.78,0.365,0,Independiente,103,91.8
+CL59613,OP105195,David,Tarjeta de crédito,610.19,0.353,0,Asalariado privado,0,91.8
+CL62787,OP113327,David,Tarjeta de crédito,628.27,0.328,0,Independiente,0,91.8
+CL62532,OP114833,Panamá,Tarjeta de crédito,752.4,0.357,0,Asalariado privado,3,91.8
+CL59158,OP114629,Colón,Tarjeta de crédito,247.69,0.352,0,Independiente,24,91.8
+CL65451,OP120612,David,Tarjeta de crédito,1096.1,0.342,0,Asalariado privado,0,91.7
+CL68206,OP128348,Panamá,Préstamo personal,5083.11,0.488,0,Independiente,0,91.7
+CL68719,OP129161,Panamá,Tarjeta de crédito,4843.98,0.363,0,Asalariado privado,0,91.7
+CL51794,OP131848,Panamá,Préstamo personal,12605.97,0.475,1,Independiente,91,91.7
+CL55280,OP119917,David,Tarjeta de crédito,2401.47,0.348,1,Independiente,138,91.7
+CL68318,OP128235,Panamá,Tarjeta de crédito,852.51,0.39,0,Asalariado privado,0,91.7
+CL62978,OP121978,David,Tarjeta de crédito,501.51,0.364,0,Asalariado privado,11,91.7
+CL59913,OP105842,Panamá,Tarjeta de crédito,619.55,0.371,0,Asalariado privado,0,91.7
+CL70186,OP131232,David,Tarjeta de crédito,1091.83,0.382,0,Asalariado privado,0,91.7
+CL61730,OP110748,David,Tarjeta de crédito,437.39,0.348,0,Asalariado privado,0,91.7
+CL64162,OP117691,Panamá,Tarjeta de crédito,1890.7,0.33,1,Asalariado privado,0,91.7
+CL55928,OP114494,David,Tarjeta de crédito,9153.08,0.383,0,Sector público,14,91.7
+CL63396,OP115096,David,Tarjeta de crédito,557.69,0.349,0,Sector público,0,91.7
+CL64591,OP117940,David,Tarjeta de crédito,1125.6,0.378,0,Asalariado privado,0,91.7
+CL67175,OP125266,Panamá,Préstamo personal,6285.98,0.458,0,Asalariado privado,0,91.7
+CL68753,OP128587,Panamá,Tarjeta de crédito,832.33,0.373,0,Asalariado privado,0,91.7
+CL59242,OP104202,Panamá,Tarjeta de crédito,2121.65,0.254,2,Independiente,0,91.7
+CL55469,OP102157,David,Tarjeta de crédito,621.5,0.357,1,Independiente,144,91.7
+CL57979,OP100928,Colón,Tarjeta de crédito,970.43,0.322,1,Independiente,0,91.7
+CL69196,OP130174,Panamá,Tarjeta de crédito,498.75,0.3,2,Asalariado privado,0,91.7
+CL58296,OP101814,Panamá,Préstamo personal,1690.18,0.525,0,Sector público,0,91.6
+CL57103,OP105127,Colón,Tarjeta de crédito,3053.01,0.351,1,Asalariado privado,58,91.6
+CL58998,OP106081,David,Tarjeta de crédito,1451.94,0.301,1,Asalariado privado,5,91.6
+CL54517,OP128334,David,Tarjeta de crédito,649.3,0.425,0,Sector público,109,91.6
+CL53491,OP131597,Panamá,Tarjeta de crédito,618.44,0.36,0,Independiente,56,91.6
+CL51269,OP133862,Panamá,Tarjeta de crédito,94.93,0.41,0,Asalariado privado,28,91.6
+CL52263,OP120797,Panamá,Tarjeta de crédito,993.11,0.364,0,Independiente,17,91.6
+CL60587,OP129694,David,Tarjeta de crédito,1651.14,0.375,0,Asalariado privado,33,91.6
+CL69418,OP130073,Colón,Tarjeta de crédito,533.91,0.37,0,Asalariado privado,0,91.6
+CL58347,OP105452,Panamá,Préstamo personal,896.94,0.497,0,Sector público,8,91.6
+CL67666,OP126228,David,Tarjeta de crédito,3397.73,0.324,1,Sector público,0,91.6
+CL67223,OP125041,Panamá,Tarjeta de crédito,629.17,0.35,0,Independiente,0,91.6
+CL68179,OP126675,Colón,Tarjeta de crédito,1764.18,0.346,0,Independiente,0,91.6
+CL61537,OP117941,David,Tarjeta de crédito,3360.57,0.35,0,Asalariado privado,13,91.6
+CL62464,OP112479,David,Tarjeta de crédito,1470.58,0.332,0,Asalariado privado,0,91.6
+CL62361,OP113954,Panamá,Tarjeta de crédito,974.12,0.408,0,Asalariado privado,2,91.6
+CL58716,OP102756,Colón,Tarjeta de crédito,1220.19,0.325,1,Asalariado privado,0,91.6
+CL55180,OP109712,David,Tarjeta de crédito,1834.71,0.335,1,Asalariado privado,14,91.6
+CL61240,OP109496,David,Tarjeta de crédito,1627.0,0.331,0,Asalariado privado,0,91.6
+CL58783,OP125069,Panamá,Tarjeta de crédito,337.21,0.435,0,Sector público,40,91.6
+CL65520,OP120420,Colón,Tarjeta de crédito,1083.19,0.357,0,Independiente,0,91.6
+CL59629,OP105686,David,Tarjeta de crédito,1749.04,0.368,0,Sector público,1,91.5
+CL68210,OP127758,Panamá,Préstamo personal,9285.78,0.489,0,Asalariado privado,0,91.5
+CL68315,OP127721,Panamá,Tarjeta de crédito,1491.29,0.375,0,Asalariado privado,0,91.5
+CL60561,OP107920,Panamá,Tarjeta de crédito,1297.67,0.379,0,Sector público,0,91.5
+CL67568,OP126032,Panamá,Tarjeta de crédito,394.19,0.312,2,Sector público,0,91.5
+CL60720,OP134837,David,Tarjeta de crédito,650.7,0.38,0,Sector público,38,91.5
+CL55790,OP101517,David,Tarjeta de crédito,702.32,0.341,0,Asalariado privado,5,91.5
+CL61078,OP113526,Colón,Tarjeta de crédito,1490.98,0.395,0,Independiente,9,91.5
+CL62596,OP113142,Panamá,Tarjeta de crédito,1580.88,0.344,0,Asalariado privado,0,91.5
+CL54479,OP104004,David,Tarjeta de crédito,1162.94,0.33,0,Independiente,46,91.5
+CL60516,OP109498,Panamá,Tarjeta de crédito,567.12,0.339,0,Independiente,4,91.5
+CL54868,OP126887,David,Préstamo personal,13814.57,0.479,0,Asalariado privado,25,91.5
+CL53189,OP119702,Panamá,Tarjeta de crédito,699.58,0.348,0,Independiente,30,91.5
+CL68063,OP127075,David,Tarjeta de crédito,1739.2,0.357,0,Asalariado privado,0,91.5
+CL58107,OP130631,David,Tarjeta de crédito,1633.83,0.35,1,Sector público,51,91.5
+CL64587,OP118475,David,Tarjeta de crédito,523.05,0.348,0,Asalariado privado,0,91.5
+CL66836,OP124912,Panamá,Tarjeta de crédito,2422.8,0.32,1,Asalariado privado,0,91.5
+CL61154,OP109490,Panamá,Tarjeta de crédito,42.0,0.332,0,Independiente,0,91.5
+CL61479,OP125708,Panamá,Tarjeta de crédito,2983.27,0.355,0,Asalariado privado,23,91.5
+CL56178,OP115879,Colón,Tarjeta de crédito,2975.87,0.359,1,Asalariado privado,46,91.5
+CL67443,OP125261,Colón,Tarjeta de crédito,419.14,0.363,0,Asalariado privado,0,91.4
+CL59823,OP105432,Colón,Tarjeta de crédito,549.18,0.345,0,Asalariado privado,0,91.4
+CL59662,OP115814,Colón,Tarjeta de crédito,789.96,0.366,0,Asalariado privado,22,91.4
+CL54606,OP132316,David,Préstamo personal,5783.25,0.501,0,Independiente,32,91.4
+CL54874,OP127669,David,Tarjeta de crédito,819.59,0.415,0,Sector público,102,91.4
+CL51147,OP121633,Panamá,Tarjeta de crédito,1821.16,0.332,2,Sector público,82,91.4
+CL68943,OP128871,David,Tarjeta de crédito,466.2,0.324,2,Sector público,0,91.4
+CL59795,OP105719,David,Tarjeta de crédito,661.57,0.305,0,Independiente,0,91.4
+CL52660,OP102450,Panamá,Tarjeta de crédito,4017.8,0.476,0,Sector público,148,91.4
+CL69218,OP129647,Panamá,Tarjeta de crédito,1555.15,0.357,0,Asalariado privado,0,91.4
+CL65749,OP121255,David,Tarjeta de crédito,1270.37,0.295,1,Asalariado privado,0,91.4
+CL57962,OP120940,David,Tarjeta de crédito,5857.31,0.353,0,Asalariado privado,40,91.4
+CL63311,OP114787,Panamá,Tarjeta de crédito,1759.62,0.333,0,Independiente,0,91.4
+CL63000,OP113862,David,Tarjeta de crédito,1662.76,0.355,0,Sector público,0,91.4
+CL61499,OP110273,Panamá,Tarjeta de crédito,755.77,0.377,0,Sector público,0,91.4
+CL70902,OP133416,Panamá,Tarjeta de crédito,3009.9,0.347,1,Sector público,0,91.4
+CL58863,OP103150,Colón,Tarjeta de crédito,1557.94,0.321,0,Independiente,0,91.4
+CL69163,OP129498,Panamá,Tarjeta de crédito,2292.29,0.417,0,Asalariado privado,0,91.4
+CL62741,OP116620,Panamá,Tarjeta de crédito,2694.29,0.356,0,Asalariado privado,4,91.4
+CL63567,OP115782,Panamá,Tarjeta de crédito,563.5,0.359,0,Asalariado privado,0,91.4
+CL59136,OP103803,David,Tarjeta de crédito,573.17,0.296,1,Asalariado privado,0,91.3
+CL69555,OP130410,Panamá,Tarjeta de crédito,1002.87,0.337,1,Asalariado privado,0,91.3
+CL58548,OP108334,Colón,Tarjeta de crédito,1893.07,0.332,0,Independiente,14,91.3
+CL63287,OP115363,Panamá,Tarjeta de crédito,2085.81,0.327,1,Independiente,0,91.3
+CL71150,OP133815,Colón,Tarjeta de crédito,4704.0,0.297,2,Asalariado privado,0,91.3
+CL70780,OP133761,Panamá,Préstamo personal,12952.33,0.494,1,Sector público,0,91.3
+CL58934,OP103688,Panamá,Tarjeta de crédito,2165.7,0.346,0,Asalariado privado,0,91.3
+CL59062,OP103989,Panamá,Tarjeta de crédito,1236.08,0.334,0,Independiente,0,91.3
+CL52667,OP100552,Panamá,Tarjeta de crédito,1118.72,0.351,0,Independiente,29,91.3
+CL51324,OP131126,Panamá,Préstamo personal,7159.81,0.528,0,Independiente,82,91.3
+CL54604,OP101003,David,Tarjeta de crédito,776.31,0.349,0,Asalariado privado,13,91.3
+CL68595,OP128236,Colón,Tarjeta de crédito,58.0,0.269,2,Independiente,0,91.3
+CL65612,OP121266,Panamá,Tarjeta de crédito,443.4,0.335,1,Independiente,0,91.3
+CL64867,OP119097,David,Tarjeta de crédito,754.55,0.332,0,Asalariado privado,0,91.3
+CL68781,OP129104,Panamá,Tarjeta de crédito,893.02,0.371,0,Sector público,0,91.3
+CL65213,OP119694,Colón,Tarjeta de crédito,727.75,0.37,0,Asalariado privado,0,91.3
+CL54980,OP101416,David,Tarjeta de crédito,4380.66,0.388,0,Independiente,138,91.3
+CL58720,OP102730,Colón,Tarjeta de crédito,522.45,0.324,1,Asalariado privado,0,91.3
+CL62832,OP115656,Colón,Tarjeta de crédito,407.42,0.369,0,Asalariado privado,4,91.3
+CL62271,OP111830,David,Tarjeta de crédito,83.4,0.324,0,Independiente,0,91.3
+CL58079,OP111277,David,Tarjeta de crédito,583.18,0.325,1,Asalariado privado,24,91.3
+CL63028,OP113813,Colón,Tarjeta de crédito,3578.68,0.349,1,Asalariado privado,0,91.2
+CL54331,OP134456,David,Préstamo personal,5772.42,0.483,0,Asalariado privado,55,91.2
+CL69951,OP131933,Panamá,Tarjeta de crédito,1193.06,0.322,1,Asalariado privado,0,91.2
+CL65010,OP119237,Panamá,Tarjeta de crédito,4688.07,0.345,0,Asalariado privado,0,91.2
+CL70191,OP131708,David,Tarjeta de crédito,730.21,0.365,0,Sector público,0,91.2
+CL60406,OP107506,Panamá,Tarjeta de crédito,1601.51,0.356,0,Asalariado privado,0,91.2
+CL69740,OP130291,David,Tarjeta de crédito,1432.09,0.281,1,Asalariado privado,0,91.2
+CL59588,OP105363,Panamá,Tarjeta de crédito,1482.49,0.331,1,Asalariado privado,0,91.2
+CL57911,OP105616,Panamá,Tarjeta de crédito,608.58,0.329,1,Asalariado privado,11,91.2
+CL54578,OP104283,David,Tarjeta de crédito,2055.35,0.377,0,Asalariado privado,74,91.2
+CL69471,OP130482,Panamá,Préstamo personal,5133.65,0.425,1,Independiente,0,91.2
+CL71479,OP134331,David,Tarjeta de crédito,922.0,0.333,0,Asalariado privado,0,91.2
+CL65440,OP126484,David,Tarjeta de crédito,1018.35,0.319,0,Independiente,7,91.2
+CL58221,OP110818,David,Tarjeta de crédito,118.71,0.313,0,Independiente,22,91.2
+CL62542,OP112815,Panamá,Tarjeta de crédito,1437.19,0.347,0,Independiente,0,91.2
+CL70329,OP132915,Panamá,Préstamo personal,3759.98,0.479,0,Asalariado privado,0,91.2
+CL61910,OP110954,David,Tarjeta de crédito,4186.01,0.315,0,Independiente,0,91.2
+CL55605,OP116578,David,Tarjeta de crédito,1027.57,0.35,0,Independiente,86,91.2
+CL70445,OP132492,Panamá,Tarjeta de crédito,1509.45,0.303,2,Sector público,0,91.2
+CL61334,OP109933,Panamá,Tarjeta de crédito,2235.63,0.374,0,Asalariado privado,0,91.2
+CL68990,OP128452,Colón,Préstamo personal,7287.76,0.512,0,Sector público,0,91.1
+CL68912,OP128402,David,Préstamo personal,6486.91,0.521,0,Sector público,0,91.1
+CL59677,OP107139,Panamá,Tarjeta de crédito,1800.0,0.366,0,Asalariado privado,3,91.1
+CL56017,OP119581,David,Tarjeta de crédito,1728.56,0.363,1,Asalariado privado,38,91.1
+CL70185,OP131896,David,Tarjeta de crédito,853.16,0.276,1,Independiente,0,91.1
+CL62697,OP121457,Panamá,Tarjeta de crédito,1181.83,0.371,1,Sector público,10,91.1
+CL64589,OP128191,David,Tarjeta de crédito,5211.22,0.374,0,Sector público,11,91.1
+CL70999,OP133917,David,Préstamo personal,8403.1,0.456,0,Asalariado privado,0,91.1
+CL54799,OP133483,David,Tarjeta de crédito,1497.69,0.318,0,Independiente,36,91.1
+CL61393,OP109985,David,Tarjeta de crédito,3142.45,0.302,1,Asalariado privado,0,91.1
+CL64659,OP117886,Colón,Tarjeta de crédito,1656.38,0.27,2,Independiente,0,91.1
+CL61050,OP117024,David,Tarjeta de crédito,2101.91,0.321,0,Independiente,15,91.1
+CL58560,OP109669,Colón,Tarjeta de crédito,461.66,0.376,0,Sector público,17,91.1
+CL54969,OP123410,David,Tarjeta de crédito,2038.94,0.394,1,Asalariado privado,150,91.1
+CL70608,OP132638,David,Tarjeta de crédito,558.27,0.315,0,Independiente,0,91.1
+CL63980,OP125691,David,Préstamo personal,6948.79,0.524,0,Sector público,11,91.1
+CL60110,OP125363,David,Tarjeta de crédito,2786.12,0.34,0,Independiente,31,91.1
+CL58983,OP103544,David,Tarjeta de crédito,630.3,0.367,0,Sector público,0,91.1
+CL62987,OP113671,David,Tarjeta de crédito,1699.16,0.33,0,Independiente,0,91.1
+CL59129,OP129729,David,Tarjeta de crédito,4789.29,0.369,0,Asalariado privado,42,91.1
+CL59142,OP103751,David,Tarjeta de crédito,60.15,0.356,0,Asalariado privado,0,91.1
+CL57657,OP100256,Panamá,Tarjeta de crédito,800.53,0.348,0,Independiente,0,91.0
+CL71327,OP134756,Panamá,Tarjeta de crédito,484.79,0.327,2,Asalariado privado,0,91.0
+CL51143,OP129970,Panamá,Tarjeta de crédito,1253.63,0.374,0,Asalariado privado,26,91.0
+CL53757,OP129326,Panamá,Tarjeta de crédito,2527.5,0.456,0,Sector público,109,91.0
+CL57427,OP112596,Colón,Tarjeta de crédito,1211.23,0.427,0,Independiente,170,91.0
+CL63158,OP114117,David,Tarjeta de crédito,364.17,0.341,0,Asalariado privado,0,91.0
+CL70419,OP132965,Panamá,Tarjeta de crédito,3295.98,0.327,0,Independiente,0,91.0
+CL56179,OP130943,Colón,Tarjeta de crédito,1525.86,0.416,0,Independiente,153,91.0
+CL53110,OP114291,Panamá,Tarjeta de crédito,1254.89,0.327,0,Independiente,22,91.0
+CL60528,OP132000,Panamá,Préstamo personal,7026.77,0.541,0,Sector público,36,91.0
+CL59942,OP115292,David,Tarjeta de crédito,431.08,0.315,0,Independiente,20,91.0
+CL62225,OP117734,Panamá,Tarjeta de crédito,1702.32,0.359,0,Independiente,9,91.0
+CL58295,OP108893,Panamá,Tarjeta de crédito,649.86,0.313,1,Asalariado privado,16,91.0
+CL61103,OP109067,Colón,Tarjeta de crédito,1660.39,0.376,0,Asalariado privado,0,91.0
+CL69513,OP130790,Panamá,Préstamo personal,7107.22,0.464,1,Sector público,0,91.0
+CL68062,OP126631,David,Tarjeta de crédito,2261.26,0.333,0,Asalariado privado,0,91.0
+CL54780,OP115905,David,Tarjeta de crédito,1147.71,0.37,0,Asalariado privado,57,91.0
+CL59718,OP105641,Panamá,Tarjeta de crédito,1919.29,0.325,1,Asalariado privado,0,91.0
+CL55018,OP121263,David,Préstamo personal,4084.63,0.521,1,Sector público,163,91.0
+CL65509,OP120452,Colón,Préstamo personal,13694.87,0.358,2,Independiente,0,91.0
+CL62276,OP112337,David,Tarjeta de crédito,784.47,0.381,0,Sector público,0,90.9
+CL51908,OP113426,Panamá,Tarjeta de crédito,6284.95,0.387,0,Asalariado privado,53,90.9
+CL71093,OP133614,Colón,Préstamo personal,9680.36,0.483,0,Asalariado privado,0,90.9
+CL51398,OP121072,Panamá,Préstamo personal,4570.15,0.463,1,Independiente,21,90.9
+CL63666,OP133696,David,Préstamo personal,4352.75,0.473,0,Asalariado privado,20,90.9
+CL53481,OP127428,Panamá,Préstamo personal,17265.0,0.422,0,Independiente,16,90.9
+CL60907,OP108750,David,Tarjeta de crédito,1092.09,0.328,0,Asalariado privado,0,90.9
+CL67815,OP132328,Panamá,Préstamo personal,11544.49,0.47,0,Sector público,5,90.9
+CL57105,OP110295,Colón,Préstamo personal,7076.26,0.518,0,Independiente,148,90.9
+CL66357,OP122708,David,Préstamo personal,4123.71,0.474,0,Asalariado privado,0,90.9
+CL62611,OP128844,David,Tarjeta de crédito,2058.63,0.352,0,Asalariado privado,20,90.9
+CL60255,OP128975,Panamá,Préstamo personal,10998.99,0.417,3,Asalariado privado,35,90.9
+CL50648,OP122095,Panamá,Tarjeta de crédito,160.28,0.357,0,Independiente,65,90.9
+CL57914,OP101029,Panamá,Tarjeta de crédito,502.42,0.339,0,Independiente,0,90.9
+CL65269,OP126593,Panamá,Préstamo personal,10477.78,0.457,1,Asalariado privado,7,90.9
+CL63892,OP116302,Panamá,Tarjeta de crédito,69.2,0.337,1,Asalariado privado,0,90.9
+CL55638,OP120295,David,Tarjeta de crédito,4185.5,0.383,0,Asalariado privado,56,90.9
+CL70180,OP131814,David,Tarjeta de crédito,1126.75,0.391,0,Sector público,0,90.9
+CL64292,OP126254,David,Tarjeta de crédito,593.54,0.354,0,Asalariado privado,11,90.9
+CL62707,OP113226,Panamá,Tarjeta de crédito,468.19,0.337,1,Asalariado privado,0,90.9
+CL55356,OP112080,David,Tarjeta de crédito,452.68,0.318,1,Asalariado privado,53,90.8
+CL56160,OP113878,Colón,Tarjeta de crédito,54.0,0.358,0,Asalariado privado,32,90.8
+CL67569,OP126284,Panamá,Tarjeta de crédito,1232.41,0.364,0,Asalariado privado,0,90.8
+CL52851,OP124743,Panamá,Tarjeta de crédito,1142.95,0.367,0,Asalariado privado,19,90.8
+CL62993,OP127264,David,Tarjeta de crédito,379.41,0.3,2,Asalariado privado,17,90.8
+CL59992,OP108338,Colón,Tarjeta de crédito,1681.75,0.365,0,Asalariado privado,5,90.8
+CL70888,OP133699,Panamá,Tarjeta de crédito,672.4,0.311,1,Independiente,0,90.8
+CL55495,OP118756,David,Tarjeta de crédito,2435.85,0.262,3,Sector público,23,90.8
+CL65328,OP120535,Panamá,Tarjeta de crédito,1032.1,0.369,0,Asalariado privado,0,90.8
+CL64660,OP118074,Colón,Tarjeta de crédito,1233.18,0.349,1,Sector público,0,90.8
+CL54488,OP102487,David,Tarjeta de crédito,182.84,0.379,0,Asalariado privado,83,90.8
+CL54515,OP126210,David,Tarjeta de crédito,166.56,0.298,1,Asalariado privado,15,90.8
+CL64212,OP123422,Panamá,Tarjeta de crédito,506.17,0.344,1,Asalariado privado,7,90.8
+CL71058,OP133291,David,Tarjeta de crédito,753.53,0.309,0,Independiente,0,90.8
+CL61323,OP125364,Panamá,Tarjeta de crédito,1221.8,0.295,2,Independiente,24,90.8
+CL71236,OP134192,Panamá,Préstamo personal,9725.69,0.479,0,Sector público,0,90.8
+CL53780,OP133099,Panamá,Préstamo personal,18841.02,0.44,1,Asalariado privado,44,90.8
+CL52753,OP119792,Panamá,Tarjeta de crédito,2259.84,0.387,0,Asalariado privado,70,90.8
+CL59947,OP119279,David,Tarjeta de crédito,1829.73,0.326,0,Independiente,25,90.8
+CL62467,OP125910,Colón,Tarjeta de crédito,1199.52,0.343,1,Asalariado privado,18,90.8
+CL63065,OP127003,Panamá,Tarjeta de crédito,315.29,0.38,0,Asalariado privado,16,90.8
+CL54460,OP112412,David,Tarjeta de crédito,1902.36,0.314,0,Independiente,45,90.7
+CL61289,OP124432,Panamá,Tarjeta de crédito,3004.99,0.35,1,Asalariado privado,22,90.7
+CL63263,OP114627,Panamá,Tarjeta de crédito,606.54,0.378,0,Asalariado privado,0,90.7
+CL61744,OP112969,David,Tarjeta de crédito,2363.86,0.338,0,Asalariado privado,5,90.7
+CL63073,OP121961,Panamá,Tarjeta de crédito,631.25,0.352,0,Asalariado privado,9,90.7
+CL70291,OP131833,Colón,Tarjeta de crédito,1922.23,0.332,1,Asalariado privado,0,90.7
+CL66207,OP129042,Panamá,Tarjeta de crédito,713.17,0.344,0,Independiente,7,90.7
+CL61690,OP111040,Panamá,Tarjeta de crédito,214.63,0.331,0,Independiente,0,90.7
+CL65799,OP121019,Colón,Tarjeta de crédito,463.8,0.379,0,Sector público,0,90.7
+CL59771,OP122518,David,Tarjeta de crédito,1277.81,0.332,0,Independiente,30,90.7
+CL68069,OP126628,David,Tarjeta de crédito,1965.99,0.337,0,Asalariado privado,0,90.7
+CL52663,OP112199,Panamá,Tarjeta de crédito,8656.97,0.308,1,Independiente,25,90.7
+CL56234,OP129784,Colón,Tarjeta de crédito,218.91,0.471,0,Sector público,185,90.7
+CL58648,OP102630,Panamá,Tarjeta de crédito,727.61,0.364,0,Asalariado privado,0,90.7
+CL66682,OP123863,David,Tarjeta de crédito,240.56,0.339,0,Asalariado privado,0,90.7
+CL60361,OP107960,Panamá,Tarjeta de crédito,1232.76,0.349,0,Asalariado privado,1,90.7
+CL62595,OP127293,Panamá,Tarjeta de crédito,2501.44,0.409,0,Asalariado privado,19,90.7
+CL68330,OP127773,Panamá,Tarjeta de crédito,2020.12,0.356,1,Asalariado privado,0,90.7
+CL51908,OP106690,Panamá,Tarjeta de crédito,3755.74,0.313,2,Asalariado privado,37,90.7
+CL66138,OP122365,Colón,Tarjeta de crédito,754.49,0.304,1,Independiente,0,90.7
+CL64587,OP121708,David,Tarjeta de crédito,661.16,0.344,0,Asalariado privado,4,90.6
+CL50940,OP120017,Panamá,Tarjeta de crédito,2110.64,0.361,0,Independiente,28,90.6
+CL63401,OP120884,David,Préstamo personal,8277.4,0.418,1,Asalariado privado,7,90.6
+CL57904,OP100931,Panamá,Tarjeta de crédito,879.06,0.348,0,Independiente,0,90.6
+CL69801,OP130504,Colón,Préstamo personal,15689.64,0.517,0,Sector público,0,90.6
+CL55922,OP113762,David,Tarjeta de crédito,2814.18,0.41,0,Asalariado privado,168,90.6
+CL68742,OP129107,Panamá,Tarjeta de crédito,479.6,0.335,0,Independiente,0,90.6
+CL70189,OP131792,David,Tarjeta de crédito,3216.38,0.299,1,Asalariado privado,0,90.6
+CL50687,OP105232,Panamá,Tarjeta de crédito,3487.73,0.38,0,Asalariado privado,41,90.6
+CL51652,OP125170,Panamá,Tarjeta de crédito,199.71,0.333,2,Asalariado privado,99,90.6
+CL58056,OP115002,Panamá,Tarjeta de crédito,154.2,0.383,0,Independiente,31,90.6
+CL50246,OP109854,Panamá,Tarjeta de crédito,768.12,0.31,1,Asalariado privado,29,90.6
+CL61621,OP110776,Panamá,Préstamo personal,9079.49,0.43,2,Asalariado privado,0,90.6
+CL70005,OP131245,Panamá,Tarjeta de crédito,2364.58,0.364,0,Asalariado privado,0,90.6
+CL52664,OP116673,Panamá,Tarjeta de crédito,456.75,0.355,1,Independiente,172,90.6
+CL60587,OP111947,David,Tarjeta de crédito,2058.86,0.358,0,Asalariado privado,9,90.6
+CL62764,OP119142,Panamá,Tarjeta de crédito,894.03,0.376,0,Sector público,7,90.6
+CL53066,OP111049,Panamá,Tarjeta de crédito,3400.75,0.35,0,Asalariado privado,1,90.6
+CL51817,OP126453,Panamá,Tarjeta de crédito,1285.7,0.303,3,Asalariado privado,130,90.6
+CL71460,OP134074,David,Tarjeta de crédito,818.1,0.341,0,Asalariado privado,0,90.6
+CL58794,OP111911,Panamá,Tarjeta de crédito,1909.48,0.366,0,Asalariado privado,20,90.6
+CL64440,OP117774,Panamá,Tarjeta de crédito,494.42,0.357,0,Sector público,0,90.5
+CL65944,OP122186,Panamá,Tarjeta de crédito,1902.6,0.309,1,Independiente,0,90.5
+CL69891,OP131560,Panamá,Préstamo personal,13894.55,0.48,0,Independiente,0,90.5
+CL57793,OP106899,Panamá,Tarjeta de crédito,6127.8,0.335,1,Sector público,15,90.5
+CL53459,OP106797,Panamá,Tarjeta de crédito,923.34,0.363,0,Asalariado privado,45,90.5
+CL51733,OP131194,Panamá,Préstamo personal,7828.0,0.531,0,Asalariado privado,60,90.5
+CL58819,OP114270,David,Tarjeta de crédito,1321.23,0.316,0,Independiente,26,90.5
+CL64621,OP133036,David,Tarjeta de crédito,934.29,0.302,1,Asalariado privado,17,90.5
+CL51931,OP124317,Panamá,Tarjeta de crédito,2023.6,0.37,0,Independiente,61,90.5
+CL55528,OP125134,David,Tarjeta de crédito,659.27,0.358,1,Asalariado privado,90,90.5
+CL57324,OP114511,Colón,Tarjeta de crédito,3378.32,0.383,0,Asalariado privado,74,90.5
+CL67542,OP126031,Panamá,Tarjeta de crédito,2322.72,0.363,0,Asalariado privado,0,90.5
+CL66387,OP123239,David,Tarjeta de crédito,402.78,0.352,0,Sector público,0,90.5
+CL68352,OP127921,Panamá,Tarjeta de crédito,746.46,0.349,0,Asalariado privado,0,90.5
+CL68339,OP128109,Panamá,Tarjeta de crédito,1306.89,0.348,0,Asalariado privado,0,90.5
+CL67682,OP126412,David,Tarjeta de crédito,1841.57,0.337,0,Asalariado privado,0,90.5
+CL61962,OP130907,Panamá,Préstamo personal,9409.87,0.478,0,Asalariado privado,25,90.5
+CL59979,OP111183,Colón,Tarjeta de crédito,1243.22,0.356,0,Asalariado privado,12,90.5
+CL53602,OP132067,Panamá,Préstamo personal,8306.54,0.466,1,Asalariado privado,72,90.5
+CL61740,OP110830,David,Tarjeta de crédito,1577.46,0.333,0,Asalariado privado,0,90.5
+CL59594,OP108004,Panamá,Tarjeta de crédito,1426.64,0.288,2,Asalariado privado,7,90.4
+CL70149,OP131687,David,Préstamo personal,2614.04,0.464,0,Asalariado privado,0,90.4
+CL51315,OP126820,Panamá,Tarjeta de crédito,1064.13,0.332,1,Asalariado privado,30,90.4
+CL67889,OP126779,Panamá,Tarjeta de crédito,964.43,0.365,0,Independiente,0,90.4
+CL64442,OP118298,Panamá,Tarjeta de crédito,1528.53,0.35,0,Asalariado privado,0,90.4
+CL61169,OP109541,Panamá,Tarjeta de crédito,1829.1,0.314,1,Asalariado privado,0,90.4
+CL65522,OP120690,Colón,Tarjeta de crédito,379.48,0.321,1,Asalariado privado,0,90.4
+CL60144,OP116960,David,Tarjeta de crédito,816.02,0.346,0,Asalariado privado,21,90.4
+CL64135,OP133424,Panamá,Préstamo personal,6769.99,0.491,0,Asalariado privado,19,90.4
+CL64034,OP117254,David,Tarjeta de crédito,890.87,0.331,0,Asalariado privado,0,90.4
+CL60308,OP106757,David,Tarjeta de crédito,1622.35,0.318,1,Sector público,0,90.4
+CL66550,OP123902,Panamá,Tarjeta de crédito,2310.51,0.31,0,Independiente,0,90.4
+CL51842,OP103274,Panamá,Tarjeta de crédito,2349.51,0.378,0,Asalariado privado,21,90.4
+CL62278,OP113894,David,Tarjeta de crédito,439.85,0.37,0,Sector público,4,90.4
+CL68274,OP128028,Panamá,Préstamo personal,7655.75,0.491,0,Asalariado privado,0,90.4
+CL69901,OP131239,Panamá,Préstamo personal,9922.96,0.475,0,Asalariado privado,0,90.4
+CL64861,OP123755,David,Tarjeta de crédito,1427.91,0.332,0,Asalariado privado,6,90.4
+CL68351,OP128302,Panamá,Tarjeta de crédito,2996.55,0.334,0,Asalariado privado,0,90.4
+CL64774,OP119235,Panamá,Tarjeta de crédito,573.58,0.294,2,Asalariado privado,0,90.4
+CL69044,OP128617,Colón,Tarjeta de crédito,350.75,0.323,0,Independiente,0,90.4
+CL54605,OP100113,David,Tarjeta de crédito,1242.77,0.361,1,Asalariado privado,110,90.3
+CL67538,OP125925,Panamá,Tarjeta de crédito,781.55,0.354,0,Independiente,0,90.3
+CL65152,OP133907,David,Tarjeta de crédito,2031.17,0.376,0,Sector público,16,90.3
+CL58600,OP107704,Panamá,Tarjeta de crédito,1066.53,0.346,0,Asalariado privado,11,90.3
+CL66287,OP123173,Panamá,Tarjeta de crédito,949.55,0.322,1,Asalariado privado,0,90.3
+CL61199,OP118212,Panamá,Tarjeta de crédito,1763.56,0.344,0,Independiente,15,90.3
+CL58720,OP126422,Colón,Tarjeta de crédito,1123.4,0.369,0,Asalariado privado,42,90.3
+CL61311,OP120296,Panamá,Tarjeta de crédito,1762.77,0.348,0,Asalariado privado,18,90.3
+CL68264,OP128350,Panamá,Préstamo personal,17947.71,0.508,0,Independiente,0,90.3
+CL61320,OP110025,Panamá,Tarjeta de crédito,1708.88,0.327,1,Asalariado privado,0,90.3
+CL66734,OP123993,Colón,Tarjeta de crédito,826.84,0.243,4,Sector público,0,90.3
+CL64233,OP125893,Panamá,Tarjeta de crédito,3900.0,0.333,0,Independiente,10,90.3
+CL63463,OP115316,Colón,Tarjeta de crédito,1286.79,0.338,0,Independiente,0,90.3
+CL67863,OP127084,Panamá,Tarjeta de crédito,2553.79,0.396,0,Sector público,0,90.3
+CL55772,OP101341,David,Tarjeta de crédito,1188.36,0.379,0,Sector público,63,90.3
+CL67089,OP126216,Colón,Tarjeta de crédito,1079.48,0.351,0,Asalariado privado,2,90.3
+CL50338,OP104635,Panamá,Tarjeta de crédito,1220.37,0.32,0,Independiente,32,90.3
+CL54583,OP104253,David,Tarjeta de crédito,3960.54,0.286,2,Independiente,87,90.3
+CL57804,OP124606,Panamá,Tarjeta de crédito,3573.17,0.357,0,Asalariado privado,45,90.3
+CL50071,OP134199,Panamá,Préstamo personal,10953.9,0.451,1,Asalariado privado,32,90.3
+CL71126,OP133127,Colón,Tarjeta de crédito,881.3,0.347,0,Asalariado privado,0,90.3
+CL62929,OP113907,Panamá,Tarjeta de crédito,170.79,0.329,1,Asalariado privado,0,90.2
+CL64151,OP130471,Panamá,Tarjeta de crédito,95.37,0.36,0,Asalariado privado,16,90.2
+CL62803,OP113438,David,Tarjeta de crédito,1233.52,0.337,0,Asalariado privado,0,90.2
+CL59361,OP134532,Panamá,Tarjeta de crédito,945.17,0.419,0,Sector público,45,90.2
+CL55258,OP114168,David,Tarjeta de crédito,1731.81,0.33,1,Asalariado privado,53,90.2
+CL70571,OP132661,David,Préstamo personal,14820.18,0.464,0,Asalariado privado,0,90.2
+CL59779,OP105606,David,Tarjeta de crédito,1374.73,0.333,0,Asalariado privado,0,90.2
+CL58505,OP104578,Panamá,Tarjeta de crédito,637.59,0.358,0,Asalariado privado,5,90.2
+CL66540,OP123849,Panamá,Tarjeta de crédito,1057.18,0.414,1,Asalariado privado,0,90.2
+CL54479,OP100337,David,Tarjeta de crédito,1284.79,0.32,0,Independiente,36,90.2
+CL60453,OP128471,David,Tarjeta de crédito,1593.39,0.3,1,Asalariado privado,33,90.2
+CL60488,OP107248,Colón,Tarjeta de crédito,224.85,0.341,0,Independiente,0,90.2
+CL61883,OP110960,David,Préstamo personal,8043.26,0.469,0,Asalariado privado,0,90.2
+CL66457,OP125799,Colón,Tarjeta de crédito,1963.04,0.317,1,Asalariado privado,4,90.2
+CL71110,OP133674,Colón,Préstamo personal,4294.39,0.479,1,Sector público,0,90.2
+CL61920,OP111338,David,Tarjeta de crédito,1535.4,0.289,1,Asalariado privado,0,90.2
+CL58239,OP101687,David,Tarjeta de crédito,291.23,0.329,1,Sector público,0,90.2
+CL70843,OP133073,Panamá,Tarjeta de crédito,1426.78,0.351,0,Independiente,0,90.2
+CL68256,OP132557,Panamá,Tarjeta de crédito,1578.26,0.316,1,Asalariado privado,5,90.2
+CL55388,OP126471,David,Tarjeta de crédito,879.48,0.382,0,Asalariado privado,112,90.2
+CL52048,OP113213,Panamá,Tarjeta de crédito,5111.51,0.332,1,Asalariado privado,74,90.1
+CL54142,OP114008,Panamá,Préstamo personal,4836.69,0.527,0,Asalariado privado,94,90.1
+CL59131,OP103887,David,Tarjeta de crédito,517.16,0.291,0,Independiente,0,90.1
+CL62935,OP113721,Panamá,Tarjeta de crédito,1692.41,0.341,0,Asalariado privado,0,90.1
+CL57827,OP100611,David,Tarjeta de crédito,4598.44,0.319,0,Asalariado privado,0,90.1
+CL70388,OP132792,Panamá,Tarjeta de crédito,7692.08,0.316,1,Asalariado privado,0,90.1
+CL63043,OP125496,Panamá,Tarjeta de crédito,3159.85,0.326,1,Sector público,14,90.1
+CL62491,OP112656,Colón,Tarjeta de crédito,2415.0,0.348,2,Sector público,0,90.1
+CL67809,OP126928,Panamá,Préstamo personal,21167.15,0.426,1,Asalariado privado,0,90.1
+CL58706,OP110667,Colón,Tarjeta de crédito,1526.36,0.295,2,Asalariado privado,19,90.1
+CL66373,OP122842,David,Tarjeta de crédito,1181.24,0.316,0,Asalariado privado,0,90.1
+CL62978,OP117213,David,Tarjeta de crédito,854.9,0.345,0,Asalariado privado,4,90.1
+CL58821,OP109141,David,Tarjeta de crédito,2898.29,0.351,0,Asalariado privado,14,90.1
+CL60584,OP118251,David,Tarjeta de crédito,767.32,0.299,1,Asalariado privado,20,90.1
+CL64135,OP118624,Panamá,Tarjeta de crédito,6481.96,0.355,0,Asalariado privado,2,90.1
+CL51960,OP115317,Panamá,Tarjeta de crédito,1277.18,0.307,1,Independiente,48,90.1
+CL50214,OP107648,Panamá,Tarjeta de crédito,731.88,0.349,0,Independiente,57,90.1
+CL64029,OP134414,David,Tarjeta de crédito,1215.64,0.274,1,Independiente,21,90.1
+CL68506,OP127798,David,Tarjeta de crédito,135.55,0.3,0,Independiente,0,90.1
+CL53831,OP120419,Panamá,Tarjeta de crédito,1344.08,0.349,0,Asalariado privado,27,90.1
+CL68934,OP128935,David,Tarjeta de crédito,531.37,0.289,1,Asalariado privado,0,90.1
