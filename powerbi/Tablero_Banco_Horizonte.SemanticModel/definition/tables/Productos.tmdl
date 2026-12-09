@@ -1,0 +1,13 @@
+table Productos
+	lineageTag: 47a4c126-3b7b-4594-a9a5-b02bac75a286
+
+	column producto
+		dataType: string
+		lineageTag: a2a24b67-5d2a-4939-b59c-420a05767b1c
+		summarizeBy: none
+		sourceColumn: producto
+
+	partition Productos = m
+		mode: import
+		source = let Origen = #table(type table [producto = text], {{"Préstamo personal"}, {"Tarjeta de crédito"}}) in Origen
+

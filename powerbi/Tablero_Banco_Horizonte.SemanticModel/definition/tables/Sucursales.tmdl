@@ -1,0 +1,13 @@
+table Sucursales
+	lineageTag: 7ae46278-396e-467c-bee9-43cf357125f8
+
+	column sucursal
+		dataType: string
+		lineageTag: 603042a5-c8fa-493c-bad5-b93a8cedbc3c
+		summarizeBy: none
+		sourceColumn: sucursal
+
+	partition Sucursales = m
+		mode: import
+		source = let Origen = #table(type table [sucursal = text], {{"Panamá"}, {"David"}, {"Colón"}}) in Origen
+

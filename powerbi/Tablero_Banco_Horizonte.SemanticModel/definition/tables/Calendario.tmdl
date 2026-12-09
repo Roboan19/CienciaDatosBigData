@@ -1,0 +1,44 @@
+table Calendario
+	lineageTag: abd65db2-7ecc-445b-ad3c-07326ffca670
+
+	column Date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c95fd777-a2f1-4fb1-92f8-50cb6be071da
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+	column Año
+		dataType: int64
+		lineageTag: 463408fd-5930-48e4-90a0-1d278b644145
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Año]
+
+	column Mes
+		dataType: string
+		lineageTag: 49b50b5d-7bf8-4f99-94cb-d7303e366c38
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mes]
+		sortByColumn: OrdenMes
+
+	column OrdenMes
+		dataType: int64
+		isHidden
+		lineageTag: 17acf255-1536-46d4-b476-835179a599c7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [OrdenMes]
+
+	partition Calendario = calculated
+		mode: import
+		source =
+				ADDCOLUMNS (
+				    CALENDAR ( DATE ( 2024, 12, 1 ), DATE ( 2027, 2, 28 ) ),
+				    "Año", YEAR ( [Date] ),
+				    "Mes", FORMAT ( [Date], "mmm-yy", "es-PA" ),
+				    "OrdenMes", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+				)
+

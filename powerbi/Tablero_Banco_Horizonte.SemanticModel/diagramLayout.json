@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 871.18945127830887,
+            "y": 286.59708912185363
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "44b59fd7-bdce-4280-b354-8a7782989e3a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50.068309400916178,
+            "y": 408.66777456539114
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "abd65db2-7ecc-445b-ad3c-07326ffca670",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 624.15019348118665,
+            "y": -50
+          },
+          "nodeIndex": "pbi_cartera_corte",
+          "nodeLineageTag": "9f1be65d-60d5-4399-9078-a60b84b77909",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.10831435576017,
+            "y": 270.07046398806312
+          },
+          "nodeIndex": "pbi_colocacion_vs_meta",
+          "nodeLineageTag": "46d11e68-b6a6-46d6-9344-ab5d076c4d69",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 350.150098252733,
+            "y": 523.19417824370726
+          },
+          "nodeIndex": "pbi_mora_mensual",
+          "nodeLineageTag": "e1f10957-dde8-4250-b5b2-69953d5d475e",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 66.9437295479438
+          },
+          "nodeIndex": "pbi_proyeccion_mora",
+          "nodeLineageTag": "eadb1a1b-14a1-4672-af20-d76cde1abc06",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.06806487914935,
+            "y": 114.10281015265537
+          },
+          "nodeIndex": "Productos",
+          "nodeLineageTag": "47a4c126-3b7b-4594-a9a5-b02bac75a286",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 637.18945127830875,
+            "y": 460.89288048788268
+          },
+          "nodeIndex": "Sucursales",
+          "nodeLineageTag": "7ae46278-396e-467c-bee9-43cf357125f8",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

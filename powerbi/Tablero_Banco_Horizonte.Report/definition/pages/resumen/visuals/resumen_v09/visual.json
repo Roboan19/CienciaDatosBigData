@@ -5,8 +5,8 @@
     "x": 20,
     "y": 210,
     "z": 8000,
-    "width": 760,
     "height": 490,
+    "width": 760,
     "tabOrder": 8000
   },
   "visual": {
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "Calendario.Mes",
-              "nativeQueryRef": "Mes"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Medidas"
-                    }
-                  },
-                  "Property": "% Mora 30"
-                }
-              },
-              "queryRef": "_Medidas.% Mora 30",
-              "nativeQueryRef": "% Mora 30"
+              "nativeQueryRef": "Mes",
+              "active": true
             }
           ]
         },
@@ -64,6 +47,24 @@
               },
               "queryRef": "Productos.producto",
               "nativeQueryRef": "producto"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Mora 30"
+                }
+              },
+              "queryRef": "_Medidas.% Mora 30",
+              "nativeQueryRef": "% Mora 30"
             }
           ]
         }

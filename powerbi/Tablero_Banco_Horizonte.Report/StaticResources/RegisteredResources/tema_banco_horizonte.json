@@ -1,6 +1,15 @@
 {
   "name": "Banco Horizonte - Minimalista",
-  "dataColors": ["#1F4E79", "#E07A1F", "#6C9BC9", "#9A9A9A", "#C0392B", "#B8CCE4", "#F2B880", "#444444"],
+  "dataColors": [
+    "#1F4E79",
+    "#E07A1F",
+    "#6C9BC9",
+    "#9A9A9A",
+    "#C0392B",
+    "#B8CCE4",
+    "#F2B880",
+    "#444444"
+  ],
   "background": "#FFFFFF",
   "foreground": "#333333",
   "tableAccent": "#1F4E79",
@@ -11,16 +20,45 @@
   "center": "#F7D9D5",
   "minimum": "#FFFFFF",
   "textClasses": {
-    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#222222" },
-    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#444444" },
-    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1F4E79" }
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#222222"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#444444"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#1F4E79"
+    }
   },
   "visualStyles": {
     "*": {
       "*": {
-        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
-        "border": [{ "show": false }],
-        "dropShadow": [{ "show": false }]
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            }
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
       }
     }
   }

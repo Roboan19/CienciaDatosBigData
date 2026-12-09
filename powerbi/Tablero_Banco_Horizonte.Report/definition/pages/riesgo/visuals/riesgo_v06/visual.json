@@ -5,8 +5,8 @@
     "x": 20,
     "y": 395,
     "z": 5000,
-    "width": 410,
     "height": 305,
+    "width": 410,
     "tabOrder": 5000
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "pbi_cartera_corte.categoria_sbp",
-              "nativeQueryRef": "categoria_sbp"
+              "nativeQueryRef": "categoria_sbp",
+              "active": true
             }
           ]
         },

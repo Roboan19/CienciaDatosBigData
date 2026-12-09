@@ -1,0 +1,58 @@
+table pbi_proyeccion_mora
+	lineageTag: eadb1a1b-14a1-4672-af20-d76cde1abc06
+
+	column mes
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: eb10c685-514e-4d65-87f6-3574ebfd5d1f
+		summarizeBy: none
+		sourceColumn: mes
+
+	column producto
+		dataType: string
+		lineageTag: 111de147-c721-456c-a549-92487836d5b6
+		summarizeBy: none
+		sourceColumn: producto
+
+	column tipo
+		dataType: string
+		lineageTag: f2b56caa-92af-4b40-a490-2e2ef34b9f72
+		summarizeBy: none
+		sourceColumn: tipo
+
+	column saldo
+		dataType: double
+		lineageTag: d515f2c7-e86c-442d-993c-85727f9563a9
+		summarizeBy: sum
+		sourceColumn: saldo
+
+	column mora_30
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c6444400-c107-4fc4-9e0b-4d26ac0cc8b8
+		summarizeBy: sum
+		sourceColumn: mora_30
+
+	column mora_90
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 162724c6-8a68-4708-a044-22905d19a30e
+		summarizeBy: sum
+		sourceColumn: mora_90
+
+	column provision
+		dataType: double
+		lineageTag: 805f1dc2-f2cc-460a-adda-ec1175cc8bdc
+		summarizeBy: sum
+		sourceColumn: provision
+
+	partition pbi_proyeccion_mora = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pbi_proyeccion_mora.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"mes", type date}, {"producto", type text}, {"tipo", type text}, {"saldo", type number}, {"mora_30", type number}, {"mora_90", type number}, {"provision", type number}}, "en-US")
+				in
+				    Tipos
+

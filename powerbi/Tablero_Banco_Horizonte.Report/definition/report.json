@@ -5,8 +5,8 @@
       "name": "tema_banco_horizonte.json",
       "reportVersionAtImport": {
         "visual": "2.15.0",
-        "page": "2.1.0",
-        "report": "3.4.0"
+        "report": "3.4.0",
+        "page": "2.3.1"
       },
       "type": "RegisteredResources"
     }
@@ -29,5 +29,6 @@
     "defaultDrillFilterOtherVisuals": true,
     "allowChangeFilterTypes": true,
     "useEnhancedTooltips": true
-  }
+  },
+  "linguisticSchemaSyncVersion": 2
 }
